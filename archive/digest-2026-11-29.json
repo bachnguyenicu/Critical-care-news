@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "date": "November 29, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for November 29, 2026.",
+        "Today we will review 3 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Global variability in ICU sedation practices: Does it matter?",
+      "sentences": [
+        "Story 1 is about Global variability in ICU sedation practices: Does it matter?.",
+        "This is a recent research article from Journal of critical care.",
+        "The clinical question is best framed as follows: in patient comfort and safety, and to facilitate mechanical ventilation of adult patients in the intensive care unit (ICU), how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Sedation guidelines promote use of the ABCDEF bundle that incorporates an analgesia-first approach, maintains light sedation through protocolization and/or spontaneous awakening trials, avoids benzodiazepines and promotes use of dexmedetomidine (vs. propofol) for patients at high risk for delirium or who are failing spontaneous breathing trials due to agitation.",
+        "Sedative and opioid infusions are commonly administered to promote patient comfort and safety, and to facilitate mechanical ventilation of adult patients in the intensive care unit (ICU).",
+        "This narrative review identifies substantial variability in the use of the ABCDEF bundle, and the guideline-recommended sedation practices embedded in it, between different ICU populations, ICUs within and across health systems, and between different countries and regions.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Trends in Temperature Control after Cardiac Arrest in Cardiac ",
+      "sentences": [
+        "Story 2 is about Trends in Temperature Control after Cardiac Arrest in Cardiac Intensive Care Units: An Analysis from the Critical Care Cardiology Trials Network..",
+        "This is a recent research article from Resuscitation.",
+        "The clinical question is best framed as follows: in intensive care units (CICU) coordinated by the TIMI Study Group (Boston, MA), how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "TC use was similar pre- and post-TTM2 (74% vs.",
+        "78%; p=0.06), including in subgroups with shockable (84% vs.",
+        "85%; p=0.85) and non-shockable rhythms (64% vs.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 3 - Inflammasome-caspase-1 activation is associated with infection",
+      "sentences": [
+        "Story 3 is about Inflammasome-caspase-1 activation is associated with infections in systemic inflammatory response syndrome after cardiac surgery: a prospective translational study..",
+        "This is a recent research article from British journal of anaesthesia.",
+        "The clinical question is best framed as follows: in participants undergoing elective cardiac surgery were enrolled, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Overall, 57 of 104 participants (55%) fulfilled ≥2 SIRS criteria 24 h after ICU admission (mean age 63 yr; range 28-81; 28% female).",
+        "SIRS was associated with more frequent infections (odds ratio 6.1; 95% CI 2.1-17.7).",
+        "Within the SIRS cohort, participants who developed infections had impaired immune responsiveness to inflammatory ligands within the first 2 days after surgery.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Global variability in ICU sedation practices: Does it matter?",
+      "source": "Journal of critical care",
+      "date": "Nov 26 2026",
+      "type": "Recent research article",
+      "summary": "Sedation guidelines promote use of the ABCDEF bundle that incorporates an analgesia-first approach, maintains light sedation through protocolization and/or spontaneous awakening trials, avoids benzodiazepines and promotes use of dexmedetomidine (vs. propofol) for patients at high risk for delirium or who are failing spontaneous breathing trials due to agitation. Sedative and opioid infusions are commonly administered to promote patient comfort and safety, and to facilitate mechanical ventilation of adult patients in the intensive care unit (ICU). This narrative review identifies substantial variability in the use of the ABCDEF bundle, and the guideline-recommended sedation practices embedded in it, between different ICU populations, ICUs within and across health systems, and between different countries and regions. The application of the Consolidated Framework for Implementation Research (CFIR) explains factors influencing this variability including the sedation intervention itself, external influences on the ICU, organization of the ICU, clinician knowledge and experience, and activities needed to sustain change. Strategies to address barriers for implementing evidence-based ICU sedation management and reduce identified global variability are proposed to improve the outcomes of mechanically ventilated adults admitted to the ICU.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "patient comfort and safety, and to facilitate mechanical ventilation of adult patients in the intensive care unit (ICU)",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Main outcomes are those reported in the abstract; prioritize patient-centered outcomes such as mortality, ventilation duration, ICU stay, and adverse events."
+      },
+      "keyResults": [
+        "Sedation guidelines promote use of the ABCDEF bundle that incorporates an analgesia-first approach, maintains light sedation through protocolization and/or spontaneous awakening trials, avoids benzodiazepines and promotes use of dexmedetomidine (vs. propofol) for patients at high risk for delirium or who are failing spontaneous breathing trials due to agitation.",
+        "Sedative and opioid infusions are commonly administered to promote patient comfort and safety, and to facilitate mechanical ventilation of adult patients in the intensive care unit (ICU).",
+        "This narrative review identifies substantial variability in the use of the ABCDEF bundle, and the guideline-recommended sedation practices embedded in it, between different ICU populations, ICUs within and across health systems, and between different countries and regions.",
+        "The application of the Consolidated Framework for Implementation Research (CFIR) explains factors influencing this variability including the sedation intervention itself, external influences on the ICU, organization of the ICU, clinician knowledge and experience, and activities needed to sustain change."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Global variability in ICU sedation practices.",
+          "The most clinically relevant signal was Sedation guidelines promote use of the ABCDEF bundle that incorporates an analgesia-first approach, maintains light sedation through....",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098068/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43098068"
+    },
+    {
+      "title": "Trends in Temperature Control after Cardiac Arrest in Cardiac Intensive Care Units: An Analysis from the Critical Care Cardiology Trials Network.",
+      "source": "Resuscitation",
+      "date": "Nov 27 2026",
+      "type": "Recent research article",
+      "summary": "TC use was similar pre- and post-TTM2 (74% vs. 78%; p=0.06), including in subgroups with shockable (84% vs. 85%; p=0.85) and non-shockable rhythms (64% vs. Post-TTM2, target temperatures shifted towards normothermia (target temperature ≥36°C: 38% [pre] vs. 71% [post]; p<0.001).",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "intensive care units (CICU) coordinated by the TIMI Study Group (Boston, MA)",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Among 1,706 comatose CA admissions, 773 occurred in the pre-TTM2 era and 933 in the post-TTM2 era. TC use was similar pre- and post-TTM2 (74% vs. 78%; p=0.06), including in subgroups with shockable (84% vs. 85%; p=0.85) and non-shockable rhythms (64% vs. 68%; p=0.26). Post-TTM2, target temperatures shifted towards normothermia (target temperature ≥36°C:..."
+      },
+      "keyResults": [
+        "TC use was similar pre- and post-TTM2 (74% vs.",
+        "78%; p=0.06), including in subgroups with shockable (84% vs.",
+        "85%; p=0.85) and non-shockable rhythms (64% vs.",
+        "Post-TTM2, target temperatures shifted towards normothermia (target temperature ≥36°C: 38% [pre] vs."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Trends in Temperature Control after Cardiac Arrest in Cardiac Intensive Care Units.",
+          "The most clinically relevant signal was TC use was similar pre- and post-TTM2 (74% vs..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103575/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43103575"
+    },
+    {
+      "title": "Inflammasome-caspase-1 activation is associated with infections in systemic inflammatory response syndrome after cardiac surgery: a prospective translational study.",
+      "source": "British journal of anaesthesia",
+      "date": "Nov 27 2026",
+      "type": "Recent research article",
+      "summary": "A total of 104 participants undergoing elective cardiac surgery were enrolled. Overall, 57 of 104 participants (55%) fulfilled ≥2 SIRS criteria 24 h after ICU admission (mean age 63 yr; range 28-81; 28% female). SIRS was associated with more frequent infections (odds ratio 6.1; 95% CI 2.1-17.7). Within the SIRS cohort, participants who developed infections had impaired immune responsiveness to inflammatory ligands within the first 2 days after surgery. For every 1 ng ml-1 increase in plasma interleukin-1 receptor antagonist, there was a 52% higher risk of developing postoperative infection (P=0.018). cfDNA plasma concentrations were increased in the SIRS and infection groups and correlated with inflammasome-associated markers.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "participants undergoing elective cardiac surgery were enrolled",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Overall, 57 of 104 participants (55%) fulfilled ≥2 SIRS criteria 24 h after ICU admission (mean age 63 yr; range 28-81; 28% female). SIRS was associated with more frequent infections (odds ratio 6.1; 95% CI 2.1-17.7). Within the SIRS cohort, participants who developed infections had impaired immune responsiveness to inflammatory ligands within the first 2..."
+      },
+      "keyResults": [
+        "Overall, 57 of 104 participants (55%) fulfilled ≥2 SIRS criteria 24 h after ICU admission (mean age 63 yr; range 28-81; 28% female).",
+        "SIRS was associated with more frequent infections (odds ratio 6.1; 95% CI 2.1-17.7).",
+        "Within the SIRS cohort, participants who developed infections had impaired immune responsiveness to inflammatory ligands within the first 2 days after surgery.",
+        "For every 1 ng ml-1 increase in plasma interleukin-1 receptor antagonist, there was a 52% higher risk of developing postoperative infection (P=0.018). cfDNA plasma concentrations were increased in the SIRS and infection groups and correlated with inflammasome-associated markers."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Inflammasome-caspase-1 activation is associated with infections in systemic inflammatory....",
+          "The most clinically relevant signal was Overall, 57 of 104 participants (55%) fulfilled ≥2 SIRS criteria 24 h after ICU admission (mean age 63 yr; range 28-81; 28% female)..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103914/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43103914"
+    }
+  ]
+}
