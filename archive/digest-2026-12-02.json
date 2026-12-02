@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 2,
+  "date": "December 2, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 02, 2026.",
+        "Today we will review 2 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Predictive models for post-intensive care syndrome: A systemat",
+      "sentences": [
+        "Story 1 is about Predictive models for post-intensive care syndrome: A systematic review of methodological quality and clinical applicability..",
+        "This is a systematic review / meta-analysis from Journal of critical care.",
+        "The clinical question is best framed as follows: in adult ICU survivors, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Ten studies (11 models) met inclusion criteria, targeting physical/functional impairment (n = 5), psychological morbidity (n = 3), cognitive impairment (n = 1), and multi-domain PICS (n = 1).",
+        "Outcomes were measured via heterogeneous instruments (e.g., CPAx, Barthel Index, HADS, MoCA).",
+        "Derivation AUC values ranged from 0.68 to 0.90.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Prognostic Performance of the Composite Acidosis Score in Sept",
+      "sentences": [
+        "Story 2 is about Prognostic Performance of the Composite Acidosis Score in Septic Shock: A Multicenter Retrospective Validation from a Low- and Middle-Income Country..",
+        "This is a recent research article from Shock (Augusta, Ga.).",
+        "The clinical question is best framed as follows: in adult patients with septic shock admitted to ICUs in Ho Chi Minh City, Vietnam, from November 2022 to February 2024, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "A total of 236 patients were included, and 7-day and in-hospital mortality were 28.4% and 39.0%, respectively.",
+        "CAS showed moderate discriminative performance for 7-day mortality, AUC 0.697 (95% CI 0.616-0.779), and CAS ≥ 3 was an independent predictor of 7-day mortality (adjusted odds ratio 2.34, 95% CI 1.12-4.87; p=0.023).",
+        "The multivariable model demonstrated a bootstrap-corrected AUC of 0.781 for 7-day mortality, with adequate calibration (Hosmer-Lemeshow p=0.378).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Predictive models for post-intensive care syndrome: A systematic review of methodological quality and clinical applicability.",
+      "source": "Journal of critical care",
+      "date": "Nov 30 2026",
+      "type": "Systematic review / meta-analysis",
+      "summary": "To systematically identify and appraise multivariable prediction models developed or validated from 2015 onwards for domain-specific or overall post-intensive care syndrome (PICS) outcomes in adult ICU survivors, evaluating methodological quality, risk of bias, and clinical transportability. Eligible studies developed or validated multivariable prediction models for PICS outcomes in adult ICU survivors. Following PRISMA 2020 guidelines, Scopus, PubMed, Embase, and CINAHL were searched for studies published between 1 January 2015 and 2 December 2025. Cohort overlap was systematically evaluated. Risk of bias and clinical applicability were appraised using PROBAST.",
+      "analysis": "Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+      "pico": {
+        "population": "adult ICU survivors",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Ten studies (11 models) met inclusion criteria, targeting physical/functional impairment (n = 5), psychological morbidity (n = 3), cognitive impairment (n = 1), and multi-domain PICS (n = 1). Outcomes were measured via heterogeneous instruments (e.g., CPAx, Barthel Index, HADS, MoCA). Derivation AUC values ranged from 0.68 to 0.90. Calibration-in-the-..."
+      },
+      "keyResults": [
+        "Ten studies (11 models) met inclusion criteria, targeting physical/functional impairment (n = 5), psychological morbidity (n = 3), cognitive impairment (n = 1), and multi-domain PICS (n = 1).",
+        "Outcomes were measured via heterogeneous instruments (e.g., CPAx, Barthel Index, HADS, MoCA).",
+        "Derivation AUC values ranged from 0.68 to 0.90.",
+        "Calibration-in-the-large and calibration slope were universally underreported."
+      ],
+      "criticalAppraisal": [
+        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
+        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
+      ],
+      "practiceImpact": "Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Predictive models for post-intensive care syndrome.",
+          "The most clinically relevant signal was Ten studies (11 models) met inclusion criteria, targeting physical/functional impairment (n = 5), psychological morbidity (n = 3), cognitive....",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions..",
+          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
+        ],
+        "vocabulary": [
+          {
+            "term": "heterogeneity",
+            "meaning": "variation between studies or patient groups"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110480/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43110480"
+    },
+    {
+      "title": "Prognostic Performance of the Composite Acidosis Score in Septic Shock: A Multicenter Retrospective Validation from a Low- and Middle-Income Country.",
+      "source": "Shock (Augusta, Ga.)",
+      "date": "Dec 01 2026",
+      "type": "Recent research article",
+      "summary": "Conventional severity scores require multiple laboratory measurements that are frequently unavailable or delayed in resource-limited intensive care units (ICUs). A total of 236 patients were included, and 7-day and in-hospital mortality were 28.4% and 39.0%, respectively. CAS showed moderate discriminative performance for 7-day mortality, AUC 0.697 (95% CI 0.616-0.779), and CAS ≥ 3 was an independent predictor of 7-day mortality (adjusted odds ratio 2.34, 95% CI 1.12-4.87; p=0.023). The multivariable model demonstrated a bootstrap-corrected AUC of 0.781 for 7-day mortality, with adequate calibration (Hosmer-Lemeshow p=0.378). Adding CAS ≥ 3 to serum lactate produced a small but statistically significant improvement in model fit (likelihood ratio test P=0.005; integrated discrimination improvement 0.030, P=0.016), although the increase in AUC was not significant (0.754 to 0.777; P=0.196).",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "adult patients with septic shock admitted to ICUs in Ho Chi Minh City, Vietnam, from November 2022 to February 2024",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "A total of 236 patients were included, and 7-day and in-hospital mortality were 28.4% and 39.0%, respectively. CAS showed moderate discriminative performance for 7-day mortality, AUC 0.697 (95% CI 0.616-0.779), and CAS ≥ 3 was an independent predictor of 7-day mortality (adjusted odds ratio 2.34, 95% CI 1.12-4.87; p=0.023). The multivariable model..."
+      },
+      "keyResults": [
+        "A total of 236 patients were included, and 7-day and in-hospital mortality were 28.4% and 39.0%, respectively.",
+        "CAS showed moderate discriminative performance for 7-day mortality, AUC 0.697 (95% CI 0.616-0.779), and CAS ≥ 3 was an independent predictor of 7-day mortality (adjusted odds ratio 2.34, 95% CI 1.12-4.87; p=0.023).",
+        "The multivariable model demonstrated a bootstrap-corrected AUC of 0.781 for 7-day mortality, with adequate calibration (Hosmer-Lemeshow p=0.378).",
+        "Adding CAS ≥ 3 to serum lactate produced a small but statistically significant improvement in model fit (likelihood ratio test P=0.005; integrated discrimination improvement 0.030, P=0.016), although the increase in AUC was not significant (0.754 to 0.777; P=0.196)."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice.",
+        "Single-center data may not generalize well to different ICU resources or case-mix."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Prognostic Performance of the Composite Acidosis Score in Septic Shock.",
+          "The most clinically relevant signal was A total of 236 patients were included, and 7-day and in-hospital mortality were 28.4% and 39.0%, respectively..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117898/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43117898"
+    }
+  ]
+}
