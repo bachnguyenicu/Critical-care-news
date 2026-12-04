@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 2,
+  "date": "December 4, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 04, 2026.",
+        "Today we will review 2 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Quantifying the dynamic changes of urinary biomarkers and thei",
+      "sentences": [
+        "Story 1 is about Quantifying the dynamic changes of urinary biomarkers and their association with haemodynamic risk states during cardiac surgery: the Hemodynamics and Renal Biomarkers in the Operating Room (HARBOR) prospective cohort study..",
+        "This is a cohort study from British journal of anaesthesia.",
+        "The clinical question is best framed as follows: in adults undergoing on-pump coronary artery bypass and collected urine at baseline, immediately after bypass, ICU arrival, and 24 h after ICU arrival, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Among 121 participants, 18 (15%) developed creatinine-defined AKI.",
+        "Time in the high-risk haemodynamic zone was independently associated with increased NGAL (β=0.043 log2 units per 5 min; 95% CI 0.007-0.078; P=0.018), [TIMP2]⁎[IGFBP7] (β=0.014; 95% CI 0.002-0.025; P=0.023), and, in exploratory analysis, odds of creatinine-defined AKI (odds ratio 1.070; 95% CI 1.016-1.128; P=0.010).",
+        "NGAL increased post-bypass; median [TIMP2]⁎[IGFBP7] decreased intraoperatively but increased significantly 24 h after ICU arrival.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Association of preoperative sodium-glucose cotransporter 2 inh",
+      "sentences": [
+        "Story 2 is about Association of preoperative sodium-glucose cotransporter 2 inhibitor use with postoperative cardiorenal outcomes: retrospective cohort study..",
+        "This is a cohort study from British journal of anaesthesia.",
+        "The clinical question is best framed as follows: in patients with T2DM with or without HF, how should we interpret sk ratio [RR] 0.48; 95% CI 0.37-0.62), stroke (RR 0.62; 95% CI 0.45-0.85), and ICU admission (RR 0.54; 95% CI 0.40-0.73) compared with other T2DM medications. Among patients with HF, SGLT2i use was associated with lower rates of MACE (RR 0.41; 95% CI 0.20?",
+        "From April 2013 to January 2020, we identified 2 148 498 patients with T2DM without HF and 224 944 patients with T2DM and HF undergoing surgery.",
+        "Among 11 416 matched patients without HF (mean age 57 [18-84] yr; 43% female), SGLT2i use was not associated with MACEs (odds ratio 0.69; 95% confidence interval [CI] 0.47-1.03; Padjusted=0.16), but was associated with lower risk of AKI (risk ratio [RR] 0.48; 95% CI 0.37-0.62), stroke (RR 0.62; 95% CI 0.45-0.85), and ICU admission (RR 0.54; 95% CI 0.40-0.73) compared with other T2DM medications.",
+        "Among patients with HF, SGLT2i use was associated with lower rates of MACE (RR 0.41; 95% CI 0.20-0.82) and AKI (RR 0.63; 95% CI 0.47-0.85).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: For most ICU patients, this supports avoiding very tight glucose targets unless a protocol can reliably prevent severe hypoglycemia.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Quantifying the dynamic changes of urinary biomarkers and their association with haemodynamic risk states during cardiac surgery: the Hemodynamics and Renal Biomarkers in the Operating Room (HARBOR) prospective cohort study.",
+      "source": "British journal of anaesthesia",
+      "date": "Dec 03 2026",
+      "type": "Cohort study",
+      "summary": "Among 121 participants, 18 (15%) developed creatinine-defined AKI. Time in the high-risk haemodynamic zone was independently associated with increased NGAL (β=0.043 log2 units per 5 min; 95% CI 0.007-0.078; P=0.018), [TIMP2]⁎[IGFBP7] (β=0.014; 95% CI 0.002-0.025; P=0.023), and, in exploratory analysis, odds of creatinine-defined AKI (odds ratio 1.070; 95% CI 1.016-1.128; P=0.010). Intraoperative haemodynamic insults have been associated with acute kidney injury (AKI) after cardiac surgery, but previous studies relied on creatinine, which increases slowly after renal injury, limiting its use as an early, actionable biomarker. Urinary markers of renal ischaemia increase earlier, predict creatinine elevation, and detect subclinical injury. We measured urinary neutrophil gelatinase-associated lipocalin (NGAL) and tissue inhibitor of metalloproteinase 2 × insulin-like growth factor-binding protein 7 ([TIMP2]⁎[IGFBP7]), biomarkers of tubular injury and stress, during cardiac surgery to investigate their temporal relationship with intraoperative haemodynamics.",
+      "analysis": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+      "pico": {
+        "population": "adults undergoing on-pump coronary artery bypass and collected urine at baseline, immediately after bypass, ICU arrival, and 24 h after ICU arrival",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Among 121 participants, 18 (15%) developed creatinine-defined AKI. NGAL increased post-bypass; median [TIMP2]⁎[IGFBP7] decreased intraoperatively but increased significantly 24 h after ICU arrival. Time in the high-risk haemodynamic zone was independently associated with increased NGAL (β=0.043 log2 units per 5 min; 95% CI 0.007-0.078; P=0.018),..."
+      },
+      "keyResults": [
+        "Among 121 participants, 18 (15%) developed creatinine-defined AKI.",
+        "Time in the high-risk haemodynamic zone was independently associated with increased NGAL (β=0.043 log2 units per 5 min; 95% CI 0.007-0.078; P=0.018), [TIMP2]⁎[IGFBP7] (β=0.014; 95% CI 0.002-0.025; P=0.023), and, in exploratory analysis, odds of creatinine-defined AKI (odds ratio 1.070; 95% CI 1.016-1.128; P=0.010).",
+        "NGAL increased post-bypass; median [TIMP2]⁎[IGFBP7] decreased intraoperatively but increased significantly 24 h after ICU arrival.",
+        "Results were unchanged after adjustment for hypotension."
+      ],
+      "criticalAppraisal": [
+        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
+        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
+      ],
+      "practiceImpact": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Quantifying the dynamic changes of urinary biomarkers and their association with....",
+          "The most clinically relevant signal was Among 121 participants, 18 (15%) developed creatinine-defined AKI..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence..",
+          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132689/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43132689"
+    },
+    {
+      "title": "Association of preoperative sodium-glucose cotransporter 2 inhibitor use with postoperative cardiorenal outcomes: retrospective cohort study.",
+      "source": "British journal of anaesthesia",
+      "date": "Dec 02 2026",
+      "type": "Cohort study",
+      "summary": "Sodium-glucose cotransporter 2 inhibitors (SGLT2i) improve cardiorenal outcomes in patients with type 2 diabetes mellitus (T2DM) or heart failure (HF), but their impact on postoperative cardiorenal outcomes is unclear. This retrospective cohort study used the TriNetX database (TriNetX, LLC, Cambridge, MA, USA) to examine postoperative outcomes of patients with T2DM with or without HF. From April 2013 to January 2020, we identified 2 148 498 patients with T2DM without HF and 224 944 patients with T2DM and HF undergoing surgery. Among 11 416 matched patients without HF (mean age 57 [18-84] yr; 43% female), SGLT2i use was not associated with MACEs (odds ratio 0.69; 95% confidence interval [CI] 0.47-1.03; Padjusted=0.16), but was associated with lower risk of AKI (risk ratio [RR] 0.48; 95% CI 0.37-0.62), stroke (RR 0.62; 95% CI 0.45-0.85), and ICU admission (RR 0.54; 95% CI 0.40-0.73) compared with other T2DM medications. Among patients with HF, SGLT2i use was associated with lower rates of MACE (RR 0.41; 95% CI 0.20-0.82) and AKI (RR 0.63; 95% CI 0.47-0.85).",
+      "analysis": "For most ICU patients, this supports avoiding very tight glucose targets unless a protocol can reliably prevent severe hypoglycemia.",
+      "pico": {
+        "population": "patients with T2DM with or without HF",
+        "intervention": "sk ratio [RR] 0.48; 95% CI 0.37-0.62), stroke (RR 0.62; 95% CI 0.45-0.85), and ICU admission (RR 0.54; 95% CI 0.40-0.73)",
+        "comparator": "other T2DM medications. Among patients with HF, SGLT2i use was associated with lower rates of MACE (RR 0.41; 95% CI 0.20",
+        "outcomes": "From April 2013 to January 2020, we identified 2 148 498 patients with T2DM without HF and 224 944 patients with T2DM and HF undergoing surgery. Among 11 416 matched patients without HF (mean age 57 [18-84] yr; 43% female), SGLT2i use was not associated with MACEs (odds ratio 0.69; 95% confidence interval [CI] 0.47-1.03; Padjusted=0.16), but was..."
+      },
+      "keyResults": [
+        "From April 2013 to January 2020, we identified 2 148 498 patients with T2DM without HF and 224 944 patients with T2DM and HF undergoing surgery.",
+        "Among 11 416 matched patients without HF (mean age 57 [18-84] yr; 43% female), SGLT2i use was not associated with MACEs (odds ratio 0.69; 95% confidence interval [CI] 0.47-1.03; Padjusted=0.16), but was associated with lower risk of AKI (risk ratio [RR] 0.48; 95% CI 0.37-0.62), stroke (RR 0.62; 95% CI 0.45-0.85), and ICU admission (RR 0.54; 95% CI 0.40-0.73) compared with other T2DM medications.",
+        "Among patients with HF, SGLT2i use was associated with lower rates of MACE (RR 0.41; 95% CI 0.20-0.82) and AKI (RR 0.63; 95% CI 0.47-0.85).",
+        "Among patients without HF and not taking GLP-1 RAs, SGLT2i use was associated with lower risks of AKI (RR 0.41; 95% CI 0.31-0.55) and ICU admission (RR 0.61; 95% CI 0.46-0.82) compared with other T2DM medications."
+      ],
+      "criticalAppraisal": [
+        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
+        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
+      ],
+      "practiceImpact": "For most ICU patients, this supports avoiding very tight glucose targets unless a protocol can reliably prevent severe hypoglycemia.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether preoperative sodium-glucose cotransporter 2 inhibitor use with postoperative cardiorenal....",
+          "The most clinically relevant signal was From April 2013 to January 2020, we identified 2 148 498 patients with T2DM without HF and 224 944 patients with T2DM and HF undergoing surgery..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because For most ICU patients, this supports avoiding very tight glucose targets unless a protocol can reliably prevent severe hypoglycemia..",
+          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "confidence interval",
+            "meaning": "a range showing statistical uncertainty around an estimate"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether sk ratio [RR] 0.48; 95% CI 0.37-0.62), stroke (RR 0.62; 95% CI 0.45-0.85), and ICU admission (RR 0.54; 95% CI 0.40-0.73) should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126779/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43126779"
+    }
+  ]
+}
