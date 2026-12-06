@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 2,
+  "date": "December 6, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 06, 2026.",
+        "Today we will review 2 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Post-Extubation Respiratory Support Strategies in Trauma ICU P",
+      "sentences": [
+        "Story 1 is about Post-Extubation Respiratory Support Strategies in Trauma ICU Patients: A Single-Center Pragmatic Randomized Trial..",
+        "This is a randomized / clinical trial from Chest.",
+        "The clinical question is best framed as follows: in critically ill trauma adults (≥18 years) ready for extubation after successful SBT were randomized (1:1:1) to conventional facemask oxygen, CPAP, or HFNC immediately after extubation, how should we interpret rial (SBT), do high-flow nasal cannula (HFNC) or continuous positive airway pressure (CPAP) reduce 72-hour re-intubation compared with conventional oxygen therapy? In this single-center, pragmatic, three-arm randomized trial, critically ill trauma adults?",
+        "Among 453 randomized patients (conventional oxygen, n=149; CPAP, n=153; HFNC, n=151), 72-hour re-intubation occurred in 10 (6.7%), 10 (6.5%), and 15 (9.9%) patients, respectively (P=0.46).",
+        "Compared with conventional oxygen, the absolute risk difference was -0.2% (95% CI, -5.8% to 5.4%) for CPAP and +3.2% (95% CI, -3.0% to 9.5%) for HFNC, corresponding to risk ratios of 0.97 (95% CI, 0.42-2.27) and 1.48 (95% CI, 0.69-3.19), respectively.",
+        "Among TBI patients (n=255), re-intubation occurred in 9/82 (11.0%), 8/84 (9.5%), and 9/89 (10.1%) patients assigned to conventional oxygen, CPAP, and HFNC, respectively, with no statistically significant interaction between treatment assignment and TBI status (P for interaction = 0.14).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Exploratory analysis of biomarker-defined groups and hyperspec",
+      "sentences": [
+        "Story 2 is about Exploratory analysis of biomarker-defined groups and hyperspectral imaging in critical illness using the observational HySpec-ICU dataset..",
+        "This is a recent research article from Journal of critical care.",
+        "The clinical question is best framed as follows: in ICU study, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "The hypoinflammatory-like group consisted of 267 (62.4%), the intermediate group of 125 (29.2%), and the hyperinflammatory-like group of 36 (8.4%) patients.",
+        "25.1, P < 0.001), renal replacement therapy (18.4% vs.",
+        "50.0%, P < 0.001), and mortality (13.6% vs.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Post-Extubation Respiratory Support Strategies in Trauma ICU Patients: A Single-Center Pragmatic Randomized Trial.",
+      "source": "Chest",
+      "date": "Dec 04 2026",
+      "type": "Randomized / clinical trial",
+      "summary": "Among mechanically ventilated critically ill trauma patients passing a spontaneous breathing trial (SBT), do high-flow nasal cannula (HFNC) or continuous positive airway pressure (CPAP) reduce 72-hour re-intubation compared with conventional oxygen therapy? In this single-center, pragmatic, three-arm randomized trial, critically ill trauma adults (≥18 years) ready for extubation after successful SBT were randomized (1:1:1) to conventional facemask oxygen, CPAP, or HFNC immediately after extubation. The primary outcome was re-intubation within 72 hours. Among 453 randomized patients (conventional oxygen, n=149; CPAP, n=153; HFNC, n=151), 72-hour re-intubation occurred in 10 (6.7%), 10 (6.5%), and 15 (9.9%) patients, respectively (P=0.46). Compared with conventional oxygen, the absolute risk difference was -0.2% (95% CI, -5.8% to 5.4%) for CPAP and +3.2% (95% CI, -3.0% to 9.5%) for HFNC, corresponding to risk ratios of 0.97 (95% CI, 0.42-2.27) and 1.48 (95% CI, 0.69-3.19), respectively.",
+      "analysis": "Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+      "pico": {
+        "population": "critically ill trauma adults (≥18 years) ready for extubation after successful SBT were randomized (1:1:1) to conventional facemask oxygen, CPAP, or HFNC immediately after extubation",
+        "intervention": "rial (SBT), do high-flow nasal cannula (HFNC) or continuous positive airway pressure (CPAP) reduce 72-hour re-intubation",
+        "comparator": "conventional oxygen therapy? In this single-center, pragmatic, three-arm randomized trial, critically ill trauma adults",
+        "outcomes": "Among 453 randomized patients (conventional oxygen, n=149; CPAP, n=153; HFNC, n=151), 72-hour re-intubation occurred in 10 (6.7%), 10 (6.5%), and 15 (9.9%) patients, respectively (P=0.46). Compared with conventional oxygen, the absolute risk difference was -0.2% (95% CI, -5.8% to 5.4%) for CPAP and +3.2% (95% CI, -3.0% to 9.5%) for HFNC, corresponding to..."
+      },
+      "keyResults": [
+        "Among 453 randomized patients (conventional oxygen, n=149; CPAP, n=153; HFNC, n=151), 72-hour re-intubation occurred in 10 (6.7%), 10 (6.5%), and 15 (9.9%) patients, respectively (P=0.46).",
+        "Compared with conventional oxygen, the absolute risk difference was -0.2% (95% CI, -5.8% to 5.4%) for CPAP and +3.2% (95% CI, -3.0% to 9.5%) for HFNC, corresponding to risk ratios of 0.97 (95% CI, 0.42-2.27) and 1.48 (95% CI, 0.69-3.19), respectively.",
+        "Among TBI patients (n=255), re-intubation occurred in 9/82 (11.0%), 8/84 (9.5%), and 9/89 (10.1%) patients assigned to conventional oxygen, CPAP, and HFNC, respectively, with no statistically significant interaction between treatment assignment and TBI status (P for interaction = 0.14).",
+        "Exploratory multivariable analysis showed no statistically significant association between treatment assignment and re-intubation."
+      ],
+      "criticalAppraisal": [
+        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
+        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.",
+        "Single-center data may not generalize well to different ICU resources or case-mix."
+      ],
+      "practiceImpact": "Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Post-Extubation Respiratory Support Strategies in Trauma ICU Patients.",
+          "The most clinically relevant signal was Among 453 randomized patients (conventional oxygen, n=149; CPAP, n=153; HFNC, n=151), 72-hour re-intubation occurred in 10 (6.7%), 10 (6.5%), and....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions..",
+          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "absolute risk",
+            "meaning": "the actual event rate difference patients may experience"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether rial (SBT), do high-flow nasal cannula (HFNC) or continuous positive airway pressure (CPAP) reduce 72-hour re-intubation should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed",
+        "Critical Care Reviews"
+      ],
+      "curationLinks": [
+        {
+          "title": "Pragmatic randomised trial Post-extubation respiratory support strategies in trauma ICU patients Chest · Added 5 Dec 2026 ↗",
+          "url": "https://doi.org/10.1016/j.chest.2026.11.036"
+        }
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139269/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43139269"
+    },
+    {
+      "title": "Exploratory analysis of biomarker-defined groups and hyperspectral imaging in critical illness using the observational HySpec-ICU dataset.",
+      "source": "Journal of critical care",
+      "date": "Dec 04 2026",
+      "type": "Recent research article",
+      "summary": "Of 508 patients, 428 with available blood ferritin concentration, neutrophil and lymphocyte counts, and a hyperspectral image were analysed. The hypoinflammatory-like group consisted of 267 (62.4%), the intermediate group of 125 (29.2%), and the hyperinflammatory-like group of 36 (8.4%) patients. 25.1, P < 0.001), renal replacement therapy (18.4% vs. 50.0%, P < 0.001), and mortality (13.6% vs. 32.4%, P = 0.005) differed significantly.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "ICU study",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "The hypoinflammatory-like group consisted of 267 (62.4%), the intermediate group of 125 (29.2%), and the hyperinflammatory-like group of 36 (8.4%) patients. Lactate (median 11.2 vs. 11.1 vs. 24.9 mg dl-1, P < 0.001), C-reactive protein (109.5 vs. 50.1 vs. 48.8 mg l-1, P < 0.001), endothelial activation and stress index (2.0 vs. 2.0 vs. 25.1, P < 0.001),..."
+      },
+      "keyResults": [
+        "The hypoinflammatory-like group consisted of 267 (62.4%), the intermediate group of 125 (29.2%), and the hyperinflammatory-like group of 36 (8.4%) patients.",
+        "25.1, P < 0.001), renal replacement therapy (18.4% vs.",
+        "50.0%, P < 0.001), and mortality (13.6% vs.",
+        "32.4%, P = 0.005) differed significantly."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Exploratory analysis of biomarker-defined groups and hyperspectral imaging in critical....",
+          "The most clinically relevant signal was The hypoinflammatory-like group consisted of 267 (62.4%), the intermediate group of 125 (29.2%), and the hyperinflammatory-like group of 36 (8.4%)....",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138808/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43138808"
+    }
+  ]
+}
