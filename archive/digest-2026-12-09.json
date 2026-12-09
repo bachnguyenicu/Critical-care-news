@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 2,
+  "date": "December 9, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 09, 2026.",
+        "Today we will review 3 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Assessing the Diagnostic Accuracy of the Stanford Proxy Test f",
+      "sentences": [
+        "Story 1 is about Assessing the Diagnostic Accuracy of the Stanford Proxy Test for Delirium in a Cardiovascular ICU Population..",
+        "This is a recent research article from Critical care medicine.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Of these, 158 (25.8%) received a positive diagnosis of delirium per the DSM-5-based assessment.",
+        "Fifty-seven CAM-ICU examinations were unable to be completed due to limited patient participation (e.g., fluctuating arousal, agitation, or inability to engage in structured tasks), which did not affect the completion of the neuropsychiatric assessment or S-PTD examination; these were scored as CAM-ICU negative (as they failed to positively identify delirium cases).",
+        "The CAM-ICU displayed a sensitivity of 23.6%, specificity of 99.8%, positive predictive value (PPV) of 97.4%, negative predictive value (NPV) of 78.9%, failing to detect 72 of 94 assessments (76.6%) of hypoactive, 36 of 48 (75%) of mixed, and 12 of 15 (80%) of hyperactive delirium cases.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Weaning-induced pulmonary edema: A narrative review.",
+      "sentences": [
+        "Story 2 is about Weaning-induced pulmonary edema: A narrative review..",
+        "This is a recent research article from American journal of respiratory and critical care medicine.",
+        "The clinical question is best framed as follows: in critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "However, less invasive alternatives are increasingly used, such as echocardiography, hemoconcentration, elevated B-type natriuretic peptide levels, and assessment of lung water via transpulmonary thermodilution or lung ultrasound.",
+        "Weaning critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay.",
+        "Among the causes, weaning-induced pulmonary edema (WIPE) is often underrecognized, yet it accounts for nearly one-third of weaning failures.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 3 - Effect of propofol, remimazolam and etomidate on post-inductio",
+      "sentences": [
+        "Story 3 is about Effect of propofol, remimazolam and etomidate on post-induction hypotension in adults aged ≥ 80 y: a randomised clinical trial..",
+        "This is a randomized / clinical trial from Anaesthesia.",
+        "The clinical question is best framed as follows: in patient- and assessor-blind trial, adults aged ≥ 80 y undergoing non-cardiac surgery were allocated randomly to anaesthesia induction with propofol, remimazolam or etomidate, how should we interpret 70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001) compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced?",
+        "Data were analysed from 209 patients.",
+        "Post-induction hypotension occurred in 27/70 (39%), 9/70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001).",
+        "Compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced the incidence of post-induction hypotension, with no significant difference between remimazolam and etomidate.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Assessing the Diagnostic Accuracy of the Stanford Proxy Test for Delirium in a Cardiovascular ICU Population.",
+      "source": "Critical care medicine",
+      "date": "Dec 02 2026",
+      "type": "Recent research article",
+      "summary": "English-speaking adults aged 18 years or older admitted to the CV-ICU at Stanford University Medical Center. Of these, 158 (25.8%) received a positive diagnosis of delirium per the DSM-5-based assessment. Fifty-seven CAM-ICU examinations were unable to be completed due to limited patient participation (e.g., fluctuating arousal, agitation, or inability to engage in structured tasks), which did not affect the completion of the neuropsychiatric assessment or S-PTD examination; these were scored as CAM-ICU negative (as they failed to positively identify delirium cases). The CAM-ICU displayed a sensitivity of 23.6%, specificity of 99.8%, positive predictive value (PPV) of 97.4%, negative predictive value (NPV) of 78.9%, failing to detect 72 of 94 assessments (76.6%) of hypoactive, 36 of 48 (75%) of mixed, and 12 of 15 (80%) of hyperactive delirium cases. The S-PTD demonstrated a sensitivity of 94.5%, specificity of 83.6%, PPV of 65.7%, NPV of 97.9%, failing to detect 7 of 87 (8%) of hypoactive, 0 of 45 (0%) of mixed, and 1 of 14 (7.1%) of hyperactive delirium cases.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "The DSM-5-based neuropsychiatric examination was performed by a Critical Care Psychiatrist, the CAM-ICU was administered by a general physician, and the S-PTD was conducted by the ICU nursing staff. A total of 196 subjects, yielding 612 clinical sets of assessments, were included. Of these, 158 (25.8%) received a positive diagnosis of delirium per the..."
+      },
+      "keyResults": [
+        "Of these, 158 (25.8%) received a positive diagnosis of delirium per the DSM-5-based assessment.",
+        "Fifty-seven CAM-ICU examinations were unable to be completed due to limited patient participation (e.g., fluctuating arousal, agitation, or inability to engage in structured tasks), which did not affect the completion of the neuropsychiatric assessment or S-PTD examination; these were scored as CAM-ICU negative (as they failed to positively identify delirium cases).",
+        "The CAM-ICU displayed a sensitivity of 23.6%, specificity of 99.8%, positive predictive value (PPV) of 97.4%, negative predictive value (NPV) of 78.9%, failing to detect 72 of 94 assessments (76.6%) of hypoactive, 36 of 48 (75%) of mixed, and 12 of 15 (80%) of hyperactive delirium cases.",
+        "The S-PTD demonstrated a sensitivity of 94.5%, specificity of 83.6%, PPV of 65.7%, NPV of 97.9%, failing to detect 7 of 87 (8%) of hypoactive, 0 of 45 (0%) of mixed, and 1 of 14 (7.1%) of hyperactive delirium cases."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Assessing the Diagnostic Accuracy of the Stanford Proxy Test for Delirium in a....",
+          "The most clinically relevant signal was Of these, 158 (25.8%) received a positive diagnosis of delirium per the DSM-5-based assessment..",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153539/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43153539"
+    },
+    {
+      "title": "Weaning-induced pulmonary edema: A narrative review.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 08 2026",
+      "type": "Recent research article",
+      "summary": "However, less invasive alternatives are increasingly used, such as echocardiography, hemoconcentration, elevated B-type natriuretic peptide levels, and assessment of lung water via transpulmonary thermodilution or lung ultrasound. Weaning critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay. Among the causes, weaning-induced pulmonary edema (WIPE) is often underrecognized, yet it accounts for nearly one-third of weaning failures. This review summarizes current knowledge on its incidence, risk factors, mechanisms, diagnosis, and management. WIPE arises from complex cardiopulmonary interactions.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Main outcomes are those reported in the abstract; prioritize patient-centered outcomes such as mortality, ventilation duration, ICU stay, and adverse events."
+      },
+      "keyResults": [
+        "However, less invasive alternatives are increasingly used, such as echocardiography, hemoconcentration, elevated B-type natriuretic peptide levels, and assessment of lung water via transpulmonary thermodilution or lung ultrasound.",
+        "Weaning critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay.",
+        "Among the causes, weaning-induced pulmonary edema (WIPE) is often underrecognized, yet it accounts for nearly one-third of weaning failures.",
+        "This review summarizes current knowledge on its incidence, risk factors, mechanisms, diagnosis, and management."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Weaning-induced pulmonary edema.",
+          "The most clinically relevant signal was However, less invasive alternatives are increasingly used, such as echocardiography, hemoconcentration, elevated B-type natriuretic peptide levels,....",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152628/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43152628"
+    },
+    {
+      "title": "Effect of propofol, remimazolam and etomidate on post-induction hypotension in adults aged ≥ 80 y: a randomised clinical trial.",
+      "source": "Anaesthesia",
+      "date": "Dec 06 2026",
+      "type": "Randomized / clinical trial",
+      "summary": "In this single-centre, randomised, patient- and assessor-blind trial, adults aged ≥ 80 y undergoing non-cardiac surgery were allocated randomly to anaesthesia induction with propofol, remimazolam or etomidate. Data were analysed from 209 patients. Post-induction hypotension occurred in 27/70 (39%), 9/70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001). Compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced the incidence of post-induction hypotension, with no significant difference between remimazolam and etomidate. A decrease in mean arterial pressure > 30% from baseline was also less frequent with remimazolam and etomidate.",
+      "analysis": "Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+      "pico": {
+        "population": "patient- and assessor-blind trial, adults aged ≥ 80 y undergoing non-cardiac surgery were allocated randomly to anaesthesia induction with propofol, remimazolam or etomidate",
+        "intervention": "70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001)",
+        "comparator": "propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced",
+        "outcomes": "Data were analysed from 209 patients. Post-induction hypotension occurred in 27/70 (39%), 9/70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001). Compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced the..."
+      },
+      "keyResults": [
+        "Data were analysed from 209 patients.",
+        "Post-induction hypotension occurred in 27/70 (39%), 9/70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001).",
+        "Compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced the incidence of post-induction hypotension, with no significant difference between remimazolam and etomidate.",
+        "A decrease in mean arterial pressure > 30% from baseline was also less frequent with remimazolam and etomidate."
+      ],
+      "criticalAppraisal": [
+        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
+        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.",
+        "Single-center data may not generalize well to different ICU resources or case-mix."
+      ],
+      "practiceImpact": "Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether propofol, remimazolam and etomidate on post-induction hypotension in adults aged ≥ 80 y.",
+          "The most clinically relevant signal was Data were analysed from 209 patients..",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions..",
+          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether 70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001) should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144702/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43144702"
+    }
+  ]
+}
