@@ -1,56 +1,56 @@
 {
   "schemaVersion": 2,
-  "date": "December 9, 2026",
+  "date": "December 10, 2026",
   "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
   "script": [
     {
       "heading": "Intro",
       "sentences": [
-        "Welcome to Critical Care Daily for December 09, 2026.",
+        "Welcome to Critical Care Daily for December 10, 2026.",
         "Today we will review 3 recent ICU-relevant publications.",
         "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
         "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
       ]
     },
     {
-      "heading": "Story 1 - Assessing the Diagnostic Accuracy of the Stanford Proxy Test f",
+      "heading": "Story 1 - Pre-intensive care unit location and survival to hospital disc",
       "sentences": [
-        "Story 1 is about Assessing the Diagnostic Accuracy of the Stanford Proxy Test for Delirium in a Cardiovascular ICU Population..",
-        "This is a recent research article from Critical care medicine.",
+        "Story 1 is about Pre-intensive care unit location and survival to hospital discharge among patients admitted to the intensive care unit after in-hospital cardiac arrest: a nationwide registry study in Japan..",
+        "This is a recent research article from Resuscitation.",
+        "The clinical question is best framed as follows: in Intensive care PAtient Database (April 2015-March 2024), how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1).",
+        "Among 433,661 ICU admissions, 5,397 adults met the inclusion criteria: 4,197 from general wards, 331 from HDUs, and 869 from operating rooms.",
+        "After adjustment, this stepwise pattern persisted in the point estimates, with adjusted odds ratios of 1.18 (0.89-1.56) for HDUs and 1.60 (1.37-1.88) for operating rooms compared to general wards.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Large Language Model Performance in Neonatal Parenteral Nutrit",
+      "sentences": [
+        "Story 2 is about Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing..",
+        "This is a recent research article from JAMA network open.",
+        "The clinical question is best framed as follows: in intensive care unit, how should we interpret y can prescribe neonatal total parenteral nutrition (TPN, used here interchangeably with parenteral nutrition) reliably, compared with expert practice and a domain-specific supervised model. This cross-sectional study used a decade of neonatal TPN orders?",
+        "The primary cohort included 1000 neonates (430 [43.0%] female; mean [SD] gestational age, 34.4 [4.4] weeks; mean birth weight, 2.31 [0.97] kg).",
+        "All 4 LLMs scored between 78.6% (95% CI, 74.2%-82.7%) and 82.7% (95% CI, 78.8%-86.5%) on multiple-choice questions, but clinical correctness peaked at 61.7% (95% CI, 58.0%-65.2%) on open-ended items, and scores were similar with and without retrieval.",
+        "The supervised model reproduced expert practice more closely than any LLM (Pearson r, 0.88 [95% CI, 0.87-0.89] vs 0.69 [95% CI, 0.67-0.71] for the best LLM).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 3 - Pregnancy, Peripartum, and Neonatal Outcomes in Women With Mya",
+      "sentences": [
+        "Story 3 is about Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis..",
+        "This is a recent research article from JAMA network open.",
         "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Of these, 158 (25.8%) received a positive diagnosis of delirium per the DSM-5-based assessment.",
-        "Fifty-seven CAM-ICU examinations were unable to be completed due to limited patient participation (e.g., fluctuating arousal, agitation, or inability to engage in structured tasks), which did not affect the completion of the neuropsychiatric assessment or S-PTD examination; these were scored as CAM-ICU negative (as they failed to positively identify delirium cases).",
-        "The CAM-ICU displayed a sensitivity of 23.6%, specificity of 99.8%, positive predictive value (PPV) of 97.4%, negative predictive value (NPV) of 78.9%, failing to detect 72 of 94 assessments (76.6%) of hypoactive, 36 of 48 (75%) of mixed, and 12 of 15 (80%) of hyperactive delirium cases.",
+        "Cumulative incidence of pregnancy was similar between the myasthenia gravis and matched control groups (21.4% vs 21.8%; P = .81), with similar rates of live births (18.4% vs 18.1%; P = .80) and miscarriages or ectopic pregnancies (5.0% vs 5.3%; P = .73).",
+        "Any obstetrical complication was more frequent among women with myasthenia gravis (134 of 407 [32.9%] vs 444 of 1619 [27.4%]; P = .03), although individual gestational complications (labor induction, operative delivery, neonatal sepsis, congenital malformations) did not differ significantly.",
+        "Maternal postpartum readmission within 12 weeks was more frequent among women with myasthenia gravis (15 of 287 [5.2%] vs 14 of 1147 comparators [1.2%]; P < .001), and mothers and newborns in the myasthenia gravis group more often had hospital stays of 5 days or longer (mothers, 70 [24.4%] vs 105 comparators [9.2%]; newborns, 59 [20.6%] vs 114 comparators [9.9%]; both P < .001).",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
-        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
-      ]
-    },
-    {
-      "heading": "Story 2 - Weaning-induced pulmonary edema: A narrative review.",
-      "sentences": [
-        "Story 2 is about Weaning-induced pulmonary edema: A narrative review..",
-        "This is a recent research article from American journal of respiratory and critical care medicine.",
-        "The clinical question is best framed as follows: in critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "However, less invasive alternatives are increasingly used, such as echocardiography, hemoconcentration, elevated B-type natriuretic peptide levels, and assessment of lung water via transpulmonary thermodilution or lung ultrasound.",
-        "Weaning critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay.",
-        "Among the causes, weaning-induced pulmonary edema (WIPE) is often underrecognized, yet it accounts for nearly one-third of weaning failures.",
-        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
-        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
-      ]
-    },
-    {
-      "heading": "Story 3 - Effect of propofol, remimazolam and etomidate on post-inductio",
-      "sentences": [
-        "Story 3 is about Effect of propofol, remimazolam and etomidate on post-induction hypotension in adults aged ≥ 80 y: a randomised clinical trial..",
-        "This is a randomized / clinical trial from Anaesthesia.",
-        "The clinical question is best framed as follows: in patient- and assessor-blind trial, adults aged ≥ 80 y undergoing non-cardiac surgery were allocated randomly to anaesthesia induction with propofol, remimazolam or etomidate, how should we interpret 70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001) compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced?",
-        "Data were analysed from 209 patients.",
-        "Post-induction hypotension occurred in 27/70 (39%), 9/70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001).",
-        "Compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced the incidence of post-induction hypotension, with no significant difference between remimazolam and etomidate.",
-        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
+        "The bedside implication is this: This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
@@ -65,147 +65,149 @@
   ],
   "articles": [
     {
-      "title": "Assessing the Diagnostic Accuracy of the Stanford Proxy Test for Delirium in a Cardiovascular ICU Population.",
-      "source": "Critical care medicine",
-      "date": "Dec 02 2026",
+      "title": "Pre-intensive care unit location and survival to hospital discharge among patients admitted to the intensive care unit after in-hospital cardiac arrest: a nationwide registry study in Japan.",
+      "source": "Resuscitation",
+      "date": "Dec 09 2026",
       "type": "Recent research article",
-      "summary": "English-speaking adults aged 18 years or older admitted to the CV-ICU at Stanford University Medical Center. Of these, 158 (25.8%) received a positive diagnosis of delirium per the DSM-5-based assessment. Fifty-seven CAM-ICU examinations were unable to be completed due to limited patient participation (e.g., fluctuating arousal, agitation, or inability to engage in structured tasks), which did not affect the completion of the neuropsychiatric assessment or S-PTD examination; these were scored as CAM-ICU negative (as they failed to positively identify delirium cases). The CAM-ICU displayed a sensitivity of 23.6%, specificity of 99.8%, positive predictive value (PPV) of 97.4%, negative predictive value (NPV) of 78.9%, failing to detect 72 of 94 assessments (76.6%) of hypoactive, 36 of 48 (75%) of mixed, and 12 of 15 (80%) of hyperactive delirium cases. The S-PTD demonstrated a sensitivity of 94.5%, specificity of 83.6%, PPV of 65.7%, NPV of 97.9%, failing to detect 7 of 87 (8%) of hypoactive, 0 of 45 (0%) of mixed, and 1 of 14 (7.1%) of hyperactive delirium cases.",
+      "summary": "Adults emergently admitted to intensive care units (ICUs) after cardiac arrest in general wards, HDUs, or operating rooms were included. The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1). In-hospital cardiac arrest (IHCA) is associated with high mortality, and survival reportedly varies according to the IHCA location, partly because of varying nurse-to-patient ratios and monitoring capabilities. Focusing on the high-dependency unit (HDU), an intermediate unit between the operating room and general ward, we investigated whether a stepwise relationship exists between the treatment intensity at the IHCA location and survival. This retrospective cohort study used the Japanese Intensive care PAtient Database (April 2015-March 2024).",
       "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "Intensive care PAtient Database (April 2015-March 2024)",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Among 433,661 ICU admissions, 5,397 adults met the inclusion criteria: 4,197 from general wards, 331 from HDUs, and 869 from operating rooms. The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1). After adjustment, this stepwise pattern persisted in the point..."
+      },
+      "keyResults": [
+        "The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1).",
+        "Among 433,661 ICU admissions, 5,397 adults met the inclusion criteria: 4,197 from general wards, 331 from HDUs, and 869 from operating rooms.",
+        "After adjustment, this stepwise pattern persisted in the point estimates, with adjusted odds ratios of 1.18 (0.89-1.56) for HDUs and 1.60 (1.37-1.88) for operating rooms compared to general wards."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Pre-intensive care unit location and survival to hospital discharge among patients admitted....",
+          "The most clinically relevant signal was The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1)..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "confidence interval",
+            "meaning": "a range showing statistical uncertainty around an estimate"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160291/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43160291"
+    },
+    {
+      "title": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing.",
+      "source": "JAMA network open",
+      "date": "Dec 01 2026",
+      "type": "Recent research article",
+      "summary": "The primary cohort included 1000 neonates (430 [43.0%] female; mean [SD] gestational age, 34.4 [4.4] weeks; mean birth weight, 2.31 [0.97] kg). All 4 LLMs scored between 78.6% (95% CI, 74.2%-82.7%) and 82.7% (95% CI, 78.8%-86.5%) on multiple-choice questions, but clinical correctness peaked at 61.7% (95% CI, 58.0%-65.2%) on open-ended items, and scores were similar with and without retrieval. The supervised model reproduced expert practice more closely than any LLM (Pearson r, 0.88 [95% CI, 0.87-0.89] vs 0.69 [95% CI, 0.67-0.71] for the best LLM). Agreement varied modestly across prompt designs, and LLM model 4 did not meet all 9 safety criteria with or without safety instructions. Large language models (LLMs) achieve high accuracy on medical licensing examinations, yet their suitability for complex prescribing, where decisions are multicomponent, quantitative, and judgment-driven, remains untested.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "intensive care unit",
+        "intervention": "y can prescribe neonatal total parenteral nutrition (TPN, used here interchangeably with parenteral nutrition) reliably,",
+        "comparator": "expert practice and a domain-specific supervised model. This cross-sectional study used a decade of neonatal TPN orders",
+        "outcomes": "Multiple-choice accuracy, clinical correctness of open-ended answers, agreement of prescriptions with expert orders, compliance with 9 pharmacy and physical-stability criteria, and prescription changes under adversarial suggestions."
+      },
+      "keyResults": [
+        "The primary cohort included 1000 neonates (430 [43.0%] female; mean [SD] gestational age, 34.4 [4.4] weeks; mean birth weight, 2.31 [0.97] kg).",
+        "All 4 LLMs scored between 78.6% (95% CI, 74.2%-82.7%) and 82.7% (95% CI, 78.8%-86.5%) on multiple-choice questions, but clinical correctness peaked at 61.7% (95% CI, 58.0%-65.2%) on open-ended items, and scores were similar with and without retrieval.",
+        "The supervised model reproduced expert practice more closely than any LLM (Pearson r, 0.88 [95% CI, 0.87-0.89] vs 0.69 [95% CI, 0.67-0.71] for the best LLM).",
+        "Agreement varied modestly across prompt designs, and LLM model 4 did not meet all 9 safety criteria with or without safety instructions."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice.",
+        "Single-center data may not generalize well to different ICU resources or case-mix."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing.",
+          "The most clinically relevant signal was The primary cohort included 1000 neonates (430 [43.0%] female; mean [SD] gestational age, 34.4 [4.4] weeks; mean birth weight, 2.31 [0.97] kg)..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether y can prescribe neonatal total parenteral nutrition (TPN, used here interchangeably with parenteral nutrition) reliably, should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158314/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43158314"
+    },
+    {
+      "title": "Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis.",
+      "source": "JAMA network open",
+      "date": "Dec 01 2026",
+      "type": "Recent research article",
+      "summary": "Cumulative incidence of pregnancy was similar between the myasthenia gravis and matched control groups (21.4% vs 21.8%; P = .81), with similar rates of live births (18.4% vs 18.1%; P = .80) and miscarriages or ectopic pregnancies (5.0% vs 5.3%; P = .73). Any obstetrical complication was more frequent among women with myasthenia gravis (134 of 407 [32.9%] vs 444 of 1619 [27.4%]; P = .03), although individual gestational complications (labor induction, operative delivery, neonatal sepsis, congenital malformations) did not differ significantly. Maternal postpartum readmission within 12 weeks was more frequent among women with myasthenia gravis (15 of 287 [5.2%] vs 14 of 1147 comparators [1.2%]; P < .001), and mothers and newborns in the myasthenia gravis group more often had hospital stays of 5 days or longer (mothers, 70 [24.4%] vs 105 comparators [9.2%]; newborns, 59 [20.6%] vs 114 comparators [9.9%]; both P < .001). Low birth weight was more frequent among infants of mothers with myasthenia gravis (33 [11.5%] vs 86 [7.5%] in the control group; P = .03). Neonatal myasthenia gravis occurred in 11 infants (3.8%) born to mothers with myasthenia gravis.",
+      "analysis": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
       "pico": {
         "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
         "intervention": "Exposure or intervention stated in the title/objective.",
         "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "The DSM-5-based neuropsychiatric examination was performed by a Critical Care Psychiatrist, the CAM-ICU was administered by a general physician, and the S-PTD was conducted by the ICU nursing staff. A total of 196 subjects, yielding 612 clinical sets of assessments, were included. Of these, 158 (25.8%) received a positive diagnosis of delirium per the..."
+        "outcomes": "The primary outcomes were pregnancy and live birth rates. Secondary outcomes included gestational, peripartum, maternal, and neonatal complications. Characteristics were summarized as counts and percentages and compared using absolute standardized differences."
       },
       "keyResults": [
-        "Of these, 158 (25.8%) received a positive diagnosis of delirium per the DSM-5-based assessment.",
-        "Fifty-seven CAM-ICU examinations were unable to be completed due to limited patient participation (e.g., fluctuating arousal, agitation, or inability to engage in structured tasks), which did not affect the completion of the neuropsychiatric assessment or S-PTD examination; these were scored as CAM-ICU negative (as they failed to positively identify delirium cases).",
-        "The CAM-ICU displayed a sensitivity of 23.6%, specificity of 99.8%, positive predictive value (PPV) of 97.4%, negative predictive value (NPV) of 78.9%, failing to detect 72 of 94 assessments (76.6%) of hypoactive, 36 of 48 (75%) of mixed, and 12 of 15 (80%) of hyperactive delirium cases.",
-        "The S-PTD demonstrated a sensitivity of 94.5%, specificity of 83.6%, PPV of 65.7%, NPV of 97.9%, failing to detect 7 of 87 (8%) of hypoactive, 0 of 45 (0%) of mixed, and 1 of 14 (7.1%) of hyperactive delirium cases."
+        "Cumulative incidence of pregnancy was similar between the myasthenia gravis and matched control groups (21.4% vs 21.8%; P = .81), with similar rates of live births (18.4% vs 18.1%; P = .80) and miscarriages or ectopic pregnancies (5.0% vs 5.3%; P = .73).",
+        "Any obstetrical complication was more frequent among women with myasthenia gravis (134 of 407 [32.9%] vs 444 of 1619 [27.4%]; P = .03), although individual gestational complications (labor induction, operative delivery, neonatal sepsis, congenital malformations) did not differ significantly.",
+        "Maternal postpartum readmission within 12 weeks was more frequent among women with myasthenia gravis (15 of 287 [5.2%] vs 14 of 1147 comparators [1.2%]; P < .001), and mothers and newborns in the myasthenia gravis group more often had hospital stays of 5 days or longer (mothers, 70 [24.4%] vs 105 comparators [9.2%]; newborns, 59 [20.6%] vs 114 comparators [9.9%]; both P < .001).",
+        "Low birth weight was more frequent among infants of mothers with myasthenia gravis (33 [11.5%] vs 86 [7.5%] in the control group; P = .03)."
       ],
       "criticalAppraisal": [
         "Early evidence: useful for awareness, not enough alone to change practice."
       ],
-      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "practiceImpact": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Assessing the Diagnostic Accuracy of the Stanford Proxy Test for Delirium in a....",
-          "The most clinically relevant signal was Of these, 158 (25.8%) received a positive diagnosis of delirium per the DSM-5-based assessment..",
+          "This study examined whether Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis.",
+          "The most clinically relevant signal was Cumulative incidence of pregnancy was similar between the myasthenia gravis and matched control groups (21.4% vs 21.8%; P = .81), with similar....",
           "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
-          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "For bedside practice, this matters because This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time..",
           "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
-        ],
-        "vocabulary": [
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
-          },
-          {
-            "term": "patient-centered outcome",
-            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153539/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43153539"
-    },
-    {
-      "title": "Weaning-induced pulmonary edema: A narrative review.",
-      "source": "American journal of respiratory and critical care medicine",
-      "date": "Dec 08 2026",
-      "type": "Recent research article",
-      "summary": "However, less invasive alternatives are increasingly used, such as echocardiography, hemoconcentration, elevated B-type natriuretic peptide levels, and assessment of lung water via transpulmonary thermodilution or lung ultrasound. Weaning critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay. Among the causes, weaning-induced pulmonary edema (WIPE) is often underrecognized, yet it accounts for nearly one-third of weaning failures. This review summarizes current knowledge on its incidence, risk factors, mechanisms, diagnosis, and management. WIPE arises from complex cardiopulmonary interactions.",
-      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
-      "pico": {
-        "population": "critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Main outcomes are those reported in the abstract; prioritize patient-centered outcomes such as mortality, ventilation duration, ICU stay, and adverse events."
-      },
-      "keyResults": [
-        "However, less invasive alternatives are increasingly used, such as echocardiography, hemoconcentration, elevated B-type natriuretic peptide levels, and assessment of lung water via transpulmonary thermodilution or lung ultrasound.",
-        "Weaning critically ill patients from mechanical ventilation is a key step in recovery, as prolonged ventilation increases intensive care unit stay.",
-        "Among the causes, weaning-induced pulmonary edema (WIPE) is often underrecognized, yet it accounts for nearly one-third of weaning failures.",
-        "This review summarizes current knowledge on its incidence, risk factors, mechanisms, diagnosis, and management."
-      ],
-      "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice."
-      ],
-      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether Weaning-induced pulmonary edema.",
-          "The most clinically relevant signal was However, less invasive alternatives are increasingly used, such as echocardiography, hemoconcentration, elevated B-type natriuretic peptide levels,....",
-          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
-          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
-          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
-        ],
-        "vocabulary": [
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
-          },
-          {
-            "term": "patient-centered outcome",
-            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152628/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43152628"
-    },
-    {
-      "title": "Effect of propofol, remimazolam and etomidate on post-induction hypotension in adults aged ≥ 80 y: a randomised clinical trial.",
-      "source": "Anaesthesia",
-      "date": "Dec 06 2026",
-      "type": "Randomized / clinical trial",
-      "summary": "In this single-centre, randomised, patient- and assessor-blind trial, adults aged ≥ 80 y undergoing non-cardiac surgery were allocated randomly to anaesthesia induction with propofol, remimazolam or etomidate. Data were analysed from 209 patients. Post-induction hypotension occurred in 27/70 (39%), 9/70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001). Compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced the incidence of post-induction hypotension, with no significant difference between remimazolam and etomidate. A decrease in mean arterial pressure > 30% from baseline was also less frequent with remimazolam and etomidate.",
-      "analysis": "Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
-      "pico": {
-        "population": "patient- and assessor-blind trial, adults aged ≥ 80 y undergoing non-cardiac surgery were allocated randomly to anaesthesia induction with propofol, remimazolam or etomidate",
-        "intervention": "70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001)",
-        "comparator": "propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced",
-        "outcomes": "Data were analysed from 209 patients. Post-induction hypotension occurred in 27/70 (39%), 9/70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001). Compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced the..."
-      },
-      "keyResults": [
-        "Data were analysed from 209 patients.",
-        "Post-induction hypotension occurred in 27/70 (39%), 9/70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001).",
-        "Compared with propofol, remimazolam (RR 0.33, 95%CI 0.17-0.64, p < 0.001) and etomidate (RR 0.49, 95%CI 0.27-0.85, p = 0.010) reduced the incidence of post-induction hypotension, with no significant difference between remimazolam and etomidate.",
-        "A decrease in mean arterial pressure > 30% from baseline was also less frequent with remimazolam and etomidate."
-      ],
-      "criticalAppraisal": [
-        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
-        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.",
-        "Single-center data may not generalize well to different ICU resources or case-mix."
-      ],
-      "practiceImpact": "Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether propofol, remimazolam and etomidate on post-induction hypotension in adults aged ≥ 80 y.",
-          "The most clinically relevant signal was Data were analysed from 209 patients..",
-          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
-          "For bedside practice, this matters because Use this for journal club before practice change; decide whether the measured outcome is important enough for bedside decisions..",
-          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
         ],
         "vocabulary": [
           {
@@ -225,15 +227,15 @@
             "meaning": "an outcome patients would directly value, such as survival or functional recovery"
           }
         ],
-        "speakingPrompt": "In one sentence, explain whether 70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p < 0.001) should change ICU practice today."
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
       },
       "sourceSignals": [
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144702/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159086/",
       "urlLabel": "View on PubMed",
-      "pmid": "43144702"
+      "pmid": "43159086"
     }
   ]
 }
