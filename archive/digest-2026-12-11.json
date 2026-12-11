@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 2,
+  "date": "December 11, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 11, 2026.",
+        "Today we will review 3 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Positive end-expiratory pressure titration with electrical imp",
+      "sentences": [
+        "Story 1 is about Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial..",
+        "This is a randomized / clinical trial from American journal of respiratory and critical care medicine.",
+        "The clinical question is best framed as follows: in patients with mild-to-severe ARDS in 17 ICUs across China, how should we interpret Positive end-expiratory pressure titration with electrical impedance tomography compared with low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial?",
+        "The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group.",
+        "The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92).",
+        "No significant differences were observed in secondary endpoints, including length of ICU stay, 28-day ventilator-free days, change in SOFA score within the first 48 hours.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Heterogeneity of Treatment Effect of High PEEP on Survival in ",
+      "sentences": [
+        "Story 2 is about Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome..",
+        "This is a recent research article from American journal of respiratory and critical care medicine.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type.",
+        "Our pre-registered HTE models did not replicate HTE in external validation, and previously hypothesized HTE across oxygenation response or inflammatory subphenotypes was not confirmed in new data.",
+        "HTE across baseline PaO2/FiO2 subgroups was only confirmed when PaO2/FiO2 was measured at PEEP ≤8 cmH2O.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 3 - Hemodynamic Effects of Ketamine vs Etomidate During Tracheal I",
+      "sentences": [
+        "Story 3 is about Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults..",
+        "This is a recent research article from American journal of respiratory and critical care medicine.",
+        "The clinical question is best framed as follows: in critically ill adults undergoing emergency tracheal intubation to ketamine or etomidate for induction of anesthesia, how should we interpret Hemodynamic Effects of Ketamine compared with Etomidate During Tracheal Intubation of Critically Ill Adults?",
+        "Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs.",
+        "10.1%), decrease in systolic blood pressure greater than 30 mm Hg (23.9% vs.",
+        "14.7%), and cardiovascular collapse (24.1% vs.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 11 2026",
+      "type": "Randomized / clinical trial",
+      "summary": "Patients were randomized at a targeted 1:1 ratio using centralized minimization, balanced by etiology (pulmonary/extrapulmonary) and PaO₂/FiO₂ (≥150/ <150 mm Hg), to either EIT group or control group (low PEEP/FiO2 table). The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group. The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92). No significant differences were observed in secondary endpoints, including length of ICU stay, 28-day ventilator-free days, change in SOFA score within the first 48 hours. The effect of electrical impedance tomography (EIT)-guided positive end-expiratory pressure (PEEP) titration on outcomes in patients with acute respiratory distress syndrome (ARDS) remains uncertain.",
+      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "pico": {
+        "population": "patients with mild-to-severe ARDS in 17 ICUs across China",
+        "intervention": "Positive end-expiratory pressure titration with electrical impedance tomography",
+        "comparator": "low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial",
+        "outcomes": "The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group. The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92). No significant differences were observed in secondary endpoints, including..."
+      },
+      "keyResults": [
+        "The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group.",
+        "The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92).",
+        "No significant differences were observed in secondary endpoints, including length of ICU stay, 28-day ventilator-free days, change in SOFA score within the first 48 hours.",
+        "The EIT group had higher plateau and driving pressures and lower respiratory system compliance at 1 hour after intervention."
+      ],
+      "criticalAppraisal": [
+        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
+        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat."
+      ],
+      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Positive end-expiratory pressure titration with electrical impedance tomography versus low....",
+          "The most clinically relevant signal was The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
+          "I would interpret this cautiously because Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "absolute risk",
+            "meaning": "the actual event rate difference patients may experience"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Positive end-expiratory pressure titration with electrical impedance tomography should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167983/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43167983"
+    },
+    {
+      "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 09 2026",
+      "type": "Recent research article",
+      "summary": "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type. Our pre-registered HTE models did not replicate HTE in external validation, and previously hypothesized HTE across oxygenation response or inflammatory subphenotypes was not confirmed in new data. Previously hypothesized HTE across oxygenation response to increased PEEP or inflammatory subphenotypes, were not confirmed. Multiple randomized controlled trials (RCTs) comparing higher versus lower Positive End-Expiratory Pressure (PEEP) strategies in ARDS showed no survival benefit. To examine potential heterogeneity of treatment effect (HTE) across different higher PEEP regimes, considering the use and type of recruitment maneuver (RM) and PEEP titration technique, as well as across baseline patient characteristics.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type. HTE across baseline PaO2/FiO2 subgroups was only confirmed when PaO2/FiO2 was measured at PEEP ≤8 cmH2O. Our pre-registered HTE models did not replicate HTE in external validation, and..."
+      },
+      "keyResults": [
+        "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type.",
+        "Our pre-registered HTE models did not replicate HTE in external validation, and previously hypothesized HTE across oxygenation response or inflammatory subphenotypes was not confirmed in new data.",
+        "HTE across baseline PaO2/FiO2 subgroups was only confirmed when PaO2/FiO2 was measured at PEEP ≤8 cmH2O."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress....",
+          "The most clinically relevant signal was Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM....",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "heterogeneity",
+            "meaning": "variation between studies or patient groups"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161986/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43161986"
+    },
+    {
+      "title": "Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 11 2026",
+      "type": "Recent research article",
+      "summary": "The Randomized Trial of Sedative Choice for Intubation (RSI) found that ketamine increased cardiovascular collapse-a composite of hypotension, vasopressor receipt, or cardiac arrest-during emergency tracheal intubation compared with etomidate. Whether this difference reflects greater hypotension rather than vasopressor administration alone, varies according to patients' baseline hemodynamic characteristics, or can be mitigated by lower ketamine doses is unknown. To compare the hemodynamic effects of ketamine versus etomidate during emergency tracheal intubation and evaluate whether baseline patient characteristics or induction medication dose modify these effects. Secondary analysis of the RSI trial, which randomized critically ill adults undergoing emergency tracheal intubation to ketamine or etomidate for induction of anesthesia. Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "critically ill adults undergoing emergency tracheal intubation to ketamine or etomidate for induction of anesthesia",
+        "intervention": "Hemodynamic Effects of Ketamine",
+        "comparator": "Etomidate During Tracheal Intubation of Critically Ill Adults",
+        "outcomes": "Among 2,535 intubations, 1,268 were randomized to ketamine and 1,267 to etomidate. Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs. 10.1%), decrease in systolic blood pressure greater than 30 mm Hg (23.9% vs. 14.7%), and cardiovascular collapse (24.1% vs. 17.5%). The..."
+      },
+      "keyResults": [
+        "Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs.",
+        "10.1%), decrease in systolic blood pressure greater than 30 mm Hg (23.9% vs.",
+        "14.7%), and cardiovascular collapse (24.1% vs.",
+        "Among 2,535 intubations, 1,268 were randomized to ketamine and 1,267 to etomidate."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Hemodynamic Effects of Ketamine versus Etomidate During Tracheal Intubation of Critically....",
+          "The most clinically relevant signal was Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs..",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Hemodynamic Effects of Ketamine should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167986/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43167986"
+    }
+  ]
+}

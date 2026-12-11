@@ -1,56 +1,56 @@
 {
   "schemaVersion": 2,
-  "date": "December 10, 2026",
+  "date": "December 11, 2026",
   "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
   "script": [
     {
       "heading": "Intro",
       "sentences": [
-        "Welcome to Critical Care Daily for December 10, 2026.",
+        "Welcome to Critical Care Daily for December 11, 2026.",
         "Today we will review 3 recent ICU-relevant publications.",
         "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
         "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
       ]
     },
     {
-      "heading": "Story 1 - Pre-intensive care unit location and survival to hospital disc",
+      "heading": "Story 1 - Positive end-expiratory pressure titration with electrical imp",
       "sentences": [
-        "Story 1 is about Pre-intensive care unit location and survival to hospital discharge among patients admitted to the intensive care unit after in-hospital cardiac arrest: a nationwide registry study in Japan..",
-        "This is a recent research article from Resuscitation.",
-        "The clinical question is best framed as follows: in Intensive care PAtient Database (April 2015-March 2024), how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1).",
-        "Among 433,661 ICU admissions, 5,397 adults met the inclusion criteria: 4,197 from general wards, 331 from HDUs, and 869 from operating rooms.",
-        "After adjustment, this stepwise pattern persisted in the point estimates, with adjusted odds ratios of 1.18 (0.89-1.56) for HDUs and 1.60 (1.37-1.88) for operating rooms compared to general wards.",
+        "Story 1 is about Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial..",
+        "This is a randomized / clinical trial from American journal of respiratory and critical care medicine.",
+        "The clinical question is best framed as follows: in patients with mild-to-severe ARDS in 17 ICUs across China, how should we interpret Positive end-expiratory pressure titration with electrical impedance tomography compared with low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial?",
+        "The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group.",
+        "The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92).",
+        "No significant differences were observed in secondary endpoints, including length of ICU stay, 28-day ventilator-free days, change in SOFA score within the first 48 hours.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 2 - Large Language Model Performance in Neonatal Parenteral Nutrit",
+      "heading": "Story 2 - Heterogeneity of Treatment Effect of High PEEP on Survival in ",
       "sentences": [
-        "Story 2 is about Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing..",
-        "This is a recent research article from JAMA network open.",
-        "The clinical question is best framed as follows: in intensive care unit, how should we interpret y can prescribe neonatal total parenteral nutrition (TPN, used here interchangeably with parenteral nutrition) reliably, compared with expert practice and a domain-specific supervised model. This cross-sectional study used a decade of neonatal TPN orders?",
-        "The primary cohort included 1000 neonates (430 [43.0%] female; mean [SD] gestational age, 34.4 [4.4] weeks; mean birth weight, 2.31 [0.97] kg).",
-        "All 4 LLMs scored between 78.6% (95% CI, 74.2%-82.7%) and 82.7% (95% CI, 78.8%-86.5%) on multiple-choice questions, but clinical correctness peaked at 61.7% (95% CI, 58.0%-65.2%) on open-ended items, and scores were similar with and without retrieval.",
-        "The supervised model reproduced expert practice more closely than any LLM (Pearson r, 0.88 [95% CI, 0.87-0.89] vs 0.69 [95% CI, 0.67-0.71] for the best LLM).",
-        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
-        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
-      ]
-    },
-    {
-      "heading": "Story 3 - Pregnancy, Peripartum, and Neonatal Outcomes in Women With Mya",
-      "sentences": [
-        "Story 3 is about Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis..",
-        "This is a recent research article from JAMA network open.",
+        "Story 2 is about Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome..",
+        "This is a recent research article from American journal of respiratory and critical care medicine.",
         "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Cumulative incidence of pregnancy was similar between the myasthenia gravis and matched control groups (21.4% vs 21.8%; P = .81), with similar rates of live births (18.4% vs 18.1%; P = .80) and miscarriages or ectopic pregnancies (5.0% vs 5.3%; P = .73).",
-        "Any obstetrical complication was more frequent among women with myasthenia gravis (134 of 407 [32.9%] vs 444 of 1619 [27.4%]; P = .03), although individual gestational complications (labor induction, operative delivery, neonatal sepsis, congenital malformations) did not differ significantly.",
-        "Maternal postpartum readmission within 12 weeks was more frequent among women with myasthenia gravis (15 of 287 [5.2%] vs 14 of 1147 comparators [1.2%]; P < .001), and mothers and newborns in the myasthenia gravis group more often had hospital stays of 5 days or longer (mothers, 70 [24.4%] vs 105 comparators [9.2%]; newborns, 59 [20.6%] vs 114 comparators [9.9%]; both P < .001).",
+        "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type.",
+        "Our pre-registered HTE models did not replicate HTE in external validation, and previously hypothesized HTE across oxygenation response or inflammatory subphenotypes was not confirmed in new data.",
+        "HTE across baseline PaO2/FiO2 subgroups was only confirmed when PaO2/FiO2 was measured at PEEP ≤8 cmH2O.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 3 - Hemodynamic Effects of Ketamine vs Etomidate During Tracheal I",
+      "sentences": [
+        "Story 3 is about Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults..",
+        "This is a recent research article from American journal of respiratory and critical care medicine.",
+        "The clinical question is best framed as follows: in critically ill adults undergoing emergency tracheal intubation to ketamine or etomidate for induction of anesthesia, how should we interpret Hemodynamic Effects of Ketamine compared with Etomidate During Tracheal Intubation of Critically Ill Adults?",
+        "Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs.",
+        "10.1%), decrease in systolic blood pressure greater than 30 mm Hg (23.9% vs.",
+        "14.7%), and cardiovascular collapse (24.1% vs.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
@@ -65,34 +65,36 @@
   ],
   "articles": [
     {
-      "title": "Pre-intensive care unit location and survival to hospital discharge among patients admitted to the intensive care unit after in-hospital cardiac arrest: a nationwide registry study in Japan.",
-      "source": "Resuscitation",
-      "date": "Dec 09 2026",
-      "type": "Recent research article",
-      "summary": "Adults emergently admitted to intensive care units (ICUs) after cardiac arrest in general wards, HDUs, or operating rooms were included. The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1). In-hospital cardiac arrest (IHCA) is associated with high mortality, and survival reportedly varies according to the IHCA location, partly because of varying nurse-to-patient ratios and monitoring capabilities. Focusing on the high-dependency unit (HDU), an intermediate unit between the operating room and general ward, we investigated whether a stepwise relationship exists between the treatment intensity at the IHCA location and survival. This retrospective cohort study used the Japanese Intensive care PAtient Database (April 2015-March 2024).",
-      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "title": "Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 11 2026",
+      "type": "Randomized / clinical trial",
+      "summary": "Patients were randomized at a targeted 1:1 ratio using centralized minimization, balanced by etiology (pulmonary/extrapulmonary) and PaO₂/FiO₂ (≥150/ <150 mm Hg), to either EIT group or control group (low PEEP/FiO2 table). The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group. The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92). No significant differences were observed in secondary endpoints, including length of ICU stay, 28-day ventilator-free days, change in SOFA score within the first 48 hours. The effect of electrical impedance tomography (EIT)-guided positive end-expiratory pressure (PEEP) titration on outcomes in patients with acute respiratory distress syndrome (ARDS) remains uncertain.",
+      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
       "pico": {
-        "population": "Intensive care PAtient Database (April 2015-March 2024)",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Among 433,661 ICU admissions, 5,397 adults met the inclusion criteria: 4,197 from general wards, 331 from HDUs, and 869 from operating rooms. The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1). After adjustment, this stepwise pattern persisted in the point..."
+        "population": "patients with mild-to-severe ARDS in 17 ICUs across China",
+        "intervention": "Positive end-expiratory pressure titration with electrical impedance tomography",
+        "comparator": "low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial",
+        "outcomes": "The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group. The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92). No significant differences were observed in secondary endpoints, including..."
       },
       "keyResults": [
-        "The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1).",
-        "Among 433,661 ICU admissions, 5,397 adults met the inclusion criteria: 4,197 from general wards, 331 from HDUs, and 869 from operating rooms.",
-        "After adjustment, this stepwise pattern persisted in the point estimates, with adjusted odds ratios of 1.18 (0.89-1.56) for HDUs and 1.60 (1.37-1.88) for operating rooms compared to general wards."
+        "The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group.",
+        "The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92).",
+        "No significant differences were observed in secondary endpoints, including length of ICU stay, 28-day ventilator-free days, change in SOFA score within the first 48 hours.",
+        "The EIT group had higher plateau and driving pressures and lower respiratory system compliance at 1 hour after intervention."
       ],
       "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice."
+        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
+        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat."
       ],
-      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Pre-intensive care unit location and survival to hospital discharge among patients admitted....",
-          "The most clinically relevant signal was The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1)..",
+          "This study examined whether Positive end-expiratory pressure titration with electrical impedance tomography versus low....",
+          "The most clinically relevant signal was The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group..",
           "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
-          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
+          "I would interpret this cautiously because Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.."
         ],
         "vocabulary": [
           {
@@ -100,8 +102,8 @@
             "meaning": "the main outcome the investigators planned to test"
           },
           {
-            "term": "confidence interval",
-            "meaning": "a range showing statistical uncertainty around an estimate"
+            "term": "absolute risk",
+            "meaning": "the actual event rate difference patients may experience"
           },
           {
             "term": "applicability",
@@ -112,107 +114,50 @@
             "meaning": "the numerical size and direction of the treatment or exposure effect"
           }
         ],
-        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+        "speakingPrompt": "In one sentence, explain whether Positive end-expiratory pressure titration with electrical impedance tomography should change ICU practice today."
       },
       "sourceSignals": [
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43160291/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167983/",
       "urlLabel": "View on PubMed",
-      "pmid": "43160291"
+      "pmid": "43167983"
     },
     {
-      "title": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing.",
-      "source": "JAMA network open",
-      "date": "Dec 01 2026",
+      "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 09 2026",
       "type": "Recent research article",
-      "summary": "The primary cohort included 1000 neonates (430 [43.0%] female; mean [SD] gestational age, 34.4 [4.4] weeks; mean birth weight, 2.31 [0.97] kg). All 4 LLMs scored between 78.6% (95% CI, 74.2%-82.7%) and 82.7% (95% CI, 78.8%-86.5%) on multiple-choice questions, but clinical correctness peaked at 61.7% (95% CI, 58.0%-65.2%) on open-ended items, and scores were similar with and without retrieval. The supervised model reproduced expert practice more closely than any LLM (Pearson r, 0.88 [95% CI, 0.87-0.89] vs 0.69 [95% CI, 0.67-0.71] for the best LLM). Agreement varied modestly across prompt designs, and LLM model 4 did not meet all 9 safety criteria with or without safety instructions. Large language models (LLMs) achieve high accuracy on medical licensing examinations, yet their suitability for complex prescribing, where decisions are multicomponent, quantitative, and judgment-driven, remains untested.",
+      "summary": "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type. Our pre-registered HTE models did not replicate HTE in external validation, and previously hypothesized HTE across oxygenation response or inflammatory subphenotypes was not confirmed in new data. Previously hypothesized HTE across oxygenation response to increased PEEP or inflammatory subphenotypes, were not confirmed. Multiple randomized controlled trials (RCTs) comparing higher versus lower Positive End-Expiratory Pressure (PEEP) strategies in ARDS showed no survival benefit. To examine potential heterogeneity of treatment effect (HTE) across different higher PEEP regimes, considering the use and type of recruitment maneuver (RM) and PEEP titration technique, as well as across baseline patient characteristics.",
       "analysis": "Use as an awareness item; read the full article before applying it clinically.",
-      "pico": {
-        "population": "intensive care unit",
-        "intervention": "y can prescribe neonatal total parenteral nutrition (TPN, used here interchangeably with parenteral nutrition) reliably,",
-        "comparator": "expert practice and a domain-specific supervised model. This cross-sectional study used a decade of neonatal TPN orders",
-        "outcomes": "Multiple-choice accuracy, clinical correctness of open-ended answers, agreement of prescriptions with expert orders, compliance with 9 pharmacy and physical-stability criteria, and prescription changes under adversarial suggestions."
-      },
-      "keyResults": [
-        "The primary cohort included 1000 neonates (430 [43.0%] female; mean [SD] gestational age, 34.4 [4.4] weeks; mean birth weight, 2.31 [0.97] kg).",
-        "All 4 LLMs scored between 78.6% (95% CI, 74.2%-82.7%) and 82.7% (95% CI, 78.8%-86.5%) on multiple-choice questions, but clinical correctness peaked at 61.7% (95% CI, 58.0%-65.2%) on open-ended items, and scores were similar with and without retrieval.",
-        "The supervised model reproduced expert practice more closely than any LLM (Pearson r, 0.88 [95% CI, 0.87-0.89] vs 0.69 [95% CI, 0.67-0.71] for the best LLM).",
-        "Agreement varied modestly across prompt designs, and LLM model 4 did not meet all 9 safety criteria with or without safety instructions."
-      ],
-      "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice.",
-        "Single-center data may not generalize well to different ICU resources or case-mix."
-      ],
-      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing.",
-          "The most clinically relevant signal was The primary cohort included 1000 neonates (430 [43.0%] female; mean [SD] gestational age, 34.4 [4.4] weeks; mean birth weight, 2.31 [0.97] kg)..",
-          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
-          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
-        ],
-        "vocabulary": [
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
-          },
-          {
-            "term": "patient-centered outcome",
-            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether y can prescribe neonatal total parenteral nutrition (TPN, used here interchangeably with parenteral nutrition) reliably, should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158314/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43158314"
-    },
-    {
-      "title": "Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis.",
-      "source": "JAMA network open",
-      "date": "Dec 01 2026",
-      "type": "Recent research article",
-      "summary": "Cumulative incidence of pregnancy was similar between the myasthenia gravis and matched control groups (21.4% vs 21.8%; P = .81), with similar rates of live births (18.4% vs 18.1%; P = .80) and miscarriages or ectopic pregnancies (5.0% vs 5.3%; P = .73). Any obstetrical complication was more frequent among women with myasthenia gravis (134 of 407 [32.9%] vs 444 of 1619 [27.4%]; P = .03), although individual gestational complications (labor induction, operative delivery, neonatal sepsis, congenital malformations) did not differ significantly. Maternal postpartum readmission within 12 weeks was more frequent among women with myasthenia gravis (15 of 287 [5.2%] vs 14 of 1147 comparators [1.2%]; P < .001), and mothers and newborns in the myasthenia gravis group more often had hospital stays of 5 days or longer (mothers, 70 [24.4%] vs 105 comparators [9.2%]; newborns, 59 [20.6%] vs 114 comparators [9.9%]; both P < .001). Low birth weight was more frequent among infants of mothers with myasthenia gravis (33 [11.5%] vs 86 [7.5%] in the control group; P = .03). Neonatal myasthenia gravis occurred in 11 infants (3.8%) born to mothers with myasthenia gravis.",
-      "analysis": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
       "pico": {
         "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
         "intervention": "Exposure or intervention stated in the title/objective.",
         "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "The primary outcomes were pregnancy and live birth rates. Secondary outcomes included gestational, peripartum, maternal, and neonatal complications. Characteristics were summarized as counts and percentages and compared using absolute standardized differences."
+        "outcomes": "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type. HTE across baseline PaO2/FiO2 subgroups was only confirmed when PaO2/FiO2 was measured at PEEP ≤8 cmH2O. Our pre-registered HTE models did not replicate HTE in external validation, and..."
       },
       "keyResults": [
-        "Cumulative incidence of pregnancy was similar between the myasthenia gravis and matched control groups (21.4% vs 21.8%; P = .81), with similar rates of live births (18.4% vs 18.1%; P = .80) and miscarriages or ectopic pregnancies (5.0% vs 5.3%; P = .73).",
-        "Any obstetrical complication was more frequent among women with myasthenia gravis (134 of 407 [32.9%] vs 444 of 1619 [27.4%]; P = .03), although individual gestational complications (labor induction, operative delivery, neonatal sepsis, congenital malformations) did not differ significantly.",
-        "Maternal postpartum readmission within 12 weeks was more frequent among women with myasthenia gravis (15 of 287 [5.2%] vs 14 of 1147 comparators [1.2%]; P < .001), and mothers and newborns in the myasthenia gravis group more often had hospital stays of 5 days or longer (mothers, 70 [24.4%] vs 105 comparators [9.2%]; newborns, 59 [20.6%] vs 114 comparators [9.9%]; both P < .001).",
-        "Low birth weight was more frequent among infants of mothers with myasthenia gravis (33 [11.5%] vs 86 [7.5%] in the control group; P = .03)."
+        "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type.",
+        "Our pre-registered HTE models did not replicate HTE in external validation, and previously hypothesized HTE across oxygenation response or inflammatory subphenotypes was not confirmed in new data.",
+        "HTE across baseline PaO2/FiO2 subgroups was only confirmed when PaO2/FiO2 was measured at PEEP ≤8 cmH2O."
       ],
       "criticalAppraisal": [
         "Early evidence: useful for awareness, not enough alone to change practice."
       ],
-      "practiceImpact": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis.",
-          "The most clinically relevant signal was Cumulative incidence of pregnancy was similar between the myasthenia gravis and matched control groups (21.4% vs 21.8%; P = .81), with similar....",
+          "This study examined whether Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress....",
+          "The most clinically relevant signal was Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM....",
           "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
-          "For bedside practice, this matters because This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time..",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
           "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
         ],
         "vocabulary": [
           {
-            "term": "primary outcome",
-            "meaning": "the main outcome the investigators planned to test"
+            "term": "heterogeneity",
+            "meaning": "variation between studies or patient groups"
           },
           {
             "term": "applicability",
@@ -233,9 +178,64 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43159086/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161986/",
       "urlLabel": "View on PubMed",
-      "pmid": "43159086"
+      "pmid": "43161986"
+    },
+    {
+      "title": "Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 11 2026",
+      "type": "Recent research article",
+      "summary": "The Randomized Trial of Sedative Choice for Intubation (RSI) found that ketamine increased cardiovascular collapse-a composite of hypotension, vasopressor receipt, or cardiac arrest-during emergency tracheal intubation compared with etomidate. Whether this difference reflects greater hypotension rather than vasopressor administration alone, varies according to patients' baseline hemodynamic characteristics, or can be mitigated by lower ketamine doses is unknown. To compare the hemodynamic effects of ketamine versus etomidate during emergency tracheal intubation and evaluate whether baseline patient characteristics or induction medication dose modify these effects. Secondary analysis of the RSI trial, which randomized critically ill adults undergoing emergency tracheal intubation to ketamine or etomidate for induction of anesthesia. Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "critically ill adults undergoing emergency tracheal intubation to ketamine or etomidate for induction of anesthesia",
+        "intervention": "Hemodynamic Effects of Ketamine",
+        "comparator": "Etomidate During Tracheal Intubation of Critically Ill Adults",
+        "outcomes": "Among 2,535 intubations, 1,268 were randomized to ketamine and 1,267 to etomidate. Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs. 10.1%), decrease in systolic blood pressure greater than 30 mm Hg (23.9% vs. 14.7%), and cardiovascular collapse (24.1% vs. 17.5%). The..."
+      },
+      "keyResults": [
+        "Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs.",
+        "10.1%), decrease in systolic blood pressure greater than 30 mm Hg (23.9% vs.",
+        "14.7%), and cardiovascular collapse (24.1% vs.",
+        "Among 2,535 intubations, 1,268 were randomized to ketamine and 1,267 to etomidate."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Hemodynamic Effects of Ketamine versus Etomidate During Tracheal Intubation of Critically....",
+          "The most clinically relevant signal was Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs..",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Hemodynamic Effects of Ketamine should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167986/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43167986"
     }
   ]
 }
