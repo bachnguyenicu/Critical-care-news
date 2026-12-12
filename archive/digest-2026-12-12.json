@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 2,
+  "date": "December 12, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 12, 2026.",
+        "Today we will review 3 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Intravenous sodium bicarbonate in critically ill adults with m",
+      "sentences": [
+        "Story 1 is about Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis..",
+        "This is a systematic review / meta-analysis from Journal of critical care.",
+        "The clinical question is best framed as follows: in critically ill adults with metabolic acidosis were included, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
+        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
+        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Prete",
+      "sentences": [
+        "Story 2 is about Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants: A Cluster-Randomized Clinical Trial..",
+        "This is a randomized / clinical trial from JAMA network open.",
+        "The clinical question is best framed as follows: in ICUs in Australia and New Zealand participating in the Australian and New Zealand Neonatal Network, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Of 1547 enrolled infants at 17 NICUs, 1479 eligible infants (mean [SD] gestational age, 26.0 [1.4] weeks; median [IQR] birth weight, 818 [670-990] g; 801 [54.2%] male) alive at 48 hours were included in the primary analysis, including 851 control infants from 8 NICUs and 628 intervention infants from 9 NICUs.",
+        "Late-onset sepsis occurred in 206 control infants (24.2%) vs 159 intervention infants (25.3%) (adjusted risk ratio, 1.04; 95% CI, 0.83-1.29; P = .70).",
+        "No product-related adverse events were reported.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 3 - Central venous to arterial carbon dioxide gradient as a marker",
+      "sentences": [
+        "Story 3 is about Central venous to arterial carbon dioxide gradient as a marker of tissue Hypoperfusion and mortality in septic shock: A prospective observational cohort study..",
+        "This is a cohort study from Journal of critical care.",
+        "The clinical question is best framed as follows: in adult septic shock patients admitted to a medical ICU were enrolled, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs 3.64 ± 1.76 mmHg, respectively, p < 0.001).",
+        "The 6-h ΔpCO₂ demonstrated good discrimination for 28-day mortality (AUC 0.897, 95% CI 0.838-0.956; p < 0.001).",
+        "The cohort-derived threshold of 5.45 mmHg had a sensitivity of 85.9% and specificity of 90.6%.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis.",
+      "source": "Journal of critical care",
+      "date": "Dec 11 2026",
+      "type": "Systematic review / meta-analysis",
+      "summary": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence. Metabolic acidosis is common among critically ill patients and is associated with increased morbidity and mortality. In current clinical practice sodium bicarbonate is frequently used to correct acidemia; however, its impact on clinically relevant outcomes remains uncertain.",
+      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "pico": {
+        "population": "critically ill adults with metabolic acidosis were included",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement..."
+      },
+      "keyResults": [
+        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
+        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
+        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence."
+      ],
+      "criticalAppraisal": [
+        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
+        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
+      ],
+      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis.",
+          "The most clinically relevant signal was Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
+          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171938/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43171938"
+    },
+    {
+      "title": "Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants: A Cluster-Randomized Clinical Trial.",
+      "source": "JAMA network open",
+      "date": "Dec 01 2026",
+      "type": "Randomized / clinical trial",
+      "summary": "NICUs were allocated to routine skin care or routine coconut oil skin care using covariate-constrained cluster randomization. Coconut oil was initiated within 24 hours of birth and continued until NICU discharge or transfer. The primary outcome was late-onset sepsis, defined as culture-positive infection with onset after age 48 hours, systemic signs, and antibiotic treatment for at least 5 days or associated death, assessed until NICU discharge. Of 1547 enrolled infants at 17 NICUs, 1479 eligible infants (mean [SD] gestational age, 26.0 [1.4] weeks; median [IQR] birth weight, 818 [670-990] g; 801 [54.2%] male) alive at 48 hours were included in the primary analysis, including 851 control infants from 8 NICUs and 628 intervention infants from 9 NICUs. Late-onset sepsis occurred in 206 control infants (24.2%) vs 159 intervention infants (25.3%) (adjusted risk ratio, 1.04; 95% CI, 0.83-1.29; P = .70).",
+      "analysis": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
+      "pico": {
+        "population": "ICUs in Australia and New Zealand participating in the Australian and New Zealand Neonatal Network",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "The primary outcome was late-onset sepsis, defined as culture-positive infection with onset after age 48 hours, systemic signs, and antibiotic treatment for at least 5 days or associated death, assessed until NICU discharge."
+      },
+      "keyResults": [
+        "Of 1547 enrolled infants at 17 NICUs, 1479 eligible infants (mean [SD] gestational age, 26.0 [1.4] weeks; median [IQR] birth weight, 818 [670-990] g; 801 [54.2%] male) alive at 48 hours were included in the primary analysis, including 851 control infants from 8 NICUs and 628 intervention infants from 9 NICUs.",
+        "Late-onset sepsis occurred in 206 control infants (24.2%) vs 159 intervention infants (25.3%) (adjusted risk ratio, 1.04; 95% CI, 0.83-1.29; P = .70).",
+        "No product-related adverse events were reported."
+      ],
+      "criticalAppraisal": [
+        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
+        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat."
+      ],
+      "practiceImpact": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants.",
+          "The most clinically relevant signal was Of 1547 enrolled infants at 17 NICUs, 1479 eligible infants (mean [SD] gestational age, 26.0 [1.4] weeks; median [IQR] birth weight, 818 [670-990]....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship,....",
+          "I would interpret this cautiously because Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171096/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43171096"
+    },
+    {
+      "title": "Central venous to arterial carbon dioxide gradient as a marker of tissue Hypoperfusion and mortality in septic shock: A prospective observational cohort study.",
+      "source": "Journal of critical care",
+      "date": "Dec 10 2026",
+      "type": "Cohort study",
+      "summary": "The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs 3.64 ± 1.76 mmHg, respectively, p < 0.001). The 6-h ΔpCO₂ demonstrated good discrimination for 28-day mortality (AUC 0.897, 95% CI 0.838-0.956; p < 0.001). The cohort-derived threshold of 5.45 mmHg had a sensitivity of 85.9% and specificity of 90.6%. Macro-circulatory targets remain standard in septic shock resuscitation, despite their limitations. The central venous-to-arterial carbon dioxide gradient (ΔpCO₂) may reflect inadequate blood flow relative to metabolic demand and persistent tissue hypoperfusion.",
+      "analysis": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+      "pico": {
+        "population": "adult septic shock patients admitted to a medical ICU were enrolled",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs 3.64 ± 1.76 mmHg, respectively, p < 0.001). The 6-h ΔpCO₂ demonstrated good discrimination for 28-day mortality (AUC 0.897, 95% CI 0.838-0.956; p < 0.001). The cohort-derived threshold of 5.45 mmHg had a..."
+      },
+      "keyResults": [
+        "The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs 3.64 ± 1.76 mmHg, respectively, p < 0.001).",
+        "The 6-h ΔpCO₂ demonstrated good discrimination for 28-day mortality (AUC 0.897, 95% CI 0.838-0.956; p < 0.001).",
+        "The cohort-derived threshold of 5.45 mmHg had a sensitivity of 85.9% and specificity of 90.6%.",
+        "The cohort-derived threshold requires external validation."
+      ],
+      "criticalAppraisal": [
+        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
+        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
+      ],
+      "practiceImpact": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Central venous to arterial carbon dioxide gradient as a marker of tissue Hypoperfusion and....",
+          "The most clinically relevant signal was The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence..",
+          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166259/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43166259"
+    }
+  ]
+}

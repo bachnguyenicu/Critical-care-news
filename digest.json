@@ -1,56 +1,56 @@
 {
   "schemaVersion": 2,
-  "date": "December 11, 2026",
+  "date": "December 12, 2026",
   "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
   "script": [
     {
       "heading": "Intro",
       "sentences": [
-        "Welcome to Critical Care Daily for December 11, 2026.",
+        "Welcome to Critical Care Daily for December 12, 2026.",
         "Today we will review 3 recent ICU-relevant publications.",
         "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
         "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
       ]
     },
     {
-      "heading": "Story 1 - Positive end-expiratory pressure titration with electrical imp",
+      "heading": "Story 1 - Intravenous sodium bicarbonate in critically ill adults with m",
       "sentences": [
-        "Story 1 is about Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial..",
-        "This is a randomized / clinical trial from American journal of respiratory and critical care medicine.",
-        "The clinical question is best framed as follows: in patients with mild-to-severe ARDS in 17 ICUs across China, how should we interpret Positive end-expiratory pressure titration with electrical impedance tomography compared with low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial?",
-        "The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group.",
-        "The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92).",
-        "No significant differences were observed in secondary endpoints, including length of ICU stay, 28-day ventilator-free days, change in SOFA score within the first 48 hours.",
+        "Story 1 is about Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis..",
+        "This is a systematic review / meta-analysis from Journal of critical care.",
+        "The clinical question is best framed as follows: in critically ill adults with metabolic acidosis were included, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
+        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
+        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
         "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 2 - Heterogeneity of Treatment Effect of High PEEP on Survival in ",
+      "heading": "Story 2 - Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Prete",
       "sentences": [
-        "Story 2 is about Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome..",
-        "This is a recent research article from American journal of respiratory and critical care medicine.",
-        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type.",
-        "Our pre-registered HTE models did not replicate HTE in external validation, and previously hypothesized HTE across oxygenation response or inflammatory subphenotypes was not confirmed in new data.",
-        "HTE across baseline PaO2/FiO2 subgroups was only confirmed when PaO2/FiO2 was measured at PEEP ≤8 cmH2O.",
+        "Story 2 is about Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants: A Cluster-Randomized Clinical Trial..",
+        "This is a randomized / clinical trial from JAMA network open.",
+        "The clinical question is best framed as follows: in ICUs in Australia and New Zealand participating in the Australian and New Zealand Neonatal Network, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Of 1547 enrolled infants at 17 NICUs, 1479 eligible infants (mean [SD] gestational age, 26.0 [1.4] weeks; median [IQR] birth weight, 818 [670-990] g; 801 [54.2%] male) alive at 48 hours were included in the primary analysis, including 851 control infants from 8 NICUs and 628 intervention infants from 9 NICUs.",
+        "Late-onset sepsis occurred in 206 control infants (24.2%) vs 159 intervention infants (25.3%) (adjusted risk ratio, 1.04; 95% CI, 0.83-1.29; P = .70).",
+        "No product-related adverse events were reported.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "The bedside implication is this: This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 3 - Hemodynamic Effects of Ketamine vs Etomidate During Tracheal I",
+      "heading": "Story 3 - Central venous to arterial carbon dioxide gradient as a marker",
       "sentences": [
-        "Story 3 is about Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults..",
-        "This is a recent research article from American journal of respiratory and critical care medicine.",
-        "The clinical question is best framed as follows: in critically ill adults undergoing emergency tracheal intubation to ketamine or etomidate for induction of anesthesia, how should we interpret Hemodynamic Effects of Ketamine compared with Etomidate During Tracheal Intubation of Critically Ill Adults?",
-        "Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs.",
-        "10.1%), decrease in systolic blood pressure greater than 30 mm Hg (23.9% vs.",
-        "14.7%), and cardiovascular collapse (24.1% vs.",
+        "Story 3 is about Central venous to arterial carbon dioxide gradient as a marker of tissue Hypoperfusion and mortality in septic shock: A prospective observational cohort study..",
+        "This is a cohort study from Journal of critical care.",
+        "The clinical question is best framed as follows: in adult septic shock patients admitted to a medical ICU were enrolled, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs 3.64 ± 1.76 mmHg, respectively, p < 0.001).",
+        "The 6-h ΔpCO₂ demonstrated good discrimination for 28-day mortality (AUC 0.897, 95% CI 0.838-0.956; p < 0.001).",
+        "The cohort-derived threshold of 5.45 mmHg had a sensitivity of 85.9% and specificity of 90.6%.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "The bedside implication is this: Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
@@ -65,99 +65,40 @@
   ],
   "articles": [
     {
-      "title": "Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial.",
-      "source": "American journal of respiratory and critical care medicine",
+      "title": "Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis.",
+      "source": "Journal of critical care",
       "date": "Dec 11 2026",
-      "type": "Randomized / clinical trial",
-      "summary": "Patients were randomized at a targeted 1:1 ratio using centralized minimization, balanced by etiology (pulmonary/extrapulmonary) and PaO₂/FiO₂ (≥150/ <150 mm Hg), to either EIT group or control group (low PEEP/FiO2 table). The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group. The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92). No significant differences were observed in secondary endpoints, including length of ICU stay, 28-day ventilator-free days, change in SOFA score within the first 48 hours. The effect of electrical impedance tomography (EIT)-guided positive end-expiratory pressure (PEEP) titration on outcomes in patients with acute respiratory distress syndrome (ARDS) remains uncertain.",
+      "type": "Systematic review / meta-analysis",
+      "summary": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence. Metabolic acidosis is common among critically ill patients and is associated with increased morbidity and mortality. In current clinical practice sodium bicarbonate is frequently used to correct acidemia; however, its impact on clinically relevant outcomes remains uncertain.",
       "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
       "pico": {
-        "population": "patients with mild-to-severe ARDS in 17 ICUs across China",
-        "intervention": "Positive end-expiratory pressure titration with electrical impedance tomography",
-        "comparator": "low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial",
-        "outcomes": "The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group. The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92). No significant differences were observed in secondary endpoints, including..."
+        "population": "critically ill adults with metabolic acidosis were included",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement..."
       },
       "keyResults": [
-        "The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group.",
-        "The unadjusted absolute risk difference was 0.00 (95% CI, -0.07-0.07), P = 0.905; adjustment for etiology and PaO₂/FiO₂, the hazard ratio was 1.01(95% CI, 0.77-1.33, P = 0.92).",
-        "No significant differences were observed in secondary endpoints, including length of ICU stay, 28-day ventilator-free days, change in SOFA score within the first 48 hours.",
-        "The EIT group had higher plateau and driving pressures and lower respiratory system compliance at 1 hour after intervention."
+        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
+        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
+        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence."
       ],
       "criticalAppraisal": [
-        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
-        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat."
+        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
+        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
       ],
       "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Positive end-expiratory pressure titration with electrical impedance tomography versus low....",
-          "The most clinically relevant signal was The 28-day mortality was 30.4% (100/329) in the EIT group and 30.0% (104/347) in the control group..",
+          "This study examined whether Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis.",
+          "The most clinically relevant signal was Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included..",
           "The confidence interval suggests how much uncertainty remains around the effect estimate.",
           "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
-          "I would interpret this cautiously because Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.."
+          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
         ],
         "vocabulary": [
           {
             "term": "primary outcome",
             "meaning": "the main outcome the investigators planned to test"
-          },
-          {
-            "term": "absolute risk",
-            "meaning": "the actual event rate difference patients may experience"
-          },
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether Positive end-expiratory pressure titration with electrical impedance tomography should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43167983/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43167983"
-    },
-    {
-      "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
-      "source": "American journal of respiratory and critical care medicine",
-      "date": "Dec 09 2026",
-      "type": "Recent research article",
-      "summary": "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type. Our pre-registered HTE models did not replicate HTE in external validation, and previously hypothesized HTE across oxygenation response or inflammatory subphenotypes was not confirmed in new data. Previously hypothesized HTE across oxygenation response to increased PEEP or inflammatory subphenotypes, were not confirmed. Multiple randomized controlled trials (RCTs) comparing higher versus lower Positive End-Expiratory Pressure (PEEP) strategies in ARDS showed no survival benefit. To examine potential heterogeneity of treatment effect (HTE) across different higher PEEP regimes, considering the use and type of recruitment maneuver (RM) and PEEP titration technique, as well as across baseline patient characteristics.",
-      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
-      "pico": {
-        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type. HTE across baseline PaO2/FiO2 subgroups was only confirmed when PaO2/FiO2 was measured at PEEP ≤8 cmH2O. Our pre-registered HTE models did not replicate HTE in external validation, and..."
-      },
-      "keyResults": [
-        "Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM presence/type.",
-        "Our pre-registered HTE models did not replicate HTE in external validation, and previously hypothesized HTE across oxygenation response or inflammatory subphenotypes was not confirmed in new data.",
-        "HTE across baseline PaO2/FiO2 subgroups was only confirmed when PaO2/FiO2 was measured at PEEP ≤8 cmH2O."
-      ],
-      "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice."
-      ],
-      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress....",
-          "The most clinically relevant signal was Using individual patient data from six RCTs (n = 3,622), we found no evidence for HTE across higher PEEP regimes based on titration technique or RM....",
-          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
-          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
-          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
-        ],
-        "vocabulary": [
-          {
-            "term": "heterogeneity",
-            "meaning": "variation between studies or patient groups"
           },
           {
             "term": "applicability",
@@ -178,42 +119,46 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43161986/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171938/",
       "urlLabel": "View on PubMed",
-      "pmid": "43161986"
+      "pmid": "43171938"
     },
     {
-      "title": "Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults.",
-      "source": "American journal of respiratory and critical care medicine",
-      "date": "Dec 11 2026",
-      "type": "Recent research article",
-      "summary": "The Randomized Trial of Sedative Choice for Intubation (RSI) found that ketamine increased cardiovascular collapse-a composite of hypotension, vasopressor receipt, or cardiac arrest-during emergency tracheal intubation compared with etomidate. Whether this difference reflects greater hypotension rather than vasopressor administration alone, varies according to patients' baseline hemodynamic characteristics, or can be mitigated by lower ketamine doses is unknown. To compare the hemodynamic effects of ketamine versus etomidate during emergency tracheal intubation and evaluate whether baseline patient characteristics or induction medication dose modify these effects. Secondary analysis of the RSI trial, which randomized critically ill adults undergoing emergency tracheal intubation to ketamine or etomidate for induction of anesthesia. Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs.",
-      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "title": "Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants: A Cluster-Randomized Clinical Trial.",
+      "source": "JAMA network open",
+      "date": "Dec 01 2026",
+      "type": "Randomized / clinical trial",
+      "summary": "NICUs were allocated to routine skin care or routine coconut oil skin care using covariate-constrained cluster randomization. Coconut oil was initiated within 24 hours of birth and continued until NICU discharge or transfer. The primary outcome was late-onset sepsis, defined as culture-positive infection with onset after age 48 hours, systemic signs, and antibiotic treatment for at least 5 days or associated death, assessed until NICU discharge. Of 1547 enrolled infants at 17 NICUs, 1479 eligible infants (mean [SD] gestational age, 26.0 [1.4] weeks; median [IQR] birth weight, 818 [670-990] g; 801 [54.2%] male) alive at 48 hours were included in the primary analysis, including 851 control infants from 8 NICUs and 628 intervention infants from 9 NICUs. Late-onset sepsis occurred in 206 control infants (24.2%) vs 159 intervention infants (25.3%) (adjusted risk ratio, 1.04; 95% CI, 0.83-1.29; P = .70).",
+      "analysis": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
       "pico": {
-        "population": "critically ill adults undergoing emergency tracheal intubation to ketamine or etomidate for induction of anesthesia",
-        "intervention": "Hemodynamic Effects of Ketamine",
-        "comparator": "Etomidate During Tracheal Intubation of Critically Ill Adults",
-        "outcomes": "Among 2,535 intubations, 1,268 were randomized to ketamine and 1,267 to etomidate. Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs. 10.1%), decrease in systolic blood pressure greater than 30 mm Hg (23.9% vs. 14.7%), and cardiovascular collapse (24.1% vs. 17.5%). The..."
+        "population": "ICUs in Australia and New Zealand participating in the Australian and New Zealand Neonatal Network",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "The primary outcome was late-onset sepsis, defined as culture-positive infection with onset after age 48 hours, systemic signs, and antibiotic treatment for at least 5 days or associated death, assessed until NICU discharge."
       },
       "keyResults": [
-        "Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs.",
-        "10.1%), decrease in systolic blood pressure greater than 30 mm Hg (23.9% vs.",
-        "14.7%), and cardiovascular collapse (24.1% vs.",
-        "Among 2,535 intubations, 1,268 were randomized to ketamine and 1,267 to etomidate."
+        "Of 1547 enrolled infants at 17 NICUs, 1479 eligible infants (mean [SD] gestational age, 26.0 [1.4] weeks; median [IQR] birth weight, 818 [670-990] g; 801 [54.2%] male) alive at 48 hours were included in the primary analysis, including 851 control infants from 8 NICUs and 628 intervention infants from 9 NICUs.",
+        "Late-onset sepsis occurred in 206 control infants (24.2%) vs 159 intervention infants (25.3%) (adjusted risk ratio, 1.04; 95% CI, 0.83-1.29; P = .70).",
+        "No product-related adverse events were reported."
       ],
       "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice."
+        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
+        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat."
       ],
-      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "practiceImpact": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Hemodynamic Effects of Ketamine versus Etomidate During Tracheal Intubation of Critically....",
-          "The most clinically relevant signal was Compared with etomidate, ketamine was associated with higher incidences of systolic blood pressure less than 80 mm Hg (14.6% vs..",
-          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
-          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
-          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+          "This study examined whether Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants.",
+          "The most clinically relevant signal was Of 1547 enrolled infants at 17 NICUs, 1479 eligible infants (mean [SD] gestational age, 26.0 [1.4] weeks; median [IQR] birth weight, 818 [670-990]....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship,....",
+          "I would interpret this cautiously because Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.."
         ],
         "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
           {
             "term": "applicability",
             "meaning": "whether the result fits your ICU patients and resources"
@@ -227,15 +172,75 @@
             "meaning": "an outcome patients would directly value, such as survival or functional recovery"
           }
         ],
-        "speakingPrompt": "In one sentence, explain whether Hemodynamic Effects of Ketamine should change ICU practice today."
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
       },
       "sourceSignals": [
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43167986/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171096/",
       "urlLabel": "View on PubMed",
-      "pmid": "43167986"
+      "pmid": "43171096"
+    },
+    {
+      "title": "Central venous to arterial carbon dioxide gradient as a marker of tissue Hypoperfusion and mortality in septic shock: A prospective observational cohort study.",
+      "source": "Journal of critical care",
+      "date": "Dec 10 2026",
+      "type": "Cohort study",
+      "summary": "The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs 3.64 ± 1.76 mmHg, respectively, p < 0.001). The 6-h ΔpCO₂ demonstrated good discrimination for 28-day mortality (AUC 0.897, 95% CI 0.838-0.956; p < 0.001). The cohort-derived threshold of 5.45 mmHg had a sensitivity of 85.9% and specificity of 90.6%. Macro-circulatory targets remain standard in septic shock resuscitation, despite their limitations. The central venous-to-arterial carbon dioxide gradient (ΔpCO₂) may reflect inadequate blood flow relative to metabolic demand and persistent tissue hypoperfusion.",
+      "analysis": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+      "pico": {
+        "population": "adult septic shock patients admitted to a medical ICU were enrolled",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs 3.64 ± 1.76 mmHg, respectively, p < 0.001). The 6-h ΔpCO₂ demonstrated good discrimination for 28-day mortality (AUC 0.897, 95% CI 0.838-0.956; p < 0.001). The cohort-derived threshold of 5.45 mmHg had a..."
+      },
+      "keyResults": [
+        "The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs 3.64 ± 1.76 mmHg, respectively, p < 0.001).",
+        "The 6-h ΔpCO₂ demonstrated good discrimination for 28-day mortality (AUC 0.897, 95% CI 0.838-0.956; p < 0.001).",
+        "The cohort-derived threshold of 5.45 mmHg had a sensitivity of 85.9% and specificity of 90.6%.",
+        "The cohort-derived threshold requires external validation."
+      ],
+      "criticalAppraisal": [
+        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
+        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
+      ],
+      "practiceImpact": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Central venous to arterial carbon dioxide gradient as a marker of tissue Hypoperfusion and....",
+          "The most clinically relevant signal was The study included 132 patients (median age 38 years; IQR 23-53; 50% male). ΔpCO₂ at 6 h was higher in non-survivors than survivors (9.40 ± 4.90 vs....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence..",
+          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166259/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43166259"
     }
   ]
 }
