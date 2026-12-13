@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 2,
+  "date": "December 13, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 13, 2026.",
+        "Today we will review 3 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - End-expiratory lung impedance changes during passive leg raisi",
+      "sentences": [
+        "Story 1 is about End-expiratory lung impedance changes during passive leg raising test related to cardiac output changes and fluid responsiveness status in medical intensive care unit: A proof-of-concept study..",
+        "This is a recent research article from Journal of critical care.",
+        "The clinical question is best framed as follows: in patients in a medical ICU, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Both ΔEELi and ΔEtCO₂ demonstrated excellent predictive performance for fluid responsiveness, with AUCs of 0.940 (95% CI 0.894-0.987) and 0.947 (95% CI 0.901-0.994), respectively.",
+        "The optimal threshold for ΔEELi was ≥82.6% (sensitivity 91.3%, specificity 88.2%), while for ΔEtCO₂ it was ≥5.7% (sensitivity 100%, specificity 94.1%).",
+        "Forty patients were enrolled.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Two decades of sepsis guidelines: Evolution of recommendation ",
+      "sentences": [
+        "Story 2 is about Two decades of sepsis guidelines: Evolution of recommendation strength and evidence certainty in the surviving sepsis campaign..",
+        "This is a recent research article from Journal of critical care.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Strong recommendations declined from 69.7% in 2008 to 18.0% in 2026, while weak or conditional recommendations increased from 30.3% to 58.6% (P for trend <0.001).",
+        "High-certainty evidence decreased from 15.8% to 2.3% (P < 0.001).",
+        "Very-low-certainty evidence declined from 25.0% in 2008 to 5.4% in 2016, then increased to 32.3% in 2026 (P < 0.001).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 3 - Accuracy of Clinical Assessment of Inspiratory Effort During A",
+      "sentences": [
+        "Story 3 is about Accuracy of Clinical Assessment of Inspiratory Effort During Assisted Ventilation..",
+        "This is a recent research article from American journal of respiratory and critical care medicine.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret inspiratory effort on a five-level scale using bedside information but no ventilator maneuvers. Clinical assessment was compared with esophageal pressure-time product in a single-center cohort (PTPes cohort) and with whole-breath occlusion pressure in a?",
+        "The PTPes and ΔPocc cohorts included 80 and 73 patients, respectively.",
+        "In the PTPes cohort, clinical assessment correctly classified effort in 48 patients (60%).",
+        "AUROC was 0.78 (95% CI, 0.68-0.87) for excessive effort (sensitivity 0.71, specificity 0.76) and 0.77 (0.64-0.91) for insufficient effort (sensitivity 0.40, specificity 0.85).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "End-expiratory lung impedance changes during passive leg raising test related to cardiac output changes and fluid responsiveness status in medical intensive care unit: A proof-of-concept study.",
+      "source": "Journal of critical care",
+      "date": "Dec 10 2026",
+      "type": "Recent research article",
+      "summary": "Fluid responsiveness was defined as a ≥ 10% increase in CO following PLR. Both ΔEELi and ΔEtCO₂ demonstrated excellent predictive performance for fluid responsiveness, with AUCs of 0.940 (95% CI 0.894-0.987) and 0.947 (95% CI 0.901-0.994), respectively. The optimal threshold for ΔEELi was ≥82.6% (sensitivity 91.3%, specificity 88.2%), while for ΔEtCO₂ it was ≥5.7% (sensitivity 100%, specificity 94.1%). Electrical impedance tomography (EIT) is widely used for ventilation monitoring, but its hemodynamic applications remain underexplored. We investigated whether changes in global end-expiratory lung impedance (EELi) during passive leg raising (PLR) correlate with cardiac output (CO) changes and predict fluid responsiveness.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "patients in a medical ICU",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Forty patients were enrolled. We observed moderate to strong positive correlations between ΔEELi and ΔCO (ρ =0.678, p < 0.001), ΔEELi and ΔEtCO₂ (ρ =0.679, p < 0.001), and ΔCO and ΔEtCO₂ (ρ =0.762, p < 0.001). Both ΔEELi and ΔEtCO₂ demonstrated excellent predictive performance for fluid responsiveness, with AUCs of 0.940 (95% CI 0.894-0.987) and 0.947..."
+      },
+      "keyResults": [
+        "Both ΔEELi and ΔEtCO₂ demonstrated excellent predictive performance for fluid responsiveness, with AUCs of 0.940 (95% CI 0.894-0.987) and 0.947 (95% CI 0.901-0.994), respectively.",
+        "The optimal threshold for ΔEELi was ≥82.6% (sensitivity 91.3%, specificity 88.2%), while for ΔEtCO₂ it was ≥5.7% (sensitivity 100%, specificity 94.1%).",
+        "Forty patients were enrolled.",
+        "We observed moderate to strong positive correlations between ΔEELi and ΔCO (ρ =0.678, p < 0.001), ΔEELi and ΔEtCO₂ (ρ =0.679, p < 0.001), and ΔCO and ΔEtCO₂ (ρ =0.762, p < 0.001)."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether End-expiratory lung impedance changes during passive leg raising test related to cardiac....",
+          "The most clinically relevant signal was Both ΔEELi and ΔEtCO₂ demonstrated excellent predictive performance for fluid responsiveness, with AUCs of 0.940 (95% CI 0.894-0.987) and 0.947....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166260/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43166260"
+    },
+    {
+      "title": "Two decades of sepsis guidelines: Evolution of recommendation strength and evidence certainty in the surviving sepsis campaign.",
+      "source": "Journal of critical care",
+      "date": "Feb 2027",
+      "type": "Recent research article",
+      "summary": "Strong recommendations declined from 69.7% in 2008 to 18.0% in 2026, while weak or conditional recommendations increased from 30.3% to 58.6% (P for trend <0.001). High-certainty evidence decreased from 15.8% to 2.3% (P < 0.001). Very-low-certainty evidence declined from 25.0% in 2008 to 5.4% in 2016, then increased to 32.3% in 2026 (P < 0.001). Good Practice Statements and statements indicating insufficient evidence or no recommendation also became more frequent. The Surviving Sepsis Campaign (SSC) guidelines have shaped international sepsis management for more than two decades.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "A total of 554 statements across seven publications were analyzed. Strong recommendations declined from 69.7% in 2008 to 18.0% in 2026, while weak or conditional recommendations increased from 30.3% to 58.6% (P for trend <0.001). High-certainty evidence decreased from 15.8% to 2.3% (P < 0.001). Very-low-certainty evidence declined from 25.0% in 2008 to..."
+      },
+      "keyResults": [
+        "Strong recommendations declined from 69.7% in 2008 to 18.0% in 2026, while weak or conditional recommendations increased from 30.3% to 58.6% (P for trend <0.001).",
+        "High-certainty evidence decreased from 15.8% to 2.3% (P < 0.001).",
+        "Very-low-certainty evidence declined from 25.0% in 2008 to 5.4% in 2016, then increased to 32.3% in 2026 (P < 0.001).",
+        "Good Practice Statements and statements indicating insufficient evidence or no recommendation also became more frequent."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Two decades of sepsis guidelines.",
+          "The most clinically relevant signal was Strong recommendations declined from 69.7% in 2008 to 18.0% in 2026, while weak or conditional recommendations increased from 30.3% to 58.6% (P for....",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173536/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43173536"
+    },
+    {
+      "title": "Accuracy of Clinical Assessment of Inspiratory Effort During Assisted Ventilation.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 11 2026",
+      "type": "Recent research article",
+      "summary": "The PTPes and ΔPocc cohorts included 80 and 73 patients, respectively. In the PTPes cohort, clinical assessment correctly classified effort in 48 patients (60%). AUROC was 0.78 (95% CI, 0.68-0.87) for excessive effort (sensitivity 0.71, specificity 0.76) and 0.77 (0.64-0.91) for insufficient effort (sensitivity 0.40, specificity 0.85). Nurses achieved 64% accuracy, similar to physicians. In the ΔPocc cohort, classification accuracy was 36%, with AUROCs of 0.53 for excessive and 0.63 for insufficient effort.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "inspiratory effort on a five-level scale using bedside information but no ventilator maneuvers. Clinical assessment was",
+        "comparator": "esophageal pressure-time product in a single-center cohort (PTPes cohort) and with whole-breath occlusion pressure in a",
+        "outcomes": "The PTPes and ΔPocc cohorts included 80 and 73 patients, respectively. In the PTPes cohort, clinical assessment correctly classified effort in 48 patients (60%). AUROC was 0.78 (95% CI, 0.68-0.87) for excessive effort (sensitivity 0.71, specificity 0.76) and 0.77 (0.64-0.91) for insufficient effort (sensitivity 0.40, specificity 0.85). A judgment of very..."
+      },
+      "keyResults": [
+        "The PTPes and ΔPocc cohorts included 80 and 73 patients, respectively.",
+        "In the PTPes cohort, clinical assessment correctly classified effort in 48 patients (60%).",
+        "AUROC was 0.78 (95% CI, 0.68-0.87) for excessive effort (sensitivity 0.71, specificity 0.76) and 0.77 (0.64-0.91) for insufficient effort (sensitivity 0.40, specificity 0.85).",
+        "Nurses achieved 64% accuracy, similar to physicians."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice.",
+        "Single-center data may not generalize well to different ICU resources or case-mix."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Accuracy of Clinical Assessment of Inspiratory Effort During Assisted Ventilation.",
+          "The most clinically relevant signal was The PTPes and ΔPocc cohorts included 80 and 73 patients, respectively..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether inspiratory effort on a five-level scale using bedside information but no ventilator maneuvers. Clinical assessment was should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168452/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43168452"
+    }
+  ]
+}
