@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "date": "December 17, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 17, 2026.",
+        "Today we will review 2 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Circulating Dipeptidyl Peptidase 3 Is Associated With Mortalit",
+      "sentences": [
+        "Story 1 is about Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort..",
+        "This is a cohort study from Critical care medicine.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile. In linear mixed-effects models, the rate of change in cDPP3 from baseline to day 5?",
+        "In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds ratio [OR], 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile.",
+        "The relationship between cDPP3 and hyperinflammatory subphenotype was not attenuated by vasopressor use (adjusted OR, 1.7; 95% CI, 1.3-2.3).",
+        "In linear mixed-effects models, the rate of change in cDPP3 from baseline to day 5 was not significantly associated with 28-day mortality (p = 0.73).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Surgery and Hospitalization Length in Infants Born at 22 to 24",
+      "sentences": [
+        "Story 2 is about Surgery and Hospitalization Length in Infants Born at 22 to 24 Weeks Who Died Despite Intensive Care..",
+        "This is a recent research article from JAMA network open.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Of 7207 livebirths (excluding 323 newborns with congenital anomalies, 188 requiring hospital transfer, and 17 missing survival or intensive care data), 6040 (84%) received intensive care, of whom 2555 (42%) died.",
+        "Initiation of intensive care significantly increased across epochs (78% in 2008-2012, 83% in 2013-2017, and 90% in 2018-2022).",
+        "Among liveborn infants, deaths despite intensive care significantly increased at 22 weeks' gestation (19% in 2008-2012, 25% in 2013-2017, and 41% in 2018-2022), remained stable at 23 weeks (45% in 2008-2012, 41% in 2013-2017, and 43% in 2018-2022), and significantly decreased at 24 weeks (37% in 2008-2012, 30% in 2013-2017, and 29% in 2018-2022).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort.",
+      "source": "Critical care medicine",
+      "date": "Dec 16 2026",
+      "type": "Cohort study",
+      "summary": "Two hundred seventy-seven hospitalized adult patients with severe AHRF or ARDS receiving advanced respiratory support, with cDPP3 measured at baseline and day 5. In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds ratio [OR], 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile. The relationship between cDPP3 and hyperinflammatory subphenotype was not attenuated by vasopressor use (adjusted OR, 1.7; 95% CI, 1.3-2.3). Dipeptidyl peptidase 3 (DPP3) is a zinc metalloprotease that is released into circulation upon cellular injury and degrades components of the renin-angiotensin-aldosterone system. A novel anti-DPP3 antibody improved cardiac and renal function in animal models of shock.",
+      "analysis": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+      "pico": {
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8),",
+        "comparator": "participants in the lowest quartile. In linear mixed-effects models, the rate of change in cDPP3 from baseline to day 5",
+        "outcomes": "In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds ratio [OR], 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile. In linear mixed-effects..."
+      },
+      "keyResults": [
+        "In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds ratio [OR], 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile.",
+        "The relationship between cDPP3 and hyperinflammatory subphenotype was not attenuated by vasopressor use (adjusted OR, 1.7; 95% CI, 1.3-2.3).",
+        "In linear mixed-effects models, the rate of change in cDPP3 from baseline to day 5 was not significantly associated with 28-day mortality (p = 0.73).",
+        "Baseline cDPP3 was higher in participants with hyperinflammatory subphenotype compared with hypoinflammatory subphenotype (median 30.1 vs."
+      ],
+      "criticalAppraisal": [
+        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
+        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
+      ],
+      "practiceImpact": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a....",
+          "The most clinically relevant signal was In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence..",
+          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196754/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43196754"
+    },
+    {
+      "title": "Surgery and Hospitalization Length in Infants Born at 22 to 24 Weeks Who Died Despite Intensive Care.",
+      "source": "JAMA network open",
+      "date": "Dec 01 2026",
+      "type": "Recent research article",
+      "summary": "To examine whether increased initiation of intensive care was associated with surgery prevalence or hospitalization duration among infants who died. This cohort study assessed livebirths at 21 academic centers in the Eunice Kennedy Shriver National Institute of Child Health and Human Development Neonatal Research Network from January 1, 2008, to December 31, 2022, followed up until death, hospital discharge, or 1 year of age. Birth epoch: 2008 to 2012, 2013 to 2017, or 2018 to 2022. Of 7207 livebirths (excluding 323 newborns with congenital anomalies, 188 requiring hospital transfer, and 17 missing survival or intensive care data), 6040 (84%) received intensive care, of whom 2555 (42%) died. Initiation of intensive care significantly increased across epochs (78% in 2008-2012, 83% in 2013-2017, and 90% in 2018-2022).",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Surgery prevalence and hospitalization duration among infants who died despite intensive care."
+      },
+      "keyResults": [
+        "Of 7207 livebirths (excluding 323 newborns with congenital anomalies, 188 requiring hospital transfer, and 17 missing survival or intensive care data), 6040 (84%) received intensive care, of whom 2555 (42%) died.",
+        "Initiation of intensive care significantly increased across epochs (78% in 2008-2012, 83% in 2013-2017, and 90% in 2018-2022).",
+        "Among liveborn infants, deaths despite intensive care significantly increased at 22 weeks' gestation (19% in 2008-2012, 25% in 2013-2017, and 41% in 2018-2022), remained stable at 23 weeks (45% in 2008-2012, 41% in 2013-2017, and 43% in 2018-2022), and significantly decreased at 24 weeks (37% in 2008-2012, 30% in 2013-2017, and 29% in 2018-2022).",
+        "Among infants who died despite intensive care, surgery prevalence was 21% among 1892 with available surgery data (excluding 648 who died within 12 hours and 15 with missing data), and median (IQR) hospitalization duration was 5 (1-17) days; neither significantly changed across epochs."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Surgery and Hospitalization Length in Infants Born at 22 to 24 Weeks Who Died Despite....",
+          "The most clinically relevant signal was Of 7207 livebirths (excluding 323 newborns with congenital anomalies, 188 requiring hospital transfer, and 17 missing survival or intensive care....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197444/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43197444"
+    }
+  ]
+}

@@ -1,56 +1,42 @@
 {
   "schemaVersion": 2,
-  "date": "December 16, 2026",
+  "date": "December 17, 2026",
   "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
   "script": [
     {
       "heading": "Intro",
       "sentences": [
-        "Welcome to Critical Care Daily for December 16, 2026.",
-        "Today we will review 3 recent ICU-relevant publications.",
+        "Welcome to Critical Care Daily for December 17, 2026.",
+        "Today we will review 2 recent ICU-relevant publications.",
         "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
         "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
       ]
     },
     {
-      "heading": "Story 1 - Prognostic value of the lactate-to-albumin ratio for mortality",
+      "heading": "Story 1 - Circulating Dipeptidyl Peptidase 3 Is Associated With Mortalit",
       "sentences": [
-        "Story 1 is about Prognostic value of the lactate-to-albumin ratio for mortality in patients with sepsis: A systematic review and meta-analysis..",
-        "This is a systematic review / meta-analysis from Journal of critical care.",
+        "Story 1 is about Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort..",
+        "This is a cohort study from Critical care medicine.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile. In linear mixed-effects models, the rate of change in cDPP3 from baseline to day 5?",
+        "In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds ratio [OR], 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile.",
+        "The relationship between cDPP3 and hyperinflammatory subphenotype was not attenuated by vasopressor use (adjusted OR, 1.7; 95% CI, 1.3-2.3).",
+        "In linear mixed-effects models, the rate of change in cDPP3 from baseline to day 5 was not significantly associated with 28-day mortality (p = 0.73).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Surgery and Hospitalization Length in Infants Born at 22 to 24",
+      "sentences": [
+        "Story 2 is about Surgery and Hospitalization Length in Infants Born at 22 to 24 Weeks Who Died Despite Intensive Care..",
+        "This is a recent research article from JAMA network open.",
         "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "23 studies involving 9838 patients were included.",
-        "Elevated LAR was associated with increased ICU mortality (HR = 1.24; 95% CI: 1.02-1.51; p = 0.04; I2 = 0.02% and OR = 2.52; 95% CI: 1.10-5.76; p = 0.03; I2 = 76.08%) and overall mortality (OR = 2.25; 95% CI: 1.72-2.95; p < 0.01; I2 = 0%).",
-        "Pooled AUCs were 0.76 (95% CI 0.66-0.83; p < 0.01; I2 = 90%) for 28-day mortality, 0.79 (95% CI 0.60-0.90; p = 0.01; I2 = 95.3%) for ICU mortality, and 0.82 (95% CI 0.59-0.94; p = 0.02; I2 = 95%) for in-hospital mortality.",
+        "Of 7207 livebirths (excluding 323 newborns with congenital anomalies, 188 requiring hospital transfer, and 17 missing survival or intensive care data), 6040 (84%) received intensive care, of whom 2555 (42%) died.",
+        "Initiation of intensive care significantly increased across epochs (78% in 2008-2012, 83% in 2013-2017, and 90% in 2018-2022).",
+        "Among liveborn infants, deaths despite intensive care significantly increased at 22 weeks' gestation (19% in 2008-2012, 25% in 2013-2017, and 41% in 2018-2022), remained stable at 23 weeks (45% in 2008-2012, 41% in 2013-2017, and 43% in 2018-2022), and significantly decreased at 24 weeks (37% in 2008-2012, 30% in 2013-2017, and 29% in 2018-2022).",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
-        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
-      ]
-    },
-    {
-      "heading": "Story 2 - Infectious complications after cardiac arrest - an observation",
-      "sentences": [
-        "Story 2 is about Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment..",
-        "This is a recent research article from Resuscitation.",
-        "The clinical question is best framed as follows: in patients to hypothermia at 33°C or to normothermia with early treatment of fever (defined as ≥ 37, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Of 1,861 patients, 182 patients (10%) were diagnosed with sepsis or septic shock, and 652 patients (35%) were diagnosed with pneumonia.",
-        "Among 182 patients with sepsis or septic shock, 76 (42%) had at least one clinically relevant pathogen in blood cultures.",
-        "Of the 652 patients with diagnosed pneumonia, 412 (63%) had a confirmed pathogen with clinical relevance in lower respiratory cultures.",
-        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
-        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
-      ]
-    },
-    {
-      "heading": "Story 3 - Timing of first recorded non-operative hypertonic albumin dose",
-      "sentences": [
-        "Story 3 is about Timing of first recorded non-operative hypertonic albumin doses and nearby furosemide records in adults with a positive sepsis screen: A single-centre cohort study..",
-        "This is a cohort study from Journal of critical care.",
-        "The clinical question is best framed as follows: in adult admissions positive on a local sepsis screen in 2018-2026, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Of 4699 screen-positive admissions (4196 individuals), 836 (17.8%) received hypertonic albumin in 5518 doses.",
-        "Serum albumin before the first dose was below 3.0 g/dL in 673 of 705 admissions with a value (95.5%).",
-        "Furosemide was recorded within that window for 2350 doses (42.6%, 95% confidence interval [CI] 39.2-46.0), noradrenaline for 1403 (25.4%, 95% CI 22.5-28.5) and hydrocortisone for 456 (8.3%, 95% CI 6.7-9.9).",
-        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
@@ -65,164 +51,38 @@
   ],
   "articles": [
     {
-      "title": "Prognostic value of the lactate-to-albumin ratio for mortality in patients with sepsis: A systematic review and meta-analysis.",
-      "source": "Journal of critical care",
-      "date": "Feb 2027",
-      "type": "Systematic review / meta-analysis",
-      "summary": "23 studies involving 9838 patients were included. Elevated LAR was associated with increased ICU mortality (HR = 1.24; 95% CI: 1.02-1.51; p = 0.04; I2 = 0.02% and OR = 2.52; 95% CI: 1.10-5.76; p = 0.03; I2 = 76.08%) and overall mortality (OR = 2.25; 95% CI: 1.72-2.95; p < 0.01; I2 = 0%). Pooled AUCs were 0.76 (95% CI 0.66-0.83; p < 0.01; I2 = 90%) for 28-day mortality, 0.79 (95% CI 0.60-0.90; p = 0.01; I2 = 95.3%) for ICU mortality, and 0.82 (95% CI 0.59-0.94; p = 0.02; I2 = 95%) for in-hospital mortality. Sepsis remains a leading cause of morbidity and mortality worldwide. The lactate-to-albumin ratio (LAR) has emerged as a promising prognostic biomarker; however, its performance across different mortality outcomes has not been comprehensively evaluated.",
-      "analysis": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
+      "title": "Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort.",
+      "source": "Critical care medicine",
+      "date": "Dec 16 2026",
+      "type": "Cohort study",
+      "summary": "Two hundred seventy-seven hospitalized adult patients with severe AHRF or ARDS receiving advanced respiratory support, with cDPP3 measured at baseline and day 5. In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds ratio [OR], 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile. The relationship between cDPP3 and hyperinflammatory subphenotype was not attenuated by vasopressor use (adjusted OR, 1.7; 95% CI, 1.3-2.3). Dipeptidyl peptidase 3 (DPP3) is a zinc metalloprotease that is released into circulation upon cellular injury and degrades components of the renin-angiotensin-aldosterone system. A novel anti-DPP3 antibody improved cardiac and renal function in animal models of shock.",
+      "analysis": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
       "pico": {
         "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "23 studies involving 9838 patients were included. Elevated LAR was associated with increased ICU mortality (HR = 1.24; 95% CI: 1.02-1.51; p = 0.04; I2 = 0.02% and OR = 2.52; 95% CI: 1.10-5.76; p = 0.03; I2 = 76.08%) and overall mortality (OR = 2.25; 95% CI: 1.72-2.95; p < 0.01; I2 = 0%). Pooled AUCs were 0.76 (95% CI 0.66-0.83; p < 0.01; I2 = 90%) for..."
+        "intervention": "3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8),",
+        "comparator": "participants in the lowest quartile. In linear mixed-effects models, the rate of change in cDPP3 from baseline to day 5",
+        "outcomes": "In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds ratio [OR], 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile. In linear mixed-effects..."
       },
       "keyResults": [
-        "23 studies involving 9838 patients were included.",
-        "Elevated LAR was associated with increased ICU mortality (HR = 1.24; 95% CI: 1.02-1.51; p = 0.04; I2 = 0.02% and OR = 2.52; 95% CI: 1.10-5.76; p = 0.03; I2 = 76.08%) and overall mortality (OR = 2.25; 95% CI: 1.72-2.95; p < 0.01; I2 = 0%).",
-        "Pooled AUCs were 0.76 (95% CI 0.66-0.83; p < 0.01; I2 = 90%) for 28-day mortality, 0.79 (95% CI 0.60-0.90; p = 0.01; I2 = 95.3%) for ICU mortality, and 0.82 (95% CI 0.59-0.94; p = 0.02; I2 = 95%) for in-hospital mortality."
-      ],
-      "criticalAppraisal": [
-        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
-        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
-      ],
-      "practiceImpact": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether Prognostic value of the lactate-to-albumin ratio for mortality in patients with sepsis.",
-          "The most clinically relevant signal was 23 studies involving 9838 patients were included..",
-          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time..",
-          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
-        ],
-        "vocabulary": [
-          {
-            "term": "heterogeneity",
-            "meaning": "variation between studies or patient groups"
-          },
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
-          },
-          {
-            "term": "patient-centered outcome",
-            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025025/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43025025"
-    },
-    {
-      "title": "Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment.",
-      "source": "Resuscitation",
-      "date": "Dec 15 2026",
-      "type": "Recent research article",
-      "summary": "This was a post hoc analysis of the TTM2 trial randomizing OHCA patients to hypothermia at 33°C or to normothermia with early treatment of fever (defined as ≥ 37.8°C). Of 1,861 patients, 182 patients (10%) were diagnosed with sepsis or septic shock, and 652 patients (35%) were diagnosed with pneumonia. Among 182 patients with sepsis or septic shock, 76 (42%) had at least one clinically relevant pathogen in blood cultures. Of the 652 patients with diagnosed pneumonia, 412 (63%) had a confirmed pathogen with clinical relevance in lower respiratory cultures. Microbiologically confirmed infectious complications in the intensive care unit (ICU) after cardiac arrest and temperature management are incompletely characterized.",
-      "analysis": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
-      "pico": {
-        "population": "patients to hypothermia at 33°C or to normothermia with early treatment of fever (defined as ≥ 37",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Of 1,861 patients, 182 patients (10%) were diagnosed with sepsis or septic shock, and 652 patients (35%) were diagnosed with pneumonia. Among 182 patients with sepsis or septic shock, 76 (42%) had at least one clinically relevant pathogen in blood cultures. Of the 652 patients with diagnosed pneumonia, 412 (63%) had a confirmed pathogen with clinical..."
-      },
-      "keyResults": [
-        "Of 1,861 patients, 182 patients (10%) were diagnosed with sepsis or septic shock, and 652 patients (35%) were diagnosed with pneumonia.",
-        "Among 182 patients with sepsis or septic shock, 76 (42%) had at least one clinically relevant pathogen in blood cultures.",
-        "Of the 652 patients with diagnosed pneumonia, 412 (63%) had a confirmed pathogen with clinical relevance in lower respiratory cultures.",
-        "Staphylococcus aureus was the most frequently identified pathogen, while Gram-negative bacteria were most common overall among positive cultures."
-      ],
-      "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice."
-      ],
-      "practiceImpact": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether Infectious complications after cardiac arrest - an observational study of pathogens and....",
-          "The most clinically relevant signal was Of 1,861 patients, 182 patients (10%) were diagnosed with sepsis or septic shock, and 652 patients (35%) were diagnosed with pneumonia..",
-          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
-          "For bedside practice, this matters because This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time..",
-          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
-        ],
-        "vocabulary": [
-          {
-            "term": "heterogeneity",
-            "meaning": "variation between studies or patient groups"
-          },
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
-          },
-          {
-            "term": "patient-centered outcome",
-            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192622/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43192622"
-    },
-    {
-      "title": "Timing of first recorded non-operative hypertonic albumin doses and nearby furosemide records in adults with a positive sepsis screen: A single-centre cohort study.",
-      "source": "Journal of critical care",
-      "date": "Feb 2027",
-      "type": "Cohort study",
-      "summary": "Of 4699 screen-positive admissions (4196 individuals), 836 (17.8%) received hypertonic albumin in 5518 doses. Serum albumin before the first dose was below 3.0 g/dL in 673 of 705 admissions with a value (95.5%). Furosemide was recorded within that window for 2350 doses (42.6%, 95% confidence interval [CI] 39.2-46.0), noradrenaline for 1403 (25.4%, 95% CI 22.5-28.5) and hydrocortisone for 456 (8.3%, 95% CI 6.7-9.9). Japanese sepsis guidelines ask whether hypertonic albumin should maintain serum albumin at 3.0 g/dL after initial resuscitation for septic shock. We aimed to describe when, at what serum albumin and near which drugs hypertonic albumin is recorded in routine practice.",
-      "analysis": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
-      "pico": {
-        "population": "adult admissions positive on a local sepsis screen in 2018-2026",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Of 4699 screen-positive admissions (4196 individuals), 836 (17.8%) received hypertonic albumin in 5518 doses. The median interval to the first dose was 107.2 h (interquartile range 58.5-229.6). Serum albumin before the first dose was below 3.0 g/dL in 673 of 705 admissions with a value (95.5%). Furosemide was recorded within that window for 2350 doses..."
-      },
-      "keyResults": [
-        "Of 4699 screen-positive admissions (4196 individuals), 836 (17.8%) received hypertonic albumin in 5518 doses.",
-        "Serum albumin before the first dose was below 3.0 g/dL in 673 of 705 admissions with a value (95.5%).",
-        "Furosemide was recorded within that window for 2350 doses (42.6%, 95% confidence interval [CI] 39.2-46.0), noradrenaline for 1403 (25.4%, 95% CI 22.5-28.5) and hydrocortisone for 456 (8.3%, 95% CI 6.7-9.9).",
-        "The median interval to the first dose was 107.2 h (interquartile range 58.5-229.6)."
+        "In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds ratio [OR], 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), compared with participants in the lowest quartile.",
+        "The relationship between cDPP3 and hyperinflammatory subphenotype was not attenuated by vasopressor use (adjusted OR, 1.7; 95% CI, 1.3-2.3).",
+        "In linear mixed-effects models, the rate of change in cDPP3 from baseline to day 5 was not significantly associated with 28-day mortality (p = 0.73).",
+        "Baseline cDPP3 was higher in participants with hyperinflammatory subphenotype compared with hypoinflammatory subphenotype (median 30.1 vs."
       ],
       "criticalAppraisal": [
         "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
         "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
       ],
-      "practiceImpact": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+      "practiceImpact": "Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Timing of first recorded non-operative hypertonic albumin doses and nearby furosemide....",
-          "The most clinically relevant signal was Of 4699 screen-positive admissions (4196 individuals), 836 (17.8%) received hypertonic albumin in 5518 doses..",
+          "This study examined whether Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a....",
+          "The most clinically relevant signal was In logistic regression and competing risk regression models, participants in the highest quartile of baseline cDPP3 had higher odds of death (odds....",
           "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside..",
+          "For bedside practice, this matters because Useful for risk stratification and hypothesis generation, but avoid causal bedside changes unless supported by interventional evidence..",
           "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
         ],
         "vocabulary": [
-          {
-            "term": "primary outcome",
-            "meaning": "the main outcome the investigators planned to test"
-          },
-          {
-            "term": "confidence interval",
-            "meaning": "a range showing statistical uncertainty around an estimate"
-          },
           {
             "term": "applicability",
             "meaning": "whether the result fits your ICU patients and resources"
@@ -230,6 +90,65 @@
           {
             "term": "effect estimate",
             "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether 3.5; 95% CI, 1.6-7.8) and lower incidence of successful extubation (subdistribution hazard ratio, 0.4; 95% CI, 0.2-0.8), should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196754/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43196754"
+    },
+    {
+      "title": "Surgery and Hospitalization Length in Infants Born at 22 to 24 Weeks Who Died Despite Intensive Care.",
+      "source": "JAMA network open",
+      "date": "Dec 01 2026",
+      "type": "Recent research article",
+      "summary": "To examine whether increased initiation of intensive care was associated with surgery prevalence or hospitalization duration among infants who died. This cohort study assessed livebirths at 21 academic centers in the Eunice Kennedy Shriver National Institute of Child Health and Human Development Neonatal Research Network from January 1, 2008, to December 31, 2022, followed up until death, hospital discharge, or 1 year of age. Birth epoch: 2008 to 2012, 2013 to 2017, or 2018 to 2022. Of 7207 livebirths (excluding 323 newborns with congenital anomalies, 188 requiring hospital transfer, and 17 missing survival or intensive care data), 6040 (84%) received intensive care, of whom 2555 (42%) died. Initiation of intensive care significantly increased across epochs (78% in 2008-2012, 83% in 2013-2017, and 90% in 2018-2022).",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Surgery prevalence and hospitalization duration among infants who died despite intensive care."
+      },
+      "keyResults": [
+        "Of 7207 livebirths (excluding 323 newborns with congenital anomalies, 188 requiring hospital transfer, and 17 missing survival or intensive care data), 6040 (84%) received intensive care, of whom 2555 (42%) died.",
+        "Initiation of intensive care significantly increased across epochs (78% in 2008-2012, 83% in 2013-2017, and 90% in 2018-2022).",
+        "Among liveborn infants, deaths despite intensive care significantly increased at 22 weeks' gestation (19% in 2008-2012, 25% in 2013-2017, and 41% in 2018-2022), remained stable at 23 weeks (45% in 2008-2012, 41% in 2013-2017, and 43% in 2018-2022), and significantly decreased at 24 weeks (37% in 2008-2012, 30% in 2013-2017, and 29% in 2018-2022).",
+        "Among infants who died despite intensive care, surgery prevalence was 21% among 1892 with available surgery data (excluding 648 who died within 12 hours and 15 with missing data), and median (IQR) hospitalization duration was 5 (1-17) days; neither significantly changed across epochs."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Surgery and Hospitalization Length in Infants Born at 22 to 24 Weeks Who Died Despite....",
+          "The most clinically relevant signal was Of 7207 livebirths (excluding 323 newborns with congenital anomalies, 188 requiring hospital transfer, and 17 missing survival or intensive care....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
           }
         ],
         "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
@@ -238,9 +157,9 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43068671/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197444/",
       "urlLabel": "View on PubMed",
-      "pmid": "43068671"
+      "pmid": "43197444"
     }
   ]
 }
