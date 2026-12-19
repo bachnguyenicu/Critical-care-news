@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 2,
+  "date": "December 19, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 19, 2026.",
+        "Today we will review 3 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Corticosteroids in Acute Inflammatory Conditions of Critical I",
+      "sentences": [
+        "Story 1 is about Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report..",
+        "This is a recent research article from American journal of respiratory and critical care medicine.",
+        "The clinical question is best framed as follows: in children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, ro, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS).",
+        "Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients.",
+        "In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Prospective diagnostic assessment of heparin-induced thrombocy",
+      "sentences": [
+        "Story 2 is about Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm..",
+        "This is a recent research article from Chest.",
+        "The clinical question is best framed as follows: in ICU patients from the original TORADI-HIT cohort with suspected HIT, by an anti-PF4/heparin immunoassay being ordered, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed.",
+        "HIT was confirmed in 7.8% of cases.",
+        "The median age was 66 years, and 62.6% were male.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 3 - Non-invasive Method to Measure Physiologic Quality of Pediatri",
+      "sentences": [
+        "Story 3 is about Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms..",
+        "This is a recent research article from Resuscitation.",
+        "The clinical question is best framed as follows: in Children in the ICU-RESUS trial with both invasive BP and pulse oximetry monitoring were studied during the first 10 minutes of CPR of their first event, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients.",
+        "Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP.",
+        "On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 18 2026",
+      "type": "Recent research article",
+      "summary": "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS). Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients. In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward. This report summarizes the meeting's conclusions. Priorities include expanding trials to under-studied populations and pathogens; directly comparing corticosteroid strategies (agent, combination with fludrocortisone, timing, and duration) within existing platform trials; adopting patient-centered outcomes such as days alive and out of hospital, hierarchical composite endpoints, and long-term functional recovery; prospectively coordinating.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, ro",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Main outcomes are those reported in the abstract; prioritize patient-centered outcomes such as mortality, ventilation duration, ICU stay, and adverse events."
+      },
+      "keyResults": [
+        "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS).",
+        "Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients.",
+        "In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward.",
+        "This report summarizes the meeting's conclusions."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice.",
+        "The abstract does not expose much numerical detail, so the full text is important before practice decisions."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Corticosteroids in Acute Inflammatory Conditions of Critical Illness.",
+          "The most clinically relevant signal was Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock,....",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because The abstract does not expose much numerical detail, so the full text is important before practice decisions.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209816/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43209816"
+    },
+    {
+      "title": "Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm.",
+      "source": "Chest",
+      "date": "Dec 17 2026",
+      "type": "Recent research article",
+      "summary": "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed. HIT was confirmed in 7.8% of cases. The median age was 66 years, and 62.6% were male. Sepsis was present in 327 patients (69.1%), and 96 patients (20.3%) had undergone major surgery. The area under the receiver operating characteristic curve of the TORADI-HIT algorithm for HIT was 0.97 (95% CI 0.94-0.99), with a false-negative rate of 8.1% and a false-positive rate of 6.9%.",
+      "analysis": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
+      "pico": {
+        "population": "ICU patients from the original TORADI-HIT cohort with suspected HIT, by an anti-PF4/heparin immunoassay being ordered",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed. HIT was confirmed in 7.8% of cases. The median age was 66 years, and 62.6% were male. Sepsis was present in 327 patients (69.1%), and 96 patients (20.3%) had undergone major surgery. The area under the receiver operating characteristic curve of the TORADI-HIT..."
+      },
+      "keyResults": [
+        "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed.",
+        "HIT was confirmed in 7.8% of cases.",
+        "The median age was 66 years, and 62.6% were male.",
+        "Sepsis was present in 327 patients (69.1%), and 96 patients (20.3%) had undergone major surgery."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill....",
+          "The most clinically relevant signal was Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205579/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43205579"
+    },
+    {
+      "title": "Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms.",
+      "source": "Resuscitation",
+      "date": "Dec 17 2026",
+      "type": "Recent research article",
+      "summary": "Models, overall and by age-group, were tested on a random 80:20 split and leave-one-site-out, with patient-clustered 95% CIs. Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients. Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP. On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52). During cardiopulmonary resuscitation (CPR), diastolic blood pressure (DBP) is a key physiologic metric associated with outcomes but requires invasive arterial monitoring.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "Children in the ICU-RESUS trial with both invasive BP and pulse oximetry monitoring were studied during the first 10 minutes of CPR of their first event",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients. Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP. On the random split, 95% CI AUROC was 0.62..."
+      },
+      "keyResults": [
+        "Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients.",
+        "Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP.",
+        "On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52).",
+        "Age-specific models achieved 0.68 - 0.77 on the random split but 0.40 - 0.52 across sites."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary....",
+          "The most clinically relevant signal was Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205813/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43205813"
+    }
+  ]
+}

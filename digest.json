@@ -1,56 +1,56 @@
 {
   "schemaVersion": 2,
-  "date": "December 18, 2026",
+  "date": "December 19, 2026",
   "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
   "script": [
     {
       "heading": "Intro",
       "sentences": [
-        "Welcome to Critical Care Daily for December 18, 2026.",
+        "Welcome to Critical Care Daily for December 19, 2026.",
         "Today we will review 3 recent ICU-relevant publications.",
         "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
         "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
       ]
     },
     {
-      "heading": "Story 1 - Intravenous sodium bicarbonate in critically ill adults with m",
+      "heading": "Story 1 - Corticosteroids in Acute Inflammatory Conditions of Critical I",
       "sentences": [
-        "Story 1 is about Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis..",
-        "This is a systematic review / meta-analysis from Journal of critical care.",
-        "The clinical question is best framed as follows: in critically ill adults with metabolic acidosis were included, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
-        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
-        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence.",
+        "Story 1 is about Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report..",
+        "This is a recent research article from American journal of respiratory and critical care medicine.",
+        "The clinical question is best framed as follows: in children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, ro, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS).",
+        "Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients.",
+        "In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 2 - Resuscitation strategies incorporating peripheral perfusion ta",
+      "heading": "Story 2 - Prospective diagnostic assessment of heparin-induced thrombocy",
       "sentences": [
-        "Story 2 is about Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials..",
-        "This is a systematic review / meta-analysis from Journal of critical care.",
-        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes compared with usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa?",
-        "Five RCTs involving 2180 patients with septic shock were included.",
-        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
-        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
+        "Story 2 is about Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm..",
+        "This is a recent research article from Chest.",
+        "The clinical question is best framed as follows: in ICU patients from the original TORADI-HIT cohort with suspected HIT, by an anti-PF4/heparin immunoassay being ordered, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed.",
+        "HIT was confirmed in 7.8% of cases.",
+        "The median age was 66 years, and 62.6% were male.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "The bedside implication is this: This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 3 - National Early Warning Score 2-Guided Sepsis Hour-1 Bundle Car",
+      "heading": "Story 3 - Non-invasive Method to Measure Physiologic Quality of Pediatri",
       "sentences": [
-        "Story 3 is about National Early Warning Score 2-Guided Sepsis Hour-1 Bundle Care for Adults With Suspected Sepsis in the Emergency Department: A Hybrid Type 1 Effectiveness-Implementation Stepped-Wedge Randomized Controlled Trial Pilot Study (NEWS-1 TRIPS)..",
-        "This is a randomized / clinical trial from Critical care medicine.",
-        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "All progression criteria were met, except for suboptimal overall bundle compliance (56.1%).",
-        "Exploratory intention-to-treat analysis (standard care group, n = 102; NEWS-1 group, n = 98) showed no significant between-group difference in 30-day all-cause mortality (standard care group, 3.9%; NEWS-1 group, 9.2%; absolute risk difference, 5.3%; 95% CI -1.6% to 12.1%); in-hospital, 90-day all-cause, or sepsis-related mortality; need for mechanical ventilation, renal replacement therapy, intensive care, or surgery; or ventilator-free days and adverse events.",
-        "The primary outcome was the feasibility of a full-scale hybrid trial, evaluated based on 14 progression criteria.",
+        "Story 3 is about Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms..",
+        "This is a recent research article from Resuscitation.",
+        "The clinical question is best framed as follows: in Children in the ICU-RESUS trial with both invasive BP and pulse oximetry monitoring were studied during the first 10 minutes of CPR of their first event, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients.",
+        "Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP.",
+        "On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52).",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
@@ -65,41 +65,38 @@
   ],
   "articles": [
     {
-      "title": "Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis.",
-      "source": "Journal of critical care",
-      "date": "Dec 11 2026",
-      "type": "Systematic review / meta-analysis",
-      "summary": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence. Metabolic acidosis is common among critically ill patients and is associated with increased morbidity and mortality. In current clinical practice sodium bicarbonate is frequently used to correct acidemia; however, its impact on clinically relevant outcomes remains uncertain.",
-      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "title": "Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.",
+      "source": "American journal of respiratory and critical care medicine",
+      "date": "Dec 18 2026",
+      "type": "Recent research article",
+      "summary": "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS). Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients. In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward. This report summarizes the meeting's conclusions. Priorities include expanding trials to under-studied populations and pathogens; directly comparing corticosteroid strategies (agent, combination with fludrocortisone, timing, and duration) within existing platform trials; adopting patient-centered outcomes such as days alive and out of hospital, hierarchical composite endpoints, and long-term functional recovery; prospectively coordinating.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
       "pico": {
-        "population": "critically ill adults with metabolic acidosis were included",
+        "population": "children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, ro",
         "intervention": "Exposure or intervention stated in the title/objective.",
         "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement..."
+        "outcomes": "Main outcomes are those reported in the abstract; prioritize patient-centered outcomes such as mortality, ventilation duration, ICU stay, and adverse events."
       },
       "keyResults": [
-        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
-        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
-        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence."
+        "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS).",
+        "Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients.",
+        "In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward.",
+        "This report summarizes the meeting's conclusions."
       ],
       "criticalAppraisal": [
-        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
-        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
+        "Early evidence: useful for awareness, not enough alone to change practice.",
+        "The abstract does not expose much numerical detail, so the full text is important before practice decisions."
       ],
-      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis.",
-          "The most clinically relevant signal was Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included..",
-          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
-          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
+          "This study examined whether Corticosteroids in Acute Inflammatory Conditions of Critical Illness.",
+          "The most clinically relevant signal was Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock,....",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because The abstract does not expose much numerical detail, so the full text is important before practice decisions.."
         ],
         "vocabulary": [
-          {
-            "term": "primary outcome",
-            "meaning": "the main outcome the investigators planned to test"
-          },
           {
             "term": "applicability",
             "meaning": "whether the result fits your ICU patients and resources"
@@ -119,41 +116,40 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171938/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209816/",
       "urlLabel": "View on PubMed",
-      "pmid": "43171938"
+      "pmid": "43209816"
     },
     {
-      "title": "Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials.",
-      "source": "Journal of critical care",
-      "date": "Feb 2027",
-      "type": "Systematic review / meta-analysis",
-      "summary": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE). No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days. A mortality reduction was not demonstrated, although clinically important benefit or harm cannot be excluded.",
-      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "title": "Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm.",
+      "source": "Chest",
+      "date": "Dec 17 2026",
+      "type": "Recent research article",
+      "summary": "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed. HIT was confirmed in 7.8% of cases. The median age was 66 years, and 62.6% were male. Sepsis was present in 327 patients (69.1%), and 96 patients (20.3%) had undergone major surgery. The area under the receiver operating characteristic curve of the TORADI-HIT algorithm for HIT was 0.97 (95% CI 0.94-0.99), with a false-negative rate of 8.1% and a false-positive rate of 6.9%.",
+      "analysis": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
       "pico": {
-        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
-        "intervention": "uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes",
-        "comparator": "usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa",
-        "outcomes": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were..."
+        "population": "ICU patients from the original TORADI-HIT cohort with suspected HIT, by an anti-PF4/heparin immunoassay being ordered",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed. HIT was confirmed in 7.8% of cases. The median age was 66 years, and 62.6% were male. Sepsis was present in 327 patients (69.1%), and 96 patients (20.3%) had undergone major surgery. The area under the receiver operating characteristic curve of the TORADI-HIT..."
       },
       "keyResults": [
-        "Five RCTs involving 2180 patients with septic shock were included.",
-        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
-        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
-        "No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days."
+        "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed.",
+        "HIT was confirmed in 7.8% of cases.",
+        "The median age was 66 years, and 62.6% were male.",
+        "Sepsis was present in 327 patients (69.1%), and 96 patients (20.3%) had undergone major surgery."
       ],
       "criticalAppraisal": [
-        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
-        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
+        "Early evidence: useful for awareness, not enough alone to change practice."
       ],
-      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "practiceImpact": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Resuscitation strategies incorporating peripheral perfusion targets in septic shock.",
-          "The most clinically relevant signal was Five RCTs involving 2180 patients with septic shock were included..",
+          "This study examined whether Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill....",
+          "The most clinically relevant signal was Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed..",
           "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
-          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
+          "For bedside practice, this matters because This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
         ],
         "vocabulary": [
           {
@@ -169,60 +165,59 @@
             "meaning": "an outcome patients would directly value, such as survival or functional recovery"
           }
         ],
-        "speakingPrompt": "In one sentence, explain whether uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes should change ICU practice today."
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
       },
       "sourceSignals": [
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025024/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205579/",
       "urlLabel": "View on PubMed",
-      "pmid": "43025024"
+      "pmid": "43205579"
     },
     {
-      "title": "National Early Warning Score 2-Guided Sepsis Hour-1 Bundle Care for Adults With Suspected Sepsis in the Emergency Department: A Hybrid Type 1 Effectiveness-Implementation Stepped-Wedge Randomized Controlled Trial Pilot Study (NEWS-1 TRIPS).",
-      "source": "Critical care medicine",
-      "date": "Nov 12 2026",
-      "type": "Randomized / clinical trial",
-      "summary": "Adult patients of 18 years or older with a clinical diagnosis of infection requiring hospitalization and a NEWS-2 greater than or equal to 5. Implementation of the Hour-1 Bundle when NEWS-2 was greater than or equal to 5. All progression criteria were met, except for suboptimal overall bundle compliance (56.1%). Exploratory intention-to-treat analysis (standard care group, n = 102; NEWS-1 group, n = 98) showed no significant between-group difference in 30-day all-cause mortality (standard care group, 3.9%; NEWS-1 group, 9.2%; absolute risk difference, 5.3%; 95% CI -1.6% to 12.1%); in-hospital, 90-day all-cause, or sepsis-related mortality; need for mechanical ventilation, renal replacement therapy, intensive care, or surgery; or ventilator-free days and adverse events. To increase the uptake of the Surviving Sepsis Campaign Hour-1 Bundle, we implemented a novel sepsis care model (National Early Warning Score [NEWS]-1 care), in which the Hour-1 Bundle is objectively triggered by a high NEWS-2 (≥ 5).",
-      "analysis": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
+      "title": "Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms.",
+      "source": "Resuscitation",
+      "date": "Dec 17 2026",
+      "type": "Recent research article",
+      "summary": "Models, overall and by age-group, were tested on a random 80:20 split and leave-one-site-out, with patient-clustered 95% CIs. Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients. Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP. On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52). During cardiopulmonary resuscitation (CPR), diastolic blood pressure (DBP) is a key physiologic metric associated with outcomes but requires invasive arterial monitoring.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
       "pico": {
-        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "population": "Children in the ICU-RESUS trial with both invasive BP and pulse oximetry monitoring were studied during the first 10 minutes of CPR of their first event",
         "intervention": "Exposure or intervention stated in the title/objective.",
         "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "The primary outcome was the feasibility of a full-scale hybrid trial, evaluated based on 14 progression criteria. Preliminary clinical effectiveness and safety were assessed, alongside implementation barriers and facilitators. During the implementation phase, compliance with lactate, blood culture, and antibiotics increased significantly. All progression..."
+        "outcomes": "Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients. Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP. On the random split, 95% CI AUROC was 0.62..."
       },
       "keyResults": [
-        "All progression criteria were met, except for suboptimal overall bundle compliance (56.1%).",
-        "Exploratory intention-to-treat analysis (standard care group, n = 102; NEWS-1 group, n = 98) showed no significant between-group difference in 30-day all-cause mortality (standard care group, 3.9%; NEWS-1 group, 9.2%; absolute risk difference, 5.3%; 95% CI -1.6% to 12.1%); in-hospital, 90-day all-cause, or sepsis-related mortality; need for mechanical ventilation, renal replacement therapy, intensive care, or surgery; or ventilator-free days and adverse events.",
-        "The primary outcome was the feasibility of a full-scale hybrid trial, evaluated based on 14 progression criteria.",
-        "Preliminary clinical effectiveness and safety were assessed, alongside implementation barriers and facilitators."
+        "Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients.",
+        "Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP.",
+        "On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52).",
+        "Age-specific models achieved 0.68 - 0.77 on the random split but 0.40 - 0.52 across sites."
       ],
       "criticalAppraisal": [
-        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
-        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat."
+        "Early evidence: useful for awareness, not enough alone to change practice."
       ],
-      "practiceImpact": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether National Early Warning Score 2-Guided Sepsis Hour-1 Bundle Care for Adults With Suspected....",
-          "The most clinically relevant signal was All progression criteria were met, except for suboptimal overall bundle compliance (56.1%)..",
+          "This study examined whether Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary....",
+          "The most clinically relevant signal was Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR....",
           "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship,....",
-          "I would interpret this cautiously because Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.."
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
         ],
         "vocabulary": [
           {
-            "term": "primary outcome",
-            "meaning": "the main outcome the investigators planned to test"
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
           },
           {
-            "term": "intention-to-treat",
-            "meaning": "analysis according to the original assigned groups"
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
           },
           {
-            "term": "absolute risk",
-            "meaning": "the actual event rate difference patients may experience"
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
           }
         ],
         "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
@@ -231,9 +226,9 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43018426/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205813/",
       "urlLabel": "View on PubMed",
-      "pmid": "43018426"
+      "pmid": "43205813"
     }
   ]
 }
