@@ -1,56 +1,56 @@
 {
   "schemaVersion": 2,
-  "date": "December 19, 2026",
+  "date": "December 20, 2026",
   "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
   "script": [
     {
       "heading": "Intro",
       "sentences": [
-        "Welcome to Critical Care Daily for December 19, 2026.",
+        "Welcome to Critical Care Daily for December 20, 2026.",
         "Today we will review 3 recent ICU-relevant publications.",
         "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
         "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
       ]
     },
     {
-      "heading": "Story 1 - Corticosteroids in Acute Inflammatory Conditions of Critical I",
+      "heading": "Story 1 - Mechanical ventilation with positive pressures contributes to ",
       "sentences": [
-        "Story 1 is about Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report..",
-        "This is a recent research article from American journal of respiratory and critical care medicine.",
-        "The clinical question is best framed as follows: in children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, ro, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS).",
-        "Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients.",
-        "In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward.",
+        "Story 1 is about Mechanical ventilation with positive pressures contributes to pulmonary thrombosis in COVID-19 patients with hypoxemic respiratory failure: A modified treatment policy study..",
+        "This is a recent research article from Journal of critical care.",
+        "The clinical question is best framed as follows: in ICUs including adult critically ill patients with COVID-19 on mechanical ventilation, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation.",
+        "In patients with high PEEP (>12 cmH2O) and high Pmax (>25 H2O), a modified treatment policy of reducing PEEP and Pmax with two cm H2O resulted in a reduction in the incidence of PT by 1.8% (95% CI: 0.3%-3.4%).",
+        "No effect on mortality was found (0.3% increase, 95% CI: -4.7%-5.4%), suggesting that the effect on PT is not explained by residual confounding.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
         "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 2 - Prospective diagnostic assessment of heparin-induced thrombocy",
+      "heading": "Story 2 - Early tricuspid regurgitation gradient and subsequent kidney i",
       "sentences": [
-        "Story 2 is about Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm..",
-        "This is a recent research article from Chest.",
-        "The clinical question is best framed as follows: in ICU patients from the original TORADI-HIT cohort with suspected HIT, by an anti-PF4/heparin immunoassay being ordered, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed.",
-        "HIT was confirmed in 7.8% of cases.",
-        "The median age was 66 years, and 62.6% were male.",
+        "Story 2 is about Early tricuspid regurgitation gradient and subsequent kidney injury and mortality in critically ill patients: A retrospective cohort study..",
+        "This is a cohort study from Journal of critical care.",
+        "The clinical question is best framed as follows: in ICU stays with echocardiography within 24 h of admission, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%).",
+        "In core-adjusted models, hazard ratios (HRs) per 10 mmHg higher TR gradient were 1.07 (95% CI, 1.03-1.11) for incident creatinine-defined AKI and 1.10 (1.05-1.16) for KDIGO stage ≥2 AKI.",
+        "After adjustment for reference kidney function and other clinical covariates, overall renal HRs were close to 1, while the mortality HR was 1.155 (95% CI, 1.122-1.189) per 10 mmHg.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
+        "The bedside implication is this: Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 3 - Non-invasive Method to Measure Physiologic Quality of Pediatri",
+      "heading": "Story 3 - Long-term healthcare burden of neurological and psychiatric di",
       "sentences": [
-        "Story 3 is about Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms..",
-        "This is a recent research article from Resuscitation.",
-        "The clinical question is best framed as follows: in Children in the ICU-RESUS trial with both invasive BP and pulse oximetry monitoring were studied during the first 10 minutes of CPR of their first event, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients.",
-        "Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP.",
-        "On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52).",
+        "Story 3 is about Long-term healthcare burden of neurological and psychiatric diagnoses in extracorporeal life support survivors: A nationwide population-based cohort study..",
+        "This is a cohort study from Journal of critical care.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women).",
+        "Among survivors, 2696 (33.3%) had at least one neurological or psychiatric diagnosis newly recorded after ECLS: 15.6% neurological, 23.8% psychiatric, and 6.2% overlapping.",
+        "Within 6 months after ECLS, 59.4% of neurological and 35.3% of psychiatric first-diagnosis records were identified.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "The bedside implication is this: Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
@@ -65,36 +65,147 @@
   ],
   "articles": [
     {
-      "title": "Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.",
-      "source": "American journal of respiratory and critical care medicine",
+      "title": "Mechanical ventilation with positive pressures contributes to pulmonary thrombosis in COVID-19 patients with hypoxemic respiratory failure: A modified treatment policy study.",
+      "source": "Journal of critical care",
       "date": "Dec 18 2026",
       "type": "Recent research article",
-      "summary": "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS). Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients. In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward. This report summarizes the meeting's conclusions. Priorities include expanding trials to under-studied populations and pathogens; directly comparing corticosteroid strategies (agent, combination with fludrocortisone, timing, and duration) within existing platform trials; adopting patient-centered outcomes such as days alive and out of hospital, hierarchical composite endpoints, and long-term functional recovery; prospectively coordinating.",
+      "summary": "The longitudinal relationships between PEEP and maximal inspiratory pressure (Pmax) and the occurrence of PT were assessed during the first 7 days after intubation. Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation. In patients with high PEEP (>12 cmH2O) and high Pmax (>25 H2O), a modified treatment policy of reducing PEEP and Pmax with two cm H2O resulted in a reduction in the incidence of PT by 1.8% (95% CI: 0.3%-3.4%). No effect on mortality was found (0.3% increase, 95% CI: -4.7%-5.4%), suggesting that the effect on PT is not explained by residual confounding. In hypoxemic patients on invasive mechanical ventilation, pulmonary thrombosis (PT) is a frequent complication, and its incidence rises during ICU stay.",
       "analysis": "Use as an awareness item; read the full article before applying it clinically.",
       "pico": {
-        "population": "children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, ro",
+        "population": "ICUs including adult critically ill patients with COVID-19 on mechanical ventilation",
         "intervention": "Exposure or intervention stated in the title/objective.",
         "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Main outcomes are those reported in the abstract; prioritize patient-centered outcomes such as mortality, ventilation duration, ICU stay, and adverse events."
+        "outcomes": "Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation. Median PEEP and Pmax were similar between groups at start of mechanical ventilation, but were consistently higher over time in patients acquiring PT compared to patients without PT. In patients with high PEEP (>12 cmH2O) and high Pmax (>25 H2O), a..."
       },
       "keyResults": [
-        "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS).",
-        "Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients.",
-        "In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define these uncertainties and chart a path forward.",
-        "This report summarizes the meeting's conclusions."
+        "Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation.",
+        "In patients with high PEEP (>12 cmH2O) and high Pmax (>25 H2O), a modified treatment policy of reducing PEEP and Pmax with two cm H2O resulted in a reduction in the incidence of PT by 1.8% (95% CI: 0.3%-3.4%).",
+        "No effect on mortality was found (0.3% increase, 95% CI: -4.7%-5.4%), suggesting that the effect on PT is not explained by residual confounding.",
+        "Median PEEP and Pmax were similar between groups at start of mechanical ventilation, but were consistently higher over time in patients acquiring PT compared to patients without PT."
       ],
       "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice.",
-        "The abstract does not expose much numerical detail, so the full text is important before practice decisions."
+        "Early evidence: useful for awareness, not enough alone to change practice."
       ],
       "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Corticosteroids in Acute Inflammatory Conditions of Critical Illness.",
-          "The most clinically relevant signal was Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock,....",
+          "This study examined whether Mechanical ventilation with positive pressures contributes to pulmonary thrombosis in....",
+          "The most clinically relevant signal was Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211613/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43211613"
+    },
+    {
+      "title": "Early tricuspid regurgitation gradient and subsequent kidney injury and mortality in critically ill patients: A retrospective cohort study.",
+      "source": "Journal of critical care",
+      "date": "Dec 18 2026",
+      "type": "Cohort study",
+      "summary": "TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%). In core-adjusted models, hazard ratios (HRs) per 10 mmHg higher TR gradient were 1.07 (95% CI, 1.03-1.11) for incident creatinine-defined AKI and 1.10 (1.05-1.16) for KDIGO stage ≥2 AKI. After adjustment for reference kidney function and other clinical covariates, overall renal HRs were close to 1, while the mortality HR was 1.155 (95% CI, 1.122-1.189) per 10 mmHg. Acute kidney injury (AKI) is common in critically ill patients, but whether early tricuspid regurgitation (TR) gradient is associated with subsequent renal deterioration remains unclear. This retrospective cohort study linked MIMIC-IV v3.1 and MIMIC-IV-ECHO and included ICU stays with echocardiography within 24 h of admission.",
+      "analysis": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+      "pico": {
+        "population": "ICU stays with echocardiography within 24 h of admission",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%). In core-adjusted models, hazard ratios (HRs) per 10 mmHg higher TR gradient were 1.07 (95% CI, 1.03-1.11) for incident creatinine-defined AKI and 1.10 (1.05-1.16) for KDIGO stage ≥2 AKI. Corresponding HRs were 1.10 (1.04-1.16) for creatinine-defined stage 3 AKI and 1.08 (1.02-1.15)..."
+      },
+      "keyResults": [
+        "TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%).",
+        "In core-adjusted models, hazard ratios (HRs) per 10 mmHg higher TR gradient were 1.07 (95% CI, 1.03-1.11) for incident creatinine-defined AKI and 1.10 (1.05-1.16) for KDIGO stage ≥2 AKI.",
+        "After adjustment for reference kidney function and other clinical covariates, overall renal HRs were close to 1, while the mortality HR was 1.155 (95% CI, 1.122-1.189) per 10 mmHg.",
+        "Corresponding HRs were 1.10 (1.04-1.16) for creatinine-defined stage 3 AKI and 1.08 (1.02-1.15) for post-echocardiographic renal replacement therapy."
+      ],
+      "criticalAppraisal": [
+        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
+        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
+      ],
+      "practiceImpact": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Early tricuspid regurgitation gradient and subsequent kidney injury and mortality in....",
+          "The most clinically relevant signal was TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%)..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside..",
+          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211616/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43211616"
+    },
+    {
+      "title": "Long-term healthcare burden of neurological and psychiatric diagnoses in extracorporeal life support survivors: A nationwide population-based cohort study.",
+      "source": "Journal of critical care",
+      "date": "Dec 18 2026",
+      "type": "Cohort study",
+      "summary": "Neuropsychiatric diagnoses were defined as at least one neurological or psychiatric diagnosis newly recorded on or after the index ECLS claim date. Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women). Among survivors, 2696 (33.3%) had at least one neurological or psychiatric diagnosis newly recorded after ECLS: 15.6% neurological, 23.8% psychiatric, and 6.2% overlapping. Within 6 months after ECLS, 59.4% of neurological and 35.3% of psychiatric first-diagnosis records were identified. Ischemic stroke was the most frequent neurological diagnosis (8.9% of survivors).",
+      "analysis": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+      "pico": {
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women). Among survivors, 2696 (33.3%) had at least one neurological or psychiatric diagnosis newly recorded after ECLS: 15.6% neurological, 23.8% psychiatric, and 6.2% overlapping. Within 6 months after ECLS, 59.4% of neurological and 35.3% of psychiatric first-diagnosis..."
+      },
+      "keyResults": [
+        "Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women).",
+        "Among survivors, 2696 (33.3%) had at least one neurological or psychiatric diagnosis newly recorded after ECLS: 15.6% neurological, 23.8% psychiatric, and 6.2% overlapping.",
+        "Within 6 months after ECLS, 59.4% of neurological and 35.3% of psychiatric first-diagnosis records were identified.",
+        "Ischemic stroke was the most frequent neurological diagnosis (8.9% of survivors)."
+      ],
+      "criticalAppraisal": [
+        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
+        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
+      ],
+      "practiceImpact": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Long-term healthcare burden of neurological and psychiatric diagnoses in extracorporeal life....",
+          "The most clinically relevant signal was Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women)..",
           "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
-          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
-          "I would interpret this cautiously because The abstract does not expose much numerical detail, so the full text is important before practice decisions.."
+          "For bedside practice, this matters because Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside..",
+          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
         ],
         "vocabulary": [
           {
@@ -116,119 +227,9 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43209816/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211614/",
       "urlLabel": "View on PubMed",
-      "pmid": "43209816"
-    },
-    {
-      "title": "Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm.",
-      "source": "Chest",
-      "date": "Dec 17 2026",
-      "type": "Recent research article",
-      "summary": "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed. HIT was confirmed in 7.8% of cases. The median age was 66 years, and 62.6% were male. Sepsis was present in 327 patients (69.1%), and 96 patients (20.3%) had undergone major surgery. The area under the receiver operating characteristic curve of the TORADI-HIT algorithm for HIT was 0.97 (95% CI 0.94-0.99), with a false-negative rate of 8.1% and a false-positive rate of 6.9%.",
-      "analysis": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
-      "pico": {
-        "population": "ICU patients from the original TORADI-HIT cohort with suspected HIT, by an anti-PF4/heparin immunoassay being ordered",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed. HIT was confirmed in 7.8% of cases. The median age was 66 years, and 62.6% were male. Sepsis was present in 327 patients (69.1%), and 96 patients (20.3%) had undergone major surgery. The area under the receiver operating characteristic curve of the TORADI-HIT..."
-      },
-      "keyResults": [
-        "Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed.",
-        "HIT was confirmed in 7.8% of cases.",
-        "The median age was 66 years, and 62.6% were male.",
-        "Sepsis was present in 327 patients (69.1%), and 96 patients (20.3%) had undergone major surgery."
-      ],
-      "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice."
-      ],
-      "practiceImpact": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill....",
-          "The most clinically relevant signal was Among 519 ICU patients with suspected HIT, data from 473 patients (91.1%) were analyzed..",
-          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time..",
-          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
-        ],
-        "vocabulary": [
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
-          },
-          {
-            "term": "patient-centered outcome",
-            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205579/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43205579"
-    },
-    {
-      "title": "Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms.",
-      "source": "Resuscitation",
-      "date": "Dec 17 2026",
-      "type": "Recent research article",
-      "summary": "Models, overall and by age-group, were tested on a random 80:20 split and leave-one-site-out, with patient-clustered 95% CIs. Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients. Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP. On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52). During cardiopulmonary resuscitation (CPR), diastolic blood pressure (DBP) is a key physiologic metric associated with outcomes but requires invasive arterial monitoring.",
-      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
-      "pico": {
-        "population": "Children in the ICU-RESUS trial with both invasive BP and pulse oximetry monitoring were studied during the first 10 minutes of CPR of their first event",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients. Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP. On the random split, 95% CI AUROC was 0.62..."
-      },
-      "keyResults": [
-        "Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR minutes from 260 patients.",
-        "Of these, 955.3 (66.5%) yielded 11,463 evaluable epochs from 242 patients (median age 0.38 [0.05, 2.49] years; 52% male); 41% had low DBP.",
-        "On the random split, 95% CI AUROC was 0.62 (0.57 - 0.66), with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44 - 0.52).",
-        "Age-specific models achieved 0.68 - 0.77 on the random split but 0.40 - 0.52 across sites."
-      ],
-      "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice."
-      ],
-      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary....",
-          "The most clinically relevant signal was Of 271 events from 264 patients, 7 later events and 4 events from 4 patients without usable ABP or PPG recordings were excluded, leaving 1437.5 CPR....",
-          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
-          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
-        ],
-        "vocabulary": [
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
-          },
-          {
-            "term": "patient-centered outcome",
-            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205813/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43205813"
+      "pmid": "43211614"
     }
   ]
 }
