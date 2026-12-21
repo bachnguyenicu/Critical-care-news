@@ -1,56 +1,56 @@
 {
   "schemaVersion": 2,
-  "date": "December 20, 2026",
+  "date": "December 21, 2026",
   "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
   "script": [
     {
       "heading": "Intro",
       "sentences": [
-        "Welcome to Critical Care Daily for December 20, 2026.",
+        "Welcome to Critical Care Daily for December 21, 2026.",
         "Today we will review 3 recent ICU-relevant publications.",
         "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
         "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
       ]
     },
     {
-      "heading": "Story 1 - Mechanical ventilation with positive pressures contributes to ",
+      "heading": "Story 1 - Intravenous sodium bicarbonate in critically ill adults with m",
       "sentences": [
-        "Story 1 is about Mechanical ventilation with positive pressures contributes to pulmonary thrombosis in COVID-19 patients with hypoxemic respiratory failure: A modified treatment policy study..",
-        "This is a recent research article from Journal of critical care.",
-        "The clinical question is best framed as follows: in ICUs including adult critically ill patients with COVID-19 on mechanical ventilation, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation.",
-        "In patients with high PEEP (>12 cmH2O) and high Pmax (>25 H2O), a modified treatment policy of reducing PEEP and Pmax with two cm H2O resulted in a reduction in the incidence of PT by 1.8% (95% CI: 0.3%-3.4%).",
-        "No effect on mortality was found (0.3% increase, 95% CI: -4.7%-5.4%), suggesting that the effect on PT is not explained by residual confounding.",
+        "Story 1 is about Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis..",
+        "This is a systematic review / meta-analysis from Journal of critical care.",
+        "The clinical question is best framed as follows: in critically ill adults with metabolic acidosis were included, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
+        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
+        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 2 - Early tricuspid regurgitation gradient and subsequent kidney i",
+      "heading": "Story 2 - Resuscitation strategies incorporating peripheral perfusion ta",
       "sentences": [
-        "Story 2 is about Early tricuspid regurgitation gradient and subsequent kidney injury and mortality in critically ill patients: A retrospective cohort study..",
-        "This is a cohort study from Journal of critical care.",
-        "The clinical question is best framed as follows: in ICU stays with echocardiography within 24 h of admission, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%).",
-        "In core-adjusted models, hazard ratios (HRs) per 10 mmHg higher TR gradient were 1.07 (95% CI, 1.03-1.11) for incident creatinine-defined AKI and 1.10 (1.05-1.16) for KDIGO stage ≥2 AKI.",
-        "After adjustment for reference kidney function and other clinical covariates, overall renal HRs were close to 1, while the mortality HR was 1.155 (95% CI, 1.122-1.189) per 10 mmHg.",
+        "Story 2 is about Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials..",
+        "This is a systematic review / meta-analysis from Journal of critical care.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes compared with usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa?",
+        "Five RCTs involving 2180 patients with septic shock were included.",
+        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
+        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 3 - Long-term healthcare burden of neurological and psychiatric di",
+      "heading": "Story 3 - National Early Warning Score 2-Guided Sepsis Hour-1 Bundle Car",
       "sentences": [
-        "Story 3 is about Long-term healthcare burden of neurological and psychiatric diagnoses in extracorporeal life support survivors: A nationwide population-based cohort study..",
-        "This is a cohort study from Journal of critical care.",
+        "Story 3 is about National Early Warning Score 2-Guided Sepsis Hour-1 Bundle Care for Adults With Suspected Sepsis in the Emergency Department: A Hybrid Type 1 Effectiveness-Implementation Stepped-Wedge Randomized Controlled Trial Pilot Study (NEWS-1 TRIPS)..",
+        "This is a randomized / clinical trial from Critical care medicine.",
         "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women).",
-        "Among survivors, 2696 (33.3%) had at least one neurological or psychiatric diagnosis newly recorded after ECLS: 15.6% neurological, 23.8% psychiatric, and 6.2% overlapping.",
-        "Within 6 months after ECLS, 59.4% of neurological and 35.3% of psychiatric first-diagnosis records were identified.",
+        "All progression criteria were met, except for suboptimal overall bundle compliance (56.1%).",
+        "Exploratory intention-to-treat analysis (standard care group, n = 102; NEWS-1 group, n = 98) showed no significant between-group difference in 30-day all-cause mortality (standard care group, 3.9%; NEWS-1 group, 9.2%; absolute risk difference, 5.3%; 95% CI -1.6% to 12.1%); in-hospital, 90-day all-cause, or sepsis-related mortality; need for mechanical ventilation, renal replacement therapy, intensive care, or surgery; or ventilator-free days and adverse events.",
+        "The primary outcome was the feasibility of a full-scale hybrid trial, evaluated based on 14 progression criteria.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+        "The bedside implication is this: This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
@@ -65,37 +65,41 @@
   ],
   "articles": [
     {
-      "title": "Mechanical ventilation with positive pressures contributes to pulmonary thrombosis in COVID-19 patients with hypoxemic respiratory failure: A modified treatment policy study.",
+      "title": "Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis.",
       "source": "Journal of critical care",
-      "date": "Dec 18 2026",
-      "type": "Recent research article",
-      "summary": "The longitudinal relationships between PEEP and maximal inspiratory pressure (Pmax) and the occurrence of PT were assessed during the first 7 days after intubation. Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation. In patients with high PEEP (>12 cmH2O) and high Pmax (>25 H2O), a modified treatment policy of reducing PEEP and Pmax with two cm H2O resulted in a reduction in the incidence of PT by 1.8% (95% CI: 0.3%-3.4%). No effect on mortality was found (0.3% increase, 95% CI: -4.7%-5.4%), suggesting that the effect on PT is not explained by residual confounding. In hypoxemic patients on invasive mechanical ventilation, pulmonary thrombosis (PT) is a frequent complication, and its incidence rises during ICU stay.",
-      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "date": "Dec 11 2026",
+      "type": "Systematic review / meta-analysis",
+      "summary": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence. Metabolic acidosis is common among critically ill patients and is associated with increased morbidity and mortality. In current clinical practice sodium bicarbonate is frequently used to correct acidemia; however, its impact on clinically relevant outcomes remains uncertain.",
+      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
       "pico": {
-        "population": "ICUs including adult critically ill patients with COVID-19 on mechanical ventilation",
+        "population": "critically ill adults with metabolic acidosis were included",
         "intervention": "Exposure or intervention stated in the title/objective.",
         "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation. Median PEEP and Pmax were similar between groups at start of mechanical ventilation, but were consistently higher over time in patients acquiring PT compared to patients without PT. In patients with high PEEP (>12 cmH2O) and high Pmax (>25 H2O), a..."
+        "outcomes": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement..."
       },
       "keyResults": [
-        "Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation.",
-        "In patients with high PEEP (>12 cmH2O) and high Pmax (>25 H2O), a modified treatment policy of reducing PEEP and Pmax with two cm H2O resulted in a reduction in the incidence of PT by 1.8% (95% CI: 0.3%-3.4%).",
-        "No effect on mortality was found (0.3% increase, 95% CI: -4.7%-5.4%), suggesting that the effect on PT is not explained by residual confounding.",
-        "Median PEEP and Pmax were similar between groups at start of mechanical ventilation, but were consistently higher over time in patients acquiring PT compared to patients without PT."
+        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
+        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
+        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence."
       ],
       "criticalAppraisal": [
-        "Early evidence: useful for awareness, not enough alone to change practice."
+        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
+        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
       ],
-      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Mechanical ventilation with positive pressures contributes to pulmonary thrombosis in....",
-          "The most clinically relevant signal was Of 1985 included patients, 223 (11.2%) developed PT, at a median of 5 days (IQR 1-11) after intubation..",
+          "This study examined whether Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis.",
+          "The most clinically relevant signal was Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included..",
           "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
-          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
+          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
         ],
         "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
           {
             "term": "applicability",
             "meaning": "whether the result fits your ICU patients and resources"
@@ -115,41 +119,41 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43211613/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171938/",
       "urlLabel": "View on PubMed",
-      "pmid": "43211613"
+      "pmid": "43171938"
     },
     {
-      "title": "Early tricuspid regurgitation gradient and subsequent kidney injury and mortality in critically ill patients: A retrospective cohort study.",
+      "title": "Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials.",
       "source": "Journal of critical care",
-      "date": "Dec 18 2026",
-      "type": "Cohort study",
-      "summary": "TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%). In core-adjusted models, hazard ratios (HRs) per 10 mmHg higher TR gradient were 1.07 (95% CI, 1.03-1.11) for incident creatinine-defined AKI and 1.10 (1.05-1.16) for KDIGO stage ≥2 AKI. After adjustment for reference kidney function and other clinical covariates, overall renal HRs were close to 1, while the mortality HR was 1.155 (95% CI, 1.122-1.189) per 10 mmHg. Acute kidney injury (AKI) is common in critically ill patients, but whether early tricuspid regurgitation (TR) gradient is associated with subsequent renal deterioration remains unclear. This retrospective cohort study linked MIMIC-IV v3.1 and MIMIC-IV-ECHO and included ICU stays with echocardiography within 24 h of admission.",
-      "analysis": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+      "date": "Feb 2027",
+      "type": "Systematic review / meta-analysis",
+      "summary": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE). No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days. A mortality reduction was not demonstrated, although clinically important benefit or harm cannot be excluded.",
+      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
       "pico": {
-        "population": "ICU stays with echocardiography within 24 h of admission",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%). In core-adjusted models, hazard ratios (HRs) per 10 mmHg higher TR gradient were 1.07 (95% CI, 1.03-1.11) for incident creatinine-defined AKI and 1.10 (1.05-1.16) for KDIGO stage ≥2 AKI. Corresponding HRs were 1.10 (1.04-1.16) for creatinine-defined stage 3 AKI and 1.08 (1.02-1.15)..."
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes",
+        "comparator": "usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa",
+        "outcomes": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were..."
       },
       "keyResults": [
-        "TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%).",
-        "In core-adjusted models, hazard ratios (HRs) per 10 mmHg higher TR gradient were 1.07 (95% CI, 1.03-1.11) for incident creatinine-defined AKI and 1.10 (1.05-1.16) for KDIGO stage ≥2 AKI.",
-        "After adjustment for reference kidney function and other clinical covariates, overall renal HRs were close to 1, while the mortality HR was 1.155 (95% CI, 1.122-1.189) per 10 mmHg.",
-        "Corresponding HRs were 1.10 (1.04-1.16) for creatinine-defined stage 3 AKI and 1.08 (1.02-1.15) for post-echocardiographic renal replacement therapy."
+        "Five RCTs involving 2180 patients with septic shock were included.",
+        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
+        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
+        "No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days."
       ],
       "criticalAppraisal": [
-        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
-        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
+        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
+        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
       ],
-      "practiceImpact": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Early tricuspid regurgitation gradient and subsequent kidney injury and mortality in....",
-          "The most clinically relevant signal was TR gradient was available in 11,491 of 16,455 eligible ICU stays (69.8%)..",
+          "This study examined whether Resuscitation strategies incorporating peripheral perfusion targets in septic shock.",
+          "The most clinically relevant signal was Five RCTs involving 2180 patients with septic shock were included..",
           "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside..",
-          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
+          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
+          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
         ],
         "vocabulary": [
           {
@@ -165,60 +169,60 @@
             "meaning": "an outcome patients would directly value, such as survival or functional recovery"
           }
         ],
-        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+        "speakingPrompt": "In one sentence, explain whether uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes should change ICU practice today."
       },
       "sourceSignals": [
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43211616/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025024/",
       "urlLabel": "View on PubMed",
-      "pmid": "43211616"
+      "pmid": "43025024"
     },
     {
-      "title": "Long-term healthcare burden of neurological and psychiatric diagnoses in extracorporeal life support survivors: A nationwide population-based cohort study.",
-      "source": "Journal of critical care",
-      "date": "Dec 18 2026",
-      "type": "Cohort study",
-      "summary": "Neuropsychiatric diagnoses were defined as at least one neurological or psychiatric diagnosis newly recorded on or after the index ECLS claim date. Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women). Among survivors, 2696 (33.3%) had at least one neurological or psychiatric diagnosis newly recorded after ECLS: 15.6% neurological, 23.8% psychiatric, and 6.2% overlapping. Within 6 months after ECLS, 59.4% of neurological and 35.3% of psychiatric first-diagnosis records were identified. Ischemic stroke was the most frequent neurological diagnosis (8.9% of survivors).",
-      "analysis": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+      "title": "National Early Warning Score 2-Guided Sepsis Hour-1 Bundle Care for Adults With Suspected Sepsis in the Emergency Department: A Hybrid Type 1 Effectiveness-Implementation Stepped-Wedge Randomized Controlled Trial Pilot Study (NEWS-1 TRIPS).",
+      "source": "Critical care medicine",
+      "date": "Nov 12 2026",
+      "type": "Randomized / clinical trial",
+      "summary": "Adult patients of 18 years or older with a clinical diagnosis of infection requiring hospitalization and a NEWS-2 greater than or equal to 5. Implementation of the Hour-1 Bundle when NEWS-2 was greater than or equal to 5. All progression criteria were met, except for suboptimal overall bundle compliance (56.1%). Exploratory intention-to-treat analysis (standard care group, n = 102; NEWS-1 group, n = 98) showed no significant between-group difference in 30-day all-cause mortality (standard care group, 3.9%; NEWS-1 group, 9.2%; absolute risk difference, 5.3%; 95% CI -1.6% to 12.1%); in-hospital, 90-day all-cause, or sepsis-related mortality; need for mechanical ventilation, renal replacement therapy, intensive care, or surgery; or ventilator-free days and adverse events. To increase the uptake of the Surviving Sepsis Campaign Hour-1 Bundle, we implemented a novel sepsis care model (National Early Warning Score [NEWS]-1 care), in which the Hour-1 Bundle is objectively triggered by a high NEWS-2 (≥ 5).",
+      "analysis": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
       "pico": {
         "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
         "intervention": "Exposure or intervention stated in the title/objective.",
         "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women). Among survivors, 2696 (33.3%) had at least one neurological or psychiatric diagnosis newly recorded after ECLS: 15.6% neurological, 23.8% psychiatric, and 6.2% overlapping. Within 6 months after ECLS, 59.4% of neurological and 35.3% of psychiatric first-diagnosis..."
+        "outcomes": "The primary outcome was the feasibility of a full-scale hybrid trial, evaluated based on 14 progression criteria. Preliminary clinical effectiveness and safety were assessed, alongside implementation barriers and facilitators. During the implementation phase, compliance with lactate, blood culture, and antibiotics increased significantly. All progression..."
       },
       "keyResults": [
-        "Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women).",
-        "Among survivors, 2696 (33.3%) had at least one neurological or psychiatric diagnosis newly recorded after ECLS: 15.6% neurological, 23.8% psychiatric, and 6.2% overlapping.",
-        "Within 6 months after ECLS, 59.4% of neurological and 35.3% of psychiatric first-diagnosis records were identified.",
-        "Ischemic stroke was the most frequent neurological diagnosis (8.9% of survivors)."
+        "All progression criteria were met, except for suboptimal overall bundle compliance (56.1%).",
+        "Exploratory intention-to-treat analysis (standard care group, n = 102; NEWS-1 group, n = 98) showed no significant between-group difference in 30-day all-cause mortality (standard care group, 3.9%; NEWS-1 group, 9.2%; absolute risk difference, 5.3%; 95% CI -1.6% to 12.1%); in-hospital, 90-day all-cause, or sepsis-related mortality; need for mechanical ventilation, renal replacement therapy, intensive care, or surgery; or ventilator-free days and adverse events.",
+        "The primary outcome was the feasibility of a full-scale hybrid trial, evaluated based on 14 progression criteria.",
+        "Preliminary clinical effectiveness and safety were assessed, alongside implementation barriers and facilitators."
       ],
       "criticalAppraisal": [
-        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
-        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
+        "Interventional evidence: check allocation, blinding, protocol adherence, and absolute effect size.",
+        "Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat."
       ],
-      "practiceImpact": "Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside.",
+      "practiceImpact": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Long-term healthcare burden of neurological and psychiatric diagnoses in extracorporeal life....",
-          "The most clinically relevant signal was Of 30,190 recipients, 8107 (26.9%) were alive at study end (mean age, 54 years; 32.5% women)..",
-          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
-          "For bedside practice, this matters because Use as background evidence; look for confounding and whether the exposure is modifiable at the bedside..",
-          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
+          "This study examined whether National Early Warning Score 2-Guided Sepsis Hour-1 Bundle Care for Adults With Suspected....",
+          "The most clinically relevant signal was All progression criteria were met, except for suboptimal overall bundle compliance (56.1%)..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship,....",
+          "I would interpret this cautiously because Check randomization, concealment, blinding, missing data, and whether analysis was intention-to-treat.."
         ],
         "vocabulary": [
           {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
           },
           {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
+            "term": "intention-to-treat",
+            "meaning": "analysis according to the original assigned groups"
           },
           {
-            "term": "patient-centered outcome",
-            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+            "term": "absolute risk",
+            "meaning": "the actual event rate difference patients may experience"
           }
         ],
         "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
@@ -227,9 +231,9 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43211614/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43018426/",
       "urlLabel": "View on PubMed",
-      "pmid": "43211614"
+      "pmid": "43018426"
     }
   ]
 }
