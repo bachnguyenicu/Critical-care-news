@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "date": "December 22, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 22, 2026.",
+        "Today we will review 3 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Resuscitation strategies incorporating peripheral perfusion ta",
+      "sentences": [
+        "Story 1 is about Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials..",
+        "This is a systematic review / meta-analysis from Journal of critical care.",
+        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes compared with usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa?",
+        "Five RCTs involving 2180 patients with septic shock were included.",
+        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
+        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Intravenous sodium bicarbonate in critically ill adults with m",
+      "sentences": [
+        "Story 2 is about Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis..",
+        "This is a systematic review / meta-analysis from Journal of critical care.",
+        "The clinical question is best framed as follows: in critically ill adults with metabolic acidosis were included, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
+        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
+        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 3 - Ringer's lactate versus saline in the fluids in septic shock (",
+      "sentences": [
+        "Story 3 is about Ringer's lactate versus saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial..",
+        "This is a recent research article from The Lancet. Respiratory medicine.",
+        "The clinical question is best framed as follows: in adults (aged ≥16 years) at 30 academic and community hospitals across Canada and Saudi Arabia who were critically ill with septic shock were randomly assigned (1:1) via a web-based rand, how should we interpret Ringer's lactate compared with saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial?",
+        "Between Oct 6, 2018, and Feb 1, 2026, we screened 2457 patients and randomly assigned 1113, with a further ten excluded after randomisation (557 patients in the Ringer's lactate group and 546 in the saline group).",
+        "491 (44·5%) were female and 612 (55·5%) were male, the mean baseline APACHE II score was 24·7 (SD 8·8), and patients received a mean of 5844 mL (SD 4761) of study fluid.",
+        "187 (33·6%) patients died in the Ringer's lactate group 180 (33·0%) died in the saline group (relative risk 1·02 [95% CI 0·86-1·21]; p=0·80).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: This is relevant to default ICU fluid choice; focus on absolute mortality difference, kidney outcomes, and whether the enrolled population matches your resuscitation patients.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials.",
+      "source": "Journal of critical care",
+      "date": "Feb 2027",
+      "type": "Systematic review / meta-analysis",
+      "summary": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE). No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days. A mortality reduction was not demonstrated, although clinically important benefit or harm cannot be excluded.",
+      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "pico": {
+        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
+        "intervention": "uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes",
+        "comparator": "usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa",
+        "outcomes": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were..."
+      },
+      "keyResults": [
+        "Five RCTs involving 2180 patients with septic shock were included.",
+        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
+        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
+        "No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days."
+      ],
+      "criticalAppraisal": [
+        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
+        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
+      ],
+      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Resuscitation strategies incorporating peripheral perfusion targets in septic shock.",
+          "The most clinically relevant signal was Five RCTs involving 2180 patients with septic shock were included..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
+          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed",
+        "Critical Care Reviews"
+      ],
+      "curationLinks": [
+        {
+          "title": "Randomised controlled trial Do vitamin C and hydrocortisone improve recovery from paediatric septic shock? JAMA Pediatr · Published 21 Dec 2026 ↗",
+          "url": "https://doi.org/10.1001/jamapediatrics.2026.5724"
+        }
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025024/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43025024"
+    },
+    {
+      "title": "Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis.",
+      "source": "Journal of critical care",
+      "date": "Dec 11 2026",
+      "type": "Systematic review / meta-analysis",
+      "summary": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence. Metabolic acidosis is common among critically ill patients and is associated with increased morbidity and mortality. In current clinical practice sodium bicarbonate is frequently used to correct acidemia; however, its impact on clinically relevant outcomes remains uncertain.",
+      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "pico": {
+        "population": "critically ill adults with metabolic acidosis were included",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement..."
+      },
+      "keyResults": [
+        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
+        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
+        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence."
+      ],
+      "criticalAppraisal": [
+        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
+        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
+      ],
+      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis.",
+          "The most clinically relevant signal was Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
+          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
+        ],
+        "vocabulary": [
+          {
+            "term": "primary outcome",
+            "meaning": "the main outcome the investigators planned to test"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171938/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43171938"
+    },
+    {
+      "title": "Ringer's lactate versus saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial.",
+      "source": "The Lancet. Respiratory medicine",
+      "date": "Nov 24 2026",
+      "type": "Recent research article",
+      "summary": "In this multicentre, blinded, parallel-group, randomised controlled trial, adults (aged ≥16 years) at 30 academic and community hospitals across Canada and Saudi Arabia who were critically ill with septic shock were randomly assigned (1:1) via a web-based randomisation system to receive Ringer's lactate or 0·9% saline for all bolus and maintenance fluid throughout their intensive care unit (ICU) stay up to day 30, stratified by hospital. We included patients who had a systolic blood pressure lower than 90 mm Hg or a mean arterial pressure of less than 65 mm Hg after 1 L bolus or a serum lactate greater than 4 mmol/L, had a clinically suspected infection, and were within 6 h of emergency department presentation or ICU consultation. We excluded patients who had new raised intracranial pressure, had acute burn injury on more than 10% of the body surface area, were already receiving chronic or acute dialysis at the time of screening, or were admitted to ICU directly from the operating room, post-anaesthetic care unit, or another hospital or health-care facility. Between Oct 6, 2018, and Feb 1, 2026, we screened 2457 patients and randomly assigned 1113, with a further ten excluded after randomisation (557 patients in the Ringer's lactate group and 546 in the saline group). 491 (44·5%) were female and 612 (55·5%) were male, the mean baseline APACHE II score was 24·7 (SD 8·8), and patients received a mean of 5844 mL (SD 4761) of study fluid.",
+      "analysis": "This is relevant to default ICU fluid choice; focus on absolute mortality difference, kidney outcomes, and whether the enrolled population matches your resuscitation patients.",
+      "pico": {
+        "population": "adults (aged ≥16 years) at 30 academic and community hospitals across Canada and Saudi Arabia who were critically ill with septic shock were randomly assigned (1:1) via a web-based rand",
+        "intervention": "Ringer's lactate",
+        "comparator": "saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial",
+        "outcomes": "Main outcomes are those reported in the abstract; prioritize patient-centered outcomes such as mortality, ventilation duration, ICU stay, and adverse events."
+      },
+      "keyResults": [
+        "Between Oct 6, 2018, and Feb 1, 2026, we screened 2457 patients and randomly assigned 1113, with a further ten excluded after randomisation (557 patients in the Ringer's lactate group and 546 in the saline group).",
+        "491 (44·5%) were female and 612 (55·5%) were male, the mean baseline APACHE II score was 24·7 (SD 8·8), and patients received a mean of 5844 mL (SD 4761) of study fluid.",
+        "187 (33·6%) patients died in the Ringer's lactate group 180 (33·0%) died in the saline group (relative risk 1·02 [95% CI 0·86-1·21]; p=0·80).",
+        "The mean baseline serum lactate was 4·8 mmol/L (SD 3·5) and the mean serum creatinine was 176·5 μmol/L (SD 126·4)."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "This is relevant to default ICU fluid choice; focus on absolute mortality difference, kidney outcomes, and whether the enrolled population matches your resuscitation patients.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Ringer's lactate versus saline in the fluids in septic shock (FISSH) trial.",
+          "The most clinically relevant signal was Between Oct 6, 2018, and Feb 1, 2026, we screened 2457 patients and randomly assigned 1113, with a further ten excluded after randomisation (557....",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because This is relevant to default ICU fluid choice; focus on absolute mortality difference, kidney outcomes, and whether the enrolled population matches....",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "intention-to-treat",
+            "meaning": "analysis according to the original assigned groups"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Ringer's lactate should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed",
+        "Critical Care Reviews"
+      ],
+      "curationLinks": [
+        {
+          "title": "Randomised controlled trial Do vitamin C and hydrocortisone improve recovery from paediatric septic shock? JAMA Pediatr · Published 21 Dec 2026 ↗",
+          "url": "https://doi.org/10.1001/jamapediatrics.2026.5724"
+        }
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078115/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43078115"
+    }
+  ]
+}
