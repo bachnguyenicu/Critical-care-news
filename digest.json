@@ -1,56 +1,42 @@
 {
   "schemaVersion": 2,
-  "date": "December 25, 2026",
+  "date": "December 26, 2026",
   "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
   "script": [
     {
       "heading": "Intro",
       "sentences": [
-        "Welcome to Critical Care Daily for December 25, 2026.",
-        "Today we will review 3 recent ICU-relevant publications.",
+        "Welcome to Critical Care Daily for December 26, 2026.",
+        "Today we will review 2 recent ICU-relevant publications.",
         "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
         "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
       ]
     },
     {
-      "heading": "Story 1 - Intravenous sodium bicarbonate in critically ill adults with m",
+      "heading": "Story 1 - Adjunctive Clindamycin With Ceftriaxone in Older Adults With C",
       "sentences": [
-        "Story 1 is about Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis..",
-        "This is a systematic review / meta-analysis from Journal of critical care.",
-        "The clinical question is best framed as follows: in critically ill adults with metabolic acidosis were included, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
-        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
-        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence.",
+        "Story 1 is about Adjunctive Clindamycin With Ceftriaxone in Older Adults With Community-Acquired Pneumonia and Sepsis: A Nationwide Cohort Study..",
+        "This is a cohort study from Chest.",
+        "The clinical question is best framed as follows: in adults aged ≥ 65 years with CAP and sepsis who received ceftriaxone or ceftriaxone plus clindamycin as initial empirical therapy, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Among 156,945 patients (151,796 ceftriaxone; 5,149 ceftriaxone plus clindamycin), the combination was associated with higher in-hospital mortality (weighted mortality, 22.5% vs 18.7%; odds ratio [OR], 1.26; 95% CI, 1.18-1.35; subdistribution hazard ratio, 1.24; 95% CI, 1.17-1.32), fewer 28-day antibiotic-free days, longer hospital stay, and higher medical costs.",
+        "The association was attenuated in aspiration pneumonia (OR, 1.08; 95% CI, 0.98-1.18) but more pronounced in non-aspiration pneumonia (OR, 1.60; 95% CI, 1.44-1.77; P for interaction < 0.001).",
+        "No significant interaction was observed for functional status (P = 0.072) or intensive care unit admission (P = 0.62).",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "The bedside implication is this: This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 2 - Resuscitation strategies incorporating peripheral perfusion ta",
+      "heading": "Story 2 - Multi-omics Analysis Reveals Pathogenic Mechanisms and Screens",
       "sentences": [
-        "Story 2 is about Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials..",
-        "This is a systematic review / meta-analysis from Journal of critical care.",
-        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes compared with usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa?",
-        "Five RCTs involving 2180 patients with septic shock were included.",
-        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
-        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
+        "Story 2 is about Multi-omics Analysis Reveals Pathogenic Mechanisms and Screens Diagnostic Biomarkers for Sepsis-Associated New-Onset Atrial Fibrillation: A Prospective Cohort Study..",
+        "This is a cohort study from Shock (Augusta, Ga.).",
+        "The clinical question is best framed as follows: in patients with NOAF (AF group, n=30), sepsis patients without NOAF (N-AF group, n=30), and healthy controls (HC group, n=20), how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "This panel showed excellent discriminative performance, with an area under the curve of 0.947, a sensitivity of 86.7%, and a specificity of 90.0%.",
+        "In baseline molecules, protein-metabolite pairs with |r| ≥ 0.65 were mainly enriched in lysine degradation, sphingolipid metabolism, actin cytoskeleton organization, and focal adhesion pathways.",
+        "In specific molecules, a panel comprising one metabolite (N-acetyl-L-methionine) and two proteins (MYL6 and STAG1) was established.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
-        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
-      ]
-    },
-    {
-      "heading": "Story 3 - High-Flow Nasal Cannula Versus Conventional Oxygen Therapy in ",
-      "sentences": [
-        "Story 3 is about High-Flow Nasal Cannula Versus Conventional Oxygen Therapy in Adults With De Novo Acute Hypoxemic Respiratory Failure: A Systematic Review and Meta-Analysis With Trial Sequential Analysis..",
-        "This is a systematic review / meta-analysis from Critical care medicine.",
-        "The clinical question is best framed as follows: in adults with de novo acute hypoxemic respiratory failure (AHRF) using a meta-analysis with trial sequential analysis (TSA), how should we interpret High-Flow Nasal Cannula compared with Conventional Oxygen Therapy in Adults With De Novo Acute Hypoxemic Respiratory Failure: A Systematic Review and Meta-Analysis With Trial Sequential Analysis?",
-        "A total of 13 RCTs involving 4294 patients were included in the analysis.",
-        "Compared with COT, HFNC was associated with a lower risk of intubation (Risk ratio [RR], 0.88; 95% CI, 0.78-0.99; low certainty), but not mortality (RR, 0.96; 95% CI, 0.83-1.10; moderate certainty).",
-        "Although HFNC was associated with a statistically significant reduction in hospital length of stay (mean difference, -0.84 d; 95% CI, -1.26 to -0.43; low certainty), the clinical importance of this reduction remains uncertain.",
-        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "The bedside implication is this: This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
@@ -65,35 +51,36 @@
   ],
   "articles": [
     {
-      "title": "Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis.",
-      "source": "Journal of critical care",
-      "date": "Dec 11 2026",
-      "type": "Systematic review / meta-analysis",
-      "summary": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence. Metabolic acidosis is common among critically ill patients and is associated with increased morbidity and mortality. In current clinical practice sodium bicarbonate is frequently used to correct acidemia; however, its impact on clinically relevant outcomes remains uncertain.",
-      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "title": "Adjunctive Clindamycin With Ceftriaxone in Older Adults With Community-Acquired Pneumonia and Sepsis: A Nationwide Cohort Study.",
+      "source": "Chest",
+      "date": "Dec 24 2026",
+      "type": "Cohort study",
+      "summary": "Using the Japanese administrative database (2010-2020), we identified adults aged ≥ 65 years with CAP and sepsis who received ceftriaxone or ceftriaxone plus clindamycin as initial empirical therapy. Among 156,945 patients (151,796 ceftriaxone; 5,149 ceftriaxone plus clindamycin), the combination was associated with higher in-hospital mortality (weighted mortality, 22.5% vs 18.7%; odds ratio [OR], 1.26; 95% CI, 1.18-1.35; subdistribution hazard ratio, 1.24; 95% CI, 1.17-1.32), fewer 28-day antibiotic-free days, longer hospital stay, and higher medical costs. The association was attenuated in aspiration pneumonia (OR, 1.08; 95% CI, 0.98-1.18) but more pronounced in non-aspiration pneumonia (OR, 1.60; 95% CI, 1.44-1.77; P for interaction < 0.001). No significant interaction was observed for functional status (P = 0.072) or intensive care unit admission (P = 0.62). Clindamycin is occasionally added to ceftriaxone for community-acquired pneumonia (CAP) and sepsis in older adults to provide anaerobic coverage, which is not routinely recommended in guidelines.",
+      "analysis": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
       "pico": {
-        "population": "critically ill adults with metabolic acidosis were included",
+        "population": "adults aged ≥ 65 years with CAP and sepsis who received ceftriaxone or ceftriaxone plus clindamycin as initial empirical therapy",
         "intervention": "Exposure or intervention stated in the title/objective.",
         "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement..."
+        "outcomes": "Among 156,945 patients (151,796 ceftriaxone; 5,149 ceftriaxone plus clindamycin), the combination was associated with higher in-hospital mortality (weighted mortality, 22.5% vs 18.7%; odds ratio [OR], 1.26; 95% CI, 1.18-1.35; subdistribution hazard ratio, 1.24; 95% CI, 1.17-1.32), fewer 28-day antibiotic-free days, longer hospital stay, and higher medical..."
       },
       "keyResults": [
-        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
-        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
-        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence."
+        "Among 156,945 patients (151,796 ceftriaxone; 5,149 ceftriaxone plus clindamycin), the combination was associated with higher in-hospital mortality (weighted mortality, 22.5% vs 18.7%; odds ratio [OR], 1.26; 95% CI, 1.18-1.35; subdistribution hazard ratio, 1.24; 95% CI, 1.17-1.32), fewer 28-day antibiotic-free days, longer hospital stay, and higher medical costs.",
+        "The association was attenuated in aspiration pneumonia (OR, 1.08; 95% CI, 0.98-1.18) but more pronounced in non-aspiration pneumonia (OR, 1.60; 95% CI, 1.44-1.77; P for interaction < 0.001).",
+        "No significant interaction was observed for functional status (P = 0.072) or intensive care unit admission (P = 0.62).",
+        "Hospital-onset CDI was not significantly different between groups."
       ],
       "criticalAppraisal": [
-        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
-        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
+        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
+        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
       ],
-      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "practiceImpact": "This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship, and source control.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis.",
-          "The most clinically relevant signal was Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included..",
+          "This study examined whether Adjunctive Clindamycin With Ceftriaxone in Older Adults With Community-Acquired Pneumonia....",
+          "The most clinically relevant signal was Among 156,945 patients (151,796 ceftriaxone; 5,149 ceftriaxone plus clindamycin), the combination was associated with higher in-hospital mortality....",
           "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
-          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
+          "For bedside practice, this matters because This may refine antibiotic selection in selected infected patients, but it should be integrated with local microbiology, renal risk, stewardship,....",
+          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
         ],
         "vocabulary": [
           {
@@ -119,41 +106,40 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171938/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240825/",
       "urlLabel": "View on PubMed",
-      "pmid": "43171938"
+      "pmid": "43240825"
     },
     {
-      "title": "Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials.",
-      "source": "Journal of critical care",
-      "date": "Feb 2027",
-      "type": "Systematic review / meta-analysis",
-      "summary": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE). No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days. A mortality reduction was not demonstrated, although clinically important benefit or harm cannot be excluded.",
-      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "title": "Multi-omics Analysis Reveals Pathogenic Mechanisms and Screens Diagnostic Biomarkers for Sepsis-Associated New-Onset Atrial Fibrillation: A Prospective Cohort Study.",
+      "source": "Shock (Augusta, Ga.)",
+      "date": "Dec 21 2026",
+      "type": "Cohort study",
+      "summary": "This panel showed excellent discriminative performance, with an area under the curve of 0.947, a sensitivity of 86.7%, and a specificity of 90.0%. New-onset atrial fibrillation (NOAF) is a common life-threatening complication in sepsis. However, its underlying pathogenesis remains poorly understood, and reliable diagnostic biomarkers for early detection are lacking. To investigate the pathogenesis of sepsis-associated NOAF and identify specific diagnostic biomarkers via integrative untargeted plasma metabolomics and proteomics. This prospective cohort study enrolled sepsis patients with NOAF (AF group, n=30), sepsis patients without NOAF (N-AF group, n=30), and healthy controls (HC group, n=20).",
+      "analysis": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
       "pico": {
-        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
-        "intervention": "uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes",
-        "comparator": "usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa",
-        "outcomes": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were..."
+        "population": "patients with NOAF (AF group, n=30), sepsis patients without NOAF (N-AF group, n=30), and healthy controls (HC group, n=20)",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "In baseline molecules, protein-metabolite pairs with |r| ≥ 0.65 were mainly enriched in lysine degradation, sphingolipid metabolism, actin cytoskeleton organization, and focal adhesion pathways. In specific molecules, a panel comprising one metabolite (N-acetyl-L-methionine) and two proteins (MYL6 and STAG1) was established. This panel showed excellent..."
       },
       "keyResults": [
-        "Five RCTs involving 2180 patients with septic shock were included.",
-        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
-        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
-        "No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days."
+        "This panel showed excellent discriminative performance, with an area under the curve of 0.947, a sensitivity of 86.7%, and a specificity of 90.0%.",
+        "In baseline molecules, protein-metabolite pairs with |r| ≥ 0.65 were mainly enriched in lysine degradation, sphingolipid metabolism, actin cytoskeleton organization, and focal adhesion pathways.",
+        "In specific molecules, a panel comprising one metabolite (N-acetyl-L-methionine) and two proteins (MYL6 and STAG1) was established."
       ],
       "criticalAppraisal": [
-        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
-        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
+        "Observational evidence: useful for association and prognosis, but residual confounding is likely.",
+        "Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data."
       ],
-      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "practiceImpact": "This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Resuscitation strategies incorporating peripheral perfusion targets in septic shock.",
-          "The most clinically relevant signal was Five RCTs involving 2180 patients with septic shock were included..",
-          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
-          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
+          "This study examined whether Multi-omics Analysis Reveals Pathogenic Mechanisms and Screens Diagnostic Biomarkers for....",
+          "The most clinically relevant signal was This panel showed excellent discriminative performance, with an area under the curve of 0.947, a sensitivity of 86.7%, and a specificity of 90.0%..",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because This is not yet bedside-changing; treat it as biomarker evidence that needs validation against current sepsis workflows and turnaround time..",
+          "I would interpret this cautiously because Check confounding by indication, adjustment variables, immortal-time bias, and missing outcome data.."
         ],
         "vocabulary": [
           {
@@ -169,71 +155,15 @@
             "meaning": "an outcome patients would directly value, such as survival or functional recovery"
           }
         ],
-        "speakingPrompt": "In one sentence, explain whether uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes should change ICU practice today."
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
       },
       "sourceSignals": [
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025024/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43221853/",
       "urlLabel": "View on PubMed",
-      "pmid": "43025024"
-    },
-    {
-      "title": "High-Flow Nasal Cannula Versus Conventional Oxygen Therapy in Adults With De Novo Acute Hypoxemic Respiratory Failure: A Systematic Review and Meta-Analysis With Trial Sequential Analysis.",
-      "source": "Critical care medicine",
-      "date": "Nov 18 2026",
-      "type": "Systematic review / meta-analysis",
-      "summary": "A total of 13 RCTs involving 4294 patients were included in the analysis. Compared with COT, HFNC was associated with a lower risk of intubation (Risk ratio [RR], 0.88; 95% CI, 0.78-0.99; low certainty), but not mortality (RR, 0.96; 95% CI, 0.83-1.10; moderate certainty). Although HFNC was associated with a statistically significant reduction in hospital length of stay (mean difference, -0.84 d; 95% CI, -1.26 to -0.43; low certainty), the clinical importance of this reduction remains uncertain. No significant differences were observed in escalation of therapy (RR, 0.87; 95% CI, 0.75-1.01; very low certainty), ICU admission (RR, 0.84; 95% CI, 0.50-1.39; very low certainty), or ICU length of stay (mean difference, -0.10 d; 95% CI, -0.82 to 0.61; very low certainty). To evaluate the efficacy of high-flow nasal cannula (HFNC) compared with conventional oxygen therapy (COT) in adults with de novo acute hypoxemic respiratory failure (AHRF) using a meta-analysis with trial sequential analysis (TSA).",
-      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
-      "pico": {
-        "population": "adults with de novo acute hypoxemic respiratory failure (AHRF) using a meta-analysis with trial sequential analysis (TSA)",
-        "intervention": "High-Flow Nasal Cannula",
-        "comparator": "Conventional Oxygen Therapy in Adults With De Novo Acute Hypoxemic Respiratory Failure: A Systematic Review and Meta-Analysis With Trial Sequential Analysis",
-        "outcomes": "Main outcomes are those reported in the abstract; prioritize patient-centered outcomes such as mortality, ventilation duration, ICU stay, and adverse events."
-      },
-      "keyResults": [
-        "A total of 13 RCTs involving 4294 patients were included in the analysis.",
-        "Compared with COT, HFNC was associated with a lower risk of intubation (Risk ratio [RR], 0.88; 95% CI, 0.78-0.99; low certainty), but not mortality (RR, 0.96; 95% CI, 0.83-1.10; moderate certainty).",
-        "Although HFNC was associated with a statistically significant reduction in hospital length of stay (mean difference, -0.84 d; 95% CI, -1.26 to -0.43; low certainty), the clinical importance of this reduction remains uncertain.",
-        "No significant differences were observed in escalation of therapy (RR, 0.87; 95% CI, 0.75-1.01; very low certainty), ICU admission (RR, 0.84; 95% CI, 0.50-1.39; very low certainty), or ICU length of stay (mean difference, -0.10 d; 95% CI, -0.82 to 0.61; very low certainty)."
-      ],
-      "criticalAppraisal": [
-        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
-        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
-      ],
-      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether High-Flow Nasal Cannula Versus Conventional Oxygen Therapy in Adults With De Novo Acute....",
-          "The most clinically relevant signal was A total of 13 RCTs involving 4294 patients were included in the analysis..",
-          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
-          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
-        ],
-        "vocabulary": [
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
-          },
-          {
-            "term": "patient-centered outcome",
-            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether High-Flow Nasal Cannula should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43049460/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43049460"
+      "pmid": "43221853"
     }
   ]
 }
