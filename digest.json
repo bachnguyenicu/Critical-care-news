@@ -1,56 +1,42 @@
 {
   "schemaVersion": 2,
-  "date": "December 30, 2026",
+  "date": "December 31, 2026",
   "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
   "script": [
     {
       "heading": "Intro",
       "sentences": [
-        "Welcome to Critical Care Daily for December 30, 2026.",
-        "Today we will review 3 recent ICU-relevant publications.",
+        "Welcome to Critical Care Daily for December 31, 2026.",
+        "Today we will review 2 recent ICU-relevant publications.",
         "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
         "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
       ]
     },
     {
-      "heading": "Story 1 - High dose protein supplementation is associated with increased",
+      "heading": "Story 1 - SOFA-2 reclassification in ICU patients with acute kidney inju",
       "sentences": [
-        "Story 1 is about High dose protein supplementation is associated with increased mortality in critically ill patients: A meta-analysis of randomized trials..",
-        "This is a systematic review / meta-analysis from Journal of critical care.",
-        "The clinical question is best framed as follows: in adult critically ill patients (P) randomized to receive either a high dose protein supplementation (I) or usual care (C), how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "A total of 4 RCTs, totaling 6133 patients (3040 in the high dose protein group vs.",
-        "Mortality was significantly increased in the high dose protein supplementation group (895/3040 [29.4%] vs.",
-        "851/3093 [27.5%], risk ratio [RR], 1.07; 95% confidence interval [CI], 1.04-1.10, I2 = 0%, p = 0.007).",
+        "Story 1 is about SOFA-2 reclassification in ICU patients with acute kidney injury: clinical validity and prognostic impact..",
+        "This is a recent research article from Journal of critical care.",
+        "The clinical question is best framed as follows: in adults with AKI identified within 48 h of ICU admission in MIMIC-IV and eICU, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively.",
+        "ICU-mortality ΔAUCs were 0.0170 (95% confidence interval [CI], 0.0102-0.0238) and 0.0151 (0.0105-0.0197); severity-category NRI was 0.0384 in MIMIC-IV and 0.0577 in eICU for the reverse comparison (SOFA-1 relative to SOFA-2).",
+        "Upgrading versus unchanged grade was associated with higher adjusted ICU-mortality odds (odds ratios, 1.94 [95% CI, 1.74-2.17] and 1.42 [1.27-1.58], respectively).",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
     {
-      "heading": "Story 2 - Intravenous sodium bicarbonate in critically ill adults with m",
+      "heading": "Story 2 - Comparison of combined hemodynamic-neurological and convention",
       "sentences": [
-        "Story 2 is about Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis..",
-        "This is a systematic review / meta-analysis from Journal of critical care.",
-        "The clinical question is best framed as follows: in critically ill adults with metabolic acidosis were included, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
-        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
-        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
-        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence.",
+        "Story 2 is about Comparison of combined hemodynamic-neurological and conventional shock indices for predicting adverse outcomes in trauma and non-trauma emergency department encounters..",
+        "This is a recent research article from Shock (Augusta, Ga.).",
+        "The clinical question is best framed as follows: in intensive care unit admission, hospitalization >30 days, 3-day mortality, 7-day mortality, and in-hospital mortality, how should we interpret ergency department encounters at Taipei Tzu Chi Hospital from January 2020 through December 2025, inclusive. rSI-sMS was compared with the shock index (SI), modified shock index (mSI), age-adjusted shock index (aSI), and reverse shock index multiplied by?",
+        "Among 292,894 encounters, 79.5% were non-trauma-related.",
+        "The AUROCs of rSI-sMS for the five outcomes were 0.616, 0.658, 0.836, 0.819, and 0.777, respectively. rSI-sMS significantly outperformed SI and mSI for all outcomes (all P<0.001) and performed broadly comparably to rSI-GCS. aSI showed the highest overall discrimination, with AUROCs of 0.700, 0.692, 0.848, 0.839, and 0.836, respectively.",
+        "However, rSI-sMS achieved the highest discrimination for 3-day mortality in encounters involving patients aged <65 years and for 3- and 7-day mortality in trauma encounters.",
         "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
-        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
-      ]
-    },
-    {
-      "heading": "Story 3 - Resuscitation strategies incorporating peripheral perfusion ta",
-      "sentences": [
-        "Story 3 is about Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials..",
-        "This is a systematic review / meta-analysis from Journal of critical care.",
-        "The clinical question is best framed as follows: in Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text., how should we interpret uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes compared with usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa?",
-        "Five RCTs involving 2180 patients with septic shock were included.",
-        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
-        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
-        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
-        "The bedside implication is this: Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
         "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
       ]
     },
@@ -65,43 +51,37 @@
   ],
   "articles": [
     {
-      "title": "High dose protein supplementation is associated with increased mortality in critically ill patients: A meta-analysis of randomized trials.",
+      "title": "SOFA-2 reclassification in ICU patients with acute kidney injury: clinical validity and prognostic impact.",
       "source": "Journal of critical care",
-      "date": "Dec 25 2026",
-      "type": "Systematic review / meta-analysis",
-      "summary": "We searched MEDLINE, Embase, Cochrane Library Databases for studies involving at least 500 adult critically ill patients (P) randomized to receive either a high dose protein supplementation (I) or usual care (C). A total of 4 RCTs, totaling 6133 patients (3040 in the high dose protein group vs. Mortality was significantly increased in the high dose protein supplementation group (895/3040 [29.4%] vs. 851/3093 [27.5%], risk ratio [RR], 1.07; 95% confidence interval [CI], 1.04-1.10, I2 = 0%, p = 0.007). Magnitude and direction were confirmed in a sensitivity analysis which excluded the only single center RCT (859/2796 [30.7%] vs.",
-      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "date": "Dec 26 2026",
+      "type": "Recent research article",
+      "summary": "Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively. ICU-mortality ΔAUCs were 0.0170 (95% confidence interval [CI], 0.0102-0.0238) and 0.0151 (0.0105-0.0197); severity-category NRI was 0.0384 in MIMIC-IV and 0.0577 in eICU for the reverse comparison (SOFA-1 relative to SOFA-2). Upgrading versus unchanged grade was associated with higher adjusted ICU-mortality odds (odds ratios, 1.94 [95% CI, 1.74-2.17] and 1.42 [1.27-1.58], respectively). To compare SOFA-2 and SOFA-1 for severity reclassification, mortality discrimination and mortality associations after reclassification in intensive care unit (ICU) patients with acute kidney injury (AKI). We retrospectively analyzed adults with AKI identified within 48 h of ICU admission in MIMIC-IV and eICU.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
       "pico": {
-        "population": "adult critically ill patients (P) randomized to receive either a high dose protein supplementation (I) or usual care (C)",
+        "population": "adults with AKI identified within 48 h of ICU admission in MIMIC-IV and eICU",
         "intervention": "Exposure or intervention stated in the title/objective.",
         "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "A total of 4 RCTs, totaling 6133 patients (3040 in the high dose protein group vs. 3093 in the control group) were included. Mortality was significantly increased in the high dose protein supplementation group (895/3040 [29.4%] vs. 851/3093 [27.5%], risk ratio [RR], 1.07; 95% confidence interval [CI], 1.04-1.10, I2 = 0%, p = 0.007). Magnitude and..."
+        "outcomes": "Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively. ICU-mortality ΔAUCs were 0.0170 (95% confidence interval [CI], 0.0102-0.0238) and 0.0151 (0.0105-0.0197); severity-category NRI was 0.0384 in MIMIC-IV and 0.0577 in eICU for the reverse comparison (SOFA-1 relative to SOFA-2)...."
       },
       "keyResults": [
-        "A total of 4 RCTs, totaling 6133 patients (3040 in the high dose protein group vs.",
-        "Mortality was significantly increased in the high dose protein supplementation group (895/3040 [29.4%] vs.",
-        "851/3093 [27.5%], risk ratio [RR], 1.07; 95% confidence interval [CI], 1.04-1.10, I2 = 0%, p = 0.007).",
-        "Magnitude and direction were confirmed in a sensitivity analysis which excluded the only single center RCT (859/2796 [30.7%] vs."
+        "Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively.",
+        "ICU-mortality ΔAUCs were 0.0170 (95% confidence interval [CI], 0.0102-0.0238) and 0.0151 (0.0105-0.0197); severity-category NRI was 0.0384 in MIMIC-IV and 0.0577 in eICU for the reverse comparison (SOFA-1 relative to SOFA-2).",
+        "Upgrading versus unchanged grade was associated with higher adjusted ICU-mortality odds (odds ratios, 1.94 [95% CI, 1.74-2.17] and 1.42 [1.27-1.58], respectively).",
+        "Neurological and renal components had the largest absolute-change shares in MIMIC-IV and eICU, respectively."
       ],
       "criticalAppraisal": [
-        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
-        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.",
-        "Single-center data may not generalize well to different ICU resources or case-mix."
+        "Early evidence: useful for awareness, not enough alone to change practice."
       ],
-      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether High dose protein supplementation is associated with increased mortality in critically ill....",
-          "The most clinically relevant signal was A total of 4 RCTs, totaling 6133 patients (3040 in the high dose protein group vs..",
+          "This study examined whether SOFA-2 reclassification in ICU patients with acute kidney injury.",
+          "The most clinically relevant signal was Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively..",
           "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
-          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
         ],
         "vocabulary": [
-          {
-            "term": "primary outcome",
-            "meaning": "the main outcome the investigators planned to test"
-          },
           {
             "term": "confidence interval",
             "meaning": "a range showing statistical uncertainty around an estimate"
@@ -113,61 +93,6 @@
           {
             "term": "effect estimate",
             "meaning": "the numerical size and direction of the treatment or exposure effect"
-          }
-        ],
-        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
-      },
-      "sourceSignals": [
-        "PubMed"
-      ],
-      "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241751/",
-      "urlLabel": "View on PubMed",
-      "pmid": "43241751"
-    },
-    {
-      "title": "Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis.",
-      "source": "Journal of critical care",
-      "date": "Dec 11 2026",
-      "type": "Systematic review / meta-analysis",
-      "summary": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence. Metabolic acidosis is common among critically ill patients and is associated with increased morbidity and mortality. In current clinical practice sodium bicarbonate is frequently used to correct acidemia; however, its impact on clinically relevant outcomes remains uncertain.",
-      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
-      "pico": {
-        "population": "critically ill adults with metabolic acidosis were included",
-        "intervention": "Exposure or intervention stated in the title/objective.",
-        "comparator": "Comparator or control group stated in the methods/results, if present.",
-        "outcomes": "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included. In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low. Sodium bicarbonate was also associated with reduced kidney replacement..."
-      },
-      "keyResults": [
-        "Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included.",
-        "In the overall pooled analysis, sodium bicarbonate therapy was associated with reduced mortality (HR 0.89, 95% CI 0.80-0.98; I2 = 59.1%), although the certainty of evidence was very low.",
-        "Sodium bicarbonate was also associated with reduced kidney replacement therapy utilization (HR 0.67, 95% CI 0.59-0.76; I2 = 0%), with moderate certainty evidence."
-      ],
-      "criticalAppraisal": [
-        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
-        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
-      ],
-      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
-      "englishNotes": {
-        "phrases": [
-          "This study examined whether Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis.",
-          "The most clinically relevant signal was Fifteen studies (5 randomized and 10 nonrandomized), comprising 16,640 patients, were included..",
-          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
-          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
-        ],
-        "vocabulary": [
-          {
-            "term": "primary outcome",
-            "meaning": "the main outcome the investigators planned to test"
-          },
-          {
-            "term": "applicability",
-            "meaning": "whether the result fits your ICU patients and resources"
-          },
-          {
-            "term": "effect estimate",
-            "meaning": "the numerical size and direction of the treatment or exposure effect"
           },
           {
             "term": "patient-centered outcome",
@@ -180,41 +105,40 @@
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171938/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243024/",
       "urlLabel": "View on PubMed",
-      "pmid": "43171938"
+      "pmid": "43243024"
     },
     {
-      "title": "Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials.",
-      "source": "Journal of critical care",
-      "date": "Feb 2027",
-      "type": "Systematic review / meta-analysis",
-      "summary": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE). No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days. A mortality reduction was not demonstrated, although clinically important benefit or harm cannot be excluded.",
-      "analysis": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "title": "Comparison of combined hemodynamic-neurological and conventional shock indices for predicting adverse outcomes in trauma and non-trauma emergency department encounters.",
+      "source": "Shock (Augusta, Ga.)",
+      "date": "Dec 29 2026",
+      "type": "Recent research article",
+      "summary": "This single-center retrospective cohort study included emergency department encounters at Taipei Tzu Chi Hospital from January 2020 through December 2025, inclusive. rSI-sMS was compared with the shock index (SI), modified shock index (mSI), age-adjusted shock index (aSI), and reverse shock index multiplied by the Glasgow Coma Scale (rSI-GCS) for predicting intensive care unit admission, hospitalization >30 days, 3-day mortality, 7-day mortality, and in-hospital mortality. Among 292,894 encounters, 79.5% were non-trauma-related. The AUROCs of rSI-sMS for the five outcomes were 0.616, 0.658, 0.836, 0.819, and 0.777, respectively. rSI-sMS significantly outperformed SI and mSI for all outcomes (all P<0.001) and performed broadly comparably to rSI-GCS. aSI showed the highest overall discrimination, with AUROCs of 0.700, 0.692, 0.848, 0.839, and 0.836, respectively. The reverse shock index multiplied by the simplified motor score (rSI-sMS) integrates hemodynamic and neurological status using variables readily available during emergency department (ED) triage. We evaluated its prognostic performance in a large cohort of trauma and non-trauma ED encounters.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
       "pico": {
-        "population": "Critically ill or ICU-relevant patients described in the abstract; confirm eligibility criteria in the full text.",
-        "intervention": "uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes",
-        "comparator": "usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model wa",
-        "outcomes": "Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE). However, RSIPPT were..."
+        "population": "intensive care unit admission, hospitalization >30 days, 3-day mortality, 7-day mortality, and in-hospital mortality",
+        "intervention": "ergency department encounters at Taipei Tzu Chi Hospital from January 2020 through December 2025, inclusive. rSI-sMS was",
+        "comparator": "the shock index (SI), modified shock index (mSI), age-adjusted shock index (aSI), and reverse shock index multiplied by",
+        "outcomes": "Among 292,894 encounters, 79.5% were non-trauma-related. The AUROCs of rSI-sMS for the five outcomes were 0.616, 0.658, 0.836, 0.819, and 0.777, respectively. rSI-sMS significantly outperformed SI and mSI for all outcomes (all P<0.001) and performed broadly comparably to rSI-GCS. aSI showed the highest overall discrimination, with AUROCs of 0.700, 0.692,..."
       },
       "keyResults": [
-        "Five RCTs involving 2180 patients with septic shock were included.",
-        "Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I2 = 10%; moderate CoE) or 90-day mortality (three RCTs; RR 0.94, 95% CI 0.83-1.05; I2 = 0%; low CoE).",
-        "However, RSIPPT were associated with fluid reduction during the first 6-8 h of resuscitation (three RCTs; MD -264.53 mL, 95% CI -425.28 to -103.77; I2 = 1%; low CoE).",
-        "No significant differences were observed in intensive care unit or hospital length of stay, organ dysfunction, vasopressor-free days, ventilator-free days, or renal replacement therapy-free days."
+        "Among 292,894 encounters, 79.5% were non-trauma-related.",
+        "The AUROCs of rSI-sMS for the five outcomes were 0.616, 0.658, 0.836, 0.819, and 0.777, respectively. rSI-sMS significantly outperformed SI and mSI for all outcomes (all P<0.001) and performed broadly comparably to rSI-GCS. aSI showed the highest overall discrimination, with AUROCs of 0.700, 0.692, 0.848, 0.839, and 0.836, respectively.",
+        "However, rSI-sMS achieved the highest discrimination for 3-day mortality in encounters involving patients aged <65 years and for 3- and 7-day mortality in trauma encounters."
       ],
       "criticalAppraisal": [
-        "High-yield synthesis: check heterogeneity, included study quality, and whether ICU patients match your setting.",
-        "Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable."
+        "Early evidence: useful for awareness, not enough alone to change practice.",
+        "Single-center data may not generalize well to different ICU resources or case-mix."
       ],
-      "practiceImpact": "Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU population matches the study.",
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
       "englishNotes": {
         "phrases": [
-          "This study examined whether Resuscitation strategies incorporating peripheral perfusion targets in septic shock.",
-          "The most clinically relevant signal was Five RCTs involving 2180 patients with septic shock were included..",
-          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
-          "For bedside practice, this matters because Potentially practice-relevant because a patient-centered outcome is reported; check absolute risk difference, adverse events, and whether your ICU....",
-          "I would interpret this cautiously because Look for heterogeneity, small-study effects, and whether pooled outcomes are clinically comparable.."
+          "This study examined whether combined hemodynamic-neurological and conventional shock indices for predicting adverse....",
+          "The most clinically relevant signal was Among 292,894 encounters, 79.5% were non-trauma-related..",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
         ],
         "vocabulary": [
           {
@@ -230,15 +154,15 @@
             "meaning": "an outcome patients would directly value, such as survival or functional recovery"
           }
         ],
-        "speakingPrompt": "In one sentence, explain whether uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes should change ICU practice today."
+        "speakingPrompt": "In one sentence, explain whether ergency department encounters at Taipei Tzu Chi Hospital from January 2020 through December 2025, inclusive. rSI-sMS was should change ICU practice today."
       },
       "sourceSignals": [
         "PubMed"
       ],
       "curationLinks": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025024/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254390/",
       "urlLabel": "View on PubMed",
-      "pmid": "43025024"
+      "pmid": "43254390"
     }
   ]
 }

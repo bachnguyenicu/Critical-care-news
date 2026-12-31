@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 2,
+  "date": "December 31, 2026",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for December 31, 2026.",
+        "Today we will review 2 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - SOFA-2 reclassification in ICU patients with acute kidney inju",
+      "sentences": [
+        "Story 1 is about SOFA-2 reclassification in ICU patients with acute kidney injury: clinical validity and prognostic impact..",
+        "This is a recent research article from Journal of critical care.",
+        "The clinical question is best framed as follows: in adults with AKI identified within 48 h of ICU admission in MIMIC-IV and eICU, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively.",
+        "ICU-mortality ΔAUCs were 0.0170 (95% confidence interval [CI], 0.0102-0.0238) and 0.0151 (0.0105-0.0197); severity-category NRI was 0.0384 in MIMIC-IV and 0.0577 in eICU for the reverse comparison (SOFA-1 relative to SOFA-2).",
+        "Upgrading versus unchanged grade was associated with higher adjusted ICU-mortality odds (odds ratios, 1.94 [95% CI, 1.74-2.17] and 1.42 [1.27-1.58], respectively).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Comparison of combined hemodynamic-neurological and convention",
+      "sentences": [
+        "Story 2 is about Comparison of combined hemodynamic-neurological and conventional shock indices for predicting adverse outcomes in trauma and non-trauma emergency department encounters..",
+        "This is a recent research article from Shock (Augusta, Ga.).",
+        "The clinical question is best framed as follows: in intensive care unit admission, hospitalization >30 days, 3-day mortality, 7-day mortality, and in-hospital mortality, how should we interpret ergency department encounters at Taipei Tzu Chi Hospital from January 2020 through December 2025, inclusive. rSI-sMS was compared with the shock index (SI), modified shock index (mSI), age-adjusted shock index (aSI), and reverse shock index multiplied by?",
+        "Among 292,894 encounters, 79.5% were non-trauma-related.",
+        "The AUROCs of rSI-sMS for the five outcomes were 0.616, 0.658, 0.836, 0.819, and 0.777, respectively. rSI-sMS significantly outperformed SI and mSI for all outcomes (all P<0.001) and performed broadly comparably to rSI-GCS. aSI showed the highest overall discrimination, with AUROCs of 0.700, 0.692, 0.848, 0.839, and 0.836, respectively.",
+        "However, rSI-sMS achieved the highest discrimination for 3-day mortality in encounters involving patients aged <65 years and for 3- and 7-day mortality in trauma encounters.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "SOFA-2 reclassification in ICU patients with acute kidney injury: clinical validity and prognostic impact.",
+      "source": "Journal of critical care",
+      "date": "Dec 26 2026",
+      "type": "Recent research article",
+      "summary": "Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively. ICU-mortality ΔAUCs were 0.0170 (95% confidence interval [CI], 0.0102-0.0238) and 0.0151 (0.0105-0.0197); severity-category NRI was 0.0384 in MIMIC-IV and 0.0577 in eICU for the reverse comparison (SOFA-1 relative to SOFA-2). Upgrading versus unchanged grade was associated with higher adjusted ICU-mortality odds (odds ratios, 1.94 [95% CI, 1.74-2.17] and 1.42 [1.27-1.58], respectively). To compare SOFA-2 and SOFA-1 for severity reclassification, mortality discrimination and mortality associations after reclassification in intensive care unit (ICU) patients with acute kidney injury (AKI). We retrospectively analyzed adults with AKI identified within 48 h of ICU admission in MIMIC-IV and eICU.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "adults with AKI identified within 48 h of ICU admission in MIMIC-IV and eICU",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively. ICU-mortality ΔAUCs were 0.0170 (95% confidence interval [CI], 0.0102-0.0238) and 0.0151 (0.0105-0.0197); severity-category NRI was 0.0384 in MIMIC-IV and 0.0577 in eICU for the reverse comparison (SOFA-1 relative to SOFA-2)...."
+      },
+      "keyResults": [
+        "Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively.",
+        "ICU-mortality ΔAUCs were 0.0170 (95% confidence interval [CI], 0.0102-0.0238) and 0.0151 (0.0105-0.0197); severity-category NRI was 0.0384 in MIMIC-IV and 0.0577 in eICU for the reverse comparison (SOFA-1 relative to SOFA-2).",
+        "Upgrading versus unchanged grade was associated with higher adjusted ICU-mortality odds (odds ratios, 1.94 [95% CI, 1.74-2.17] and 1.42 [1.27-1.58], respectively).",
+        "Neurological and renal components had the largest absolute-change shares in MIMIC-IV and eICU, respectively."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether SOFA-2 reclassification in ICU patients with acute kidney injury.",
+          "The most clinically relevant signal was Among 37,472 MIMIC-IV and 47,761 eICU patients, 36.1% and 20.8% were reclassified, with upgrades in 30.2% and 14.2%, respectively..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "confidence interval",
+            "meaning": "a range showing statistical uncertainty around an estimate"
+          },
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243024/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43243024"
+    },
+    {
+      "title": "Comparison of combined hemodynamic-neurological and conventional shock indices for predicting adverse outcomes in trauma and non-trauma emergency department encounters.",
+      "source": "Shock (Augusta, Ga.)",
+      "date": "Dec 29 2026",
+      "type": "Recent research article",
+      "summary": "This single-center retrospective cohort study included emergency department encounters at Taipei Tzu Chi Hospital from January 2020 through December 2025, inclusive. rSI-sMS was compared with the shock index (SI), modified shock index (mSI), age-adjusted shock index (aSI), and reverse shock index multiplied by the Glasgow Coma Scale (rSI-GCS) for predicting intensive care unit admission, hospitalization >30 days, 3-day mortality, 7-day mortality, and in-hospital mortality. Among 292,894 encounters, 79.5% were non-trauma-related. The AUROCs of rSI-sMS for the five outcomes were 0.616, 0.658, 0.836, 0.819, and 0.777, respectively. rSI-sMS significantly outperformed SI and mSI for all outcomes (all P<0.001) and performed broadly comparably to rSI-GCS. aSI showed the highest overall discrimination, with AUROCs of 0.700, 0.692, 0.848, 0.839, and 0.836, respectively. The reverse shock index multiplied by the simplified motor score (rSI-sMS) integrates hemodynamic and neurological status using variables readily available during emergency department (ED) triage. We evaluated its prognostic performance in a large cohort of trauma and non-trauma ED encounters.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "intensive care unit admission, hospitalization >30 days, 3-day mortality, 7-day mortality, and in-hospital mortality",
+        "intervention": "ergency department encounters at Taipei Tzu Chi Hospital from January 2020 through December 2025, inclusive. rSI-sMS was",
+        "comparator": "the shock index (SI), modified shock index (mSI), age-adjusted shock index (aSI), and reverse shock index multiplied by",
+        "outcomes": "Among 292,894 encounters, 79.5% were non-trauma-related. The AUROCs of rSI-sMS for the five outcomes were 0.616, 0.658, 0.836, 0.819, and 0.777, respectively. rSI-sMS significantly outperformed SI and mSI for all outcomes (all P<0.001) and performed broadly comparably to rSI-GCS. aSI showed the highest overall discrimination, with AUROCs of 0.700, 0.692,..."
+      },
+      "keyResults": [
+        "Among 292,894 encounters, 79.5% were non-trauma-related.",
+        "The AUROCs of rSI-sMS for the five outcomes were 0.616, 0.658, 0.836, 0.819, and 0.777, respectively. rSI-sMS significantly outperformed SI and mSI for all outcomes (all P<0.001) and performed broadly comparably to rSI-GCS. aSI showed the highest overall discrimination, with AUROCs of 0.700, 0.692, 0.848, 0.839, and 0.836, respectively.",
+        "However, rSI-sMS achieved the highest discrimination for 3-day mortality in encounters involving patients aged <65 years and for 3- and 7-day mortality in trauma encounters."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice.",
+        "Single-center data may not generalize well to different ICU resources or case-mix."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether combined hemodynamic-neurological and conventional shock indices for predicting adverse....",
+          "The most clinically relevant signal was Among 292,894 encounters, 79.5% were non-trauma-related..",
+          "The confidence interval suggests whether the confidence interval is narrow enough to support a bedside decision.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Single-center data may not generalize well to different ICU resources or case-mix.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether ergency department encounters at Taipei Tzu Chi Hospital from January 2020 through December 2025, inclusive. rSI-sMS was should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254390/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43254390"
+    }
+  ]
+}
