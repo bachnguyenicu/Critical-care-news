@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "date": "January 2, 2027",
+  "subtitle": "Journal-club style ICU update: PICO, key results, appraisal, bedside impact, and medical English.",
+  "script": [
+    {
+      "heading": "Intro",
+      "sentences": [
+        "Welcome to Critical Care Daily for January 02, 2027.",
+        "Today we will review 2 recent ICU-relevant publications.",
+        "The format is quick listen first, then PICO, key results, critical appraisal, bedside impact, and medical English notes.",
+        "Use this as a morning triage tool, then open the source link for full-text appraisal before changing practice."
+      ]
+    },
+    {
+      "heading": "Story 1 - Association of healthy lifestyle with sepsis incidence, mortal",
+      "sentences": [
+        "Story 1 is about Association of healthy lifestyle with sepsis incidence, mortality and multisystem morbidity: A secondary analysis of the UK Biobank..",
+        "This is a recent research article from Journal of critical care.",
+        "The clinical question is best framed as follows: in participants free of sepsis at baseline from the UK Biobank, how should we interpret Exposure or intervention stated in the title/objective. compared with Comparator or control group stated in the methods/results, if present.?",
+        "A score of 5 was linked to lower sepsis risk (adjusted HR 0.60, 95% CI 0.58-0.63).",
+        "Among sepsis cases, score-5 was associated with lower 28-day mortality (aHR 0.73, 95% CI 0.62-0.86) and incident post-sepsis morbidity (sHR 0.85, 95% CI 0.81-0.90).",
+        "During median 12-year follow-up, 41053 developed incident sepsis; within this group, 2959 had 28-day mortality and 21,084 developed incident post-sepsis morbidity.",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Story 2 - Actual versus ideal body weight changes SOFA-2 kidney-domain c",
+      "sentences": [
+        "Story 2 is about Actual versus ideal body weight changes SOFA-2 kidney-domain classification: a cross-database replication study..",
+        "This is a recent research article from Journal of critical care.",
+        "The clinical question is best framed as follows: in ICU-CRD hospitals, holding other input measurements constant within each stay, how should we interpret Actual compared with ideal body weight changes SOFA-2 kidney-domain classification: a cross-database replication study?",
+        "Exact agreement was 77.39% in MIMIC-IV and 78.52% in eICU-CRD.",
+        "The ABW-minus-IBW difference in the prevalence of a kidney score ≥ 2 was 11.55 (95% CI, 11.18-11.93) and 11.33 (95% CI, 10.64-12.04) percentage points, respectively; selection-standardized estimates were 10.82 and 10.35 percentage points.",
+        "In 22,290 MIMIC-IV stays assessable by both window definitions, the fixed-minus-rolling difference in the ABW-IBW contrast was 0.24 percentage points (95% CI, -0.16 to 0.64).",
+        "For critical appraisal, focus on whether the design supports a causal conclusion and whether the patients resemble your ICU population.",
+        "The bedside implication is this: Use as an awareness item; read the full article before applying it clinically.",
+        "Useful English phrase: these findings should be interpreted cautiously because the details of design and applicability matter."
+      ]
+    },
+    {
+      "heading": "Outro",
+      "sentences": [
+        "That wraps up today's journal club style update.",
+        "Before applying any finding, check the full source, the absolute effect size, and your local ICU context.",
+        "For English practice, repeat one academic phrase from each article out loud."
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Association of healthy lifestyle with sepsis incidence, mortality and multisystem morbidity: A secondary analysis of the UK Biobank.",
+      "source": "Journal of critical care",
+      "date": "Dec 31 2026",
+      "type": "Recent research article",
+      "summary": "This prospective cohort study included 384,584 participants free of sepsis at baseline from the UK Biobank. A score of 5 was linked to lower sepsis risk (adjusted HR 0.60, 95% CI 0.58-0.63). Among sepsis cases, score-5 was associated with lower 28-day mortality (aHR 0.73, 95% CI 0.62-0.86) and incident post-sepsis morbidity (sHR 0.85, 95% CI 0.81-0.90). The association between baseline healthy lifestyle and the risks of sepsis, sepsis-associated mortality and incident morbidity after sepsis remains incompletely understood. A healthy lifestyle score was constructed based on five behaviors: no current smoking, no excessive alcohol consumption, healthy diet, regular physical activity, and healthy sleep pattern.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "participants free of sepsis at baseline from the UK Biobank",
+        "intervention": "Exposure or intervention stated in the title/objective.",
+        "comparator": "Comparator or control group stated in the methods/results, if present.",
+        "outcomes": "During median 12-year follow-up, 41053 developed incident sepsis; within this group, 2959 had 28-day mortality and 21,084 developed incident post-sepsis morbidity. A score of 5 was linked to lower sepsis risk (adjusted HR 0.60, 95% CI 0.58-0.63). Among sepsis cases, score-5 was associated with lower 28-day mortality (aHR 0.73, 95% CI 0.62-0.86) and..."
+      },
+      "keyResults": [
+        "A score of 5 was linked to lower sepsis risk (adjusted HR 0.60, 95% CI 0.58-0.63).",
+        "Among sepsis cases, score-5 was associated with lower 28-day mortality (aHR 0.73, 95% CI 0.62-0.86) and incident post-sepsis morbidity (sHR 0.85, 95% CI 0.81-0.90).",
+        "During median 12-year follow-up, 41053 developed incident sepsis; within this group, 2959 had 28-day mortality and 21,084 developed incident post-sepsis morbidity.",
+        "Respiratory and mental-health outcomes showed the strongest organ-specific inverse associations."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether healthy lifestyle with sepsis incidence, mortality and multisystem morbidity.",
+          "The most clinically relevant signal was A score of 5 was linked to lower sepsis risk (adjusted HR 0.60, 95% CI 0.58-0.63)..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Exposure or intervention stated in the title/objective. should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262994/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43262994"
+    },
+    {
+      "title": "Actual versus ideal body weight changes SOFA-2 kidney-domain classification: a cross-database replication study.",
+      "source": "Journal of critical care",
+      "date": "Dec 31 2026",
+      "type": "Recent research article",
+      "summary": "Exact agreement was 77.39% in MIMIC-IV and 78.52% in eICU-CRD. The ABW-minus-IBW difference in the prevalence of a kidney score ≥ 2 was 11.55 (95% CI, 11.18-11.93) and 11.33 (95% CI, 10.64-12.04) percentage points, respectively; selection-standardized estimates were 10.82 and 10.35 percentage points. In 22,290 MIMIC-IV stays assessable by both window definitions, the fixed-minus-rolling difference in the ABW-IBW contrast was 0.24 percentage points (95% CI, -0.16 to 0.64). The Sequential Organ Failure Assessment-2 (SOFA-2) kidney domain normalizes urine output to body weight but does not specify the denominator. We examined whether actual body weight (ABW) versus ideal body weight (IBW) changes kidney-domain classification and whether the effect replicates across databases.",
+      "analysis": "Use as an awareness item; read the full article before applying it clinically.",
+      "pico": {
+        "population": "ICU-CRD hospitals, holding other input measurements constant within each stay",
+        "intervention": "Actual",
+        "comparator": "ideal body weight changes SOFA-2 kidney-domain classification: a cross-database replication study",
+        "outcomes": "Exact agreement was 77.39% in MIMIC-IV and 78.52% in eICU-CRD. The ABW-minus-IBW difference in the prevalence of a kidney score ≥ 2 was 11.55 (95% CI, 11.18-11.93) and 11.33 (95% CI, 10.64-12.04) percentage points, respectively; selection-standardized estimates were 10.82 and 10.35 percentage points. The difference increased across BMI categories and..."
+      },
+      "keyResults": [
+        "Exact agreement was 77.39% in MIMIC-IV and 78.52% in eICU-CRD.",
+        "The ABW-minus-IBW difference in the prevalence of a kidney score ≥ 2 was 11.55 (95% CI, 11.18-11.93) and 11.33 (95% CI, 10.64-12.04) percentage points, respectively; selection-standardized estimates were 10.82 and 10.35 percentage points.",
+        "In 22,290 MIMIC-IV stays assessable by both window definitions, the fixed-minus-rolling difference in the ABW-IBW contrast was 0.24 percentage points (95% CI, -0.16 to 0.64).",
+        "The difference increased across BMI categories and reversed in underweight patients."
+      ],
+      "criticalAppraisal": [
+        "Early evidence: useful for awareness, not enough alone to change practice."
+      ],
+      "practiceImpact": "Use as an awareness item; read the full article before applying it clinically.",
+      "englishNotes": {
+        "phrases": [
+          "This study examined whether Actual versus ideal body weight changes SOFA-2 kidney-domain classification.",
+          "The most clinically relevant signal was Exact agreement was 77.39% in MIMIC-IV and 78.52% in eICU-CRD..",
+          "The confidence interval suggests how much uncertainty remains around the effect estimate.",
+          "For bedside practice, this matters because Use as an awareness item; read the full article before applying it clinically..",
+          "I would interpret this cautiously because Early evidence: useful for awareness, not enough alone to change practice.."
+        ],
+        "vocabulary": [
+          {
+            "term": "applicability",
+            "meaning": "whether the result fits your ICU patients and resources"
+          },
+          {
+            "term": "effect estimate",
+            "meaning": "the numerical size and direction of the treatment or exposure effect"
+          },
+          {
+            "term": "patient-centered outcome",
+            "meaning": "an outcome patients would directly value, such as survival or functional recovery"
+          }
+        ],
+        "speakingPrompt": "In one sentence, explain whether Actual should change ICU practice today."
+      },
+      "sourceSignals": [
+        "PubMed"
+      ],
+      "curationLinks": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262995/",
+      "urlLabel": "View on PubMed",
+      "pmid": "43262995"
+    }
+  ]
+}
